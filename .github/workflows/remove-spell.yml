@@ -1,0 +1,50 @@
+name: Remove approved spell
+
+# Срабатывает, когда на обращение (Issue) ставят метку remove.
+# Метки могут ставить только люди с правами на репозиторий, то есть вы.
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+# Та же группа, что и в add-spell.yml, чтобы два запуска не правили spells.json одновременно
+concurrency:
+  group: spells-json
+  cancel-in-progress: false
+
+jobs:
+  remove-spell:
+    if: github.event.label.name == 'remove'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Remove spell from spells.json
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python3 .github/scripts/remove_spell.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add spells.json
+          git commit -m "Удалено заклинание по обращению #${ISSUE_NUMBER}"
+          git push
+
+      - name: Close issue
+        run: >
+          gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY"
+          --comment "Заклинание удалено из spells.json. С сайта оно пропадёт через пару минут."
+
+      - name: Report failure
+        if: failure()
+        run: >
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY"
+          --body "Не удалось удалить заклинание автоматически. Подробности смотрите во вкладке Actions."
