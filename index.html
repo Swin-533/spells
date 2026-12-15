@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сборник заклинаний — D&D 5e</title>
+<script>
+// Тема применяется до отрисовки страницы, чтобы не мигала белая.
+// Ключ общий с сайтом черт: тему достаточно выбрать один раз.
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('dnd-feat-theme'); } catch (e) {}
+  if (theme !== 'dark' && theme !== 'light') {
+    theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  document.documentElement.setAttribute('data-theme', theme);
+})();
+</script>
+<style>
+  :root {
+    --bg: #f3f7fc;
+    --surface: #ffffff;
+    --surface-alt: #e9f1fa;
+    --border: #d1dfee;
+    --accent: #2f8fdc;
+    --accent-hover: #1f7ccb;
+    --text: #1b2733;
+    --text-muted: #5b6e82;
+    --badge-bg: #e3eefa;
+    --shadow: 0 2px 6px rgba(27, 60, 100, 0.08);
+  }
+  [data-theme="dark"] {
+    --bg: #0f1620;
+    --surface: #172230;
+    --surface-alt: #1f2e3f;
+    --border: #2c3d51;
+    --accent: #5db3f7;
+    --accent-hover: #7cc3fa;
+    --text: #e4ecf5;
+    --text-muted: #8fa4b9;
+    --badge-bg: #213244;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: background-color 0.2s, color 0.2s;
+  }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  header {
+    background: var(--surface);
+    border-bottom: 2px solid var(--accent);
+    padding: 1.1rem 1.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow);
+  }
+  .header-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+  .title-block h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    color: var(--accent);
+  }
+  .title-block p { font-size: 0.82rem; color: var(--text-muted); }
+  .btn {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { background: var(--accent-hover); }
+  main { max-width: 1180px; margin: 0 auto; padding: 1.5rem; }
+
+  /* Панель поиска и фильтров */
+  .controls {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.1rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 1rem;
+  }
+  .search-row { display: flex; gap: 0.6rem; margin-bottom: 0.6rem; }
+  .search-input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.6rem 0.85rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+  }
+  .search-input:focus, .field input:focus, .field select:focus, .field textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+  .search-opt {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.7rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    cursor: pointer;
+  }
+  details.filters > summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--accent);
+    list-style: none;
+    padding: 0.15rem 0;
+  }
+  details.filters > summary::-webkit-details-marker { display: none; }
+  details.filters > summary::before { content: "▸ "; }
+  details.filters[open] > summary::before { content: "▾ "; }
+  .filter-group { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-top: 0.65rem; }
+  .filter-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    min-width: 5.2rem;
+  }
+  .chip {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .chip:hover { border-color: var(--accent); }
+  .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .controls-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
+  .status-bar {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.2rem 0 0.9rem;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+
+  /* Форма предложения заклинания */
+  .editor {
+    background: var(--surface);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    padding: 1.1rem 1.2rem;
+    margin-bottom: 1rem;
+    box-shadow: var(--shadow);
+  }
+  .editor[hidden] { display: none; }
+  .editor h2 { font-family: Georgia, serif; color: var(--accent); font-size: 1.15rem; margin-bottom: 0.3rem; }
+  .editor-hint { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 0.9rem; }
+  .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .field { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.85rem; font-weight: 600; }
+  .field.full { grid-column: 1 / -1; }
+  .field input[type="text"], .field select, .field textarea {
+    padding: 0.5rem 0.7rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-weight: 400;
+  }
+  .field textarea { min-height: 170px; resize: vertical; }
+  .checks { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; font-weight: 400; }
+  .checks label { display: inline-flex; align-items: center; gap: 0.3rem; cursor: pointer; }
+  .editor-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
+  #fallbackBody {
+    width: 100%;
+    margin-top: 0.75rem;
+    padding: 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+  }
+
+  /* Раскладка: карточки или список + панель */
+  .spells-layout { scroll-margin-top: calc(var(--header-h, 80px) + 0.5rem); }
+  .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 1rem; }
+  .spells-layout[data-view="list"] {
+    display: grid;
+    grid-template-columns: minmax(250px, 360px) 1fr;
+    gap: 1rem;
+    align-items: start;
+  }
+  .spells-layout[data-view="list"] .cards-grid { display: flex; flex-direction: column; gap: 0.35rem; }
+  .spells-layout[data-view="cards"] .spell-detail { display: none; }
+  .spell-detail {
+    position: sticky;
+    top: calc(var(--header-h, 80px) + 1rem);
+    max-height: calc(100vh - var(--header-h, 80px) - 2rem);
+    overflow-y: auto;
+    border-radius: 8px;
+  }
+  .empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 3rem 1rem;
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    color: var(--text-muted);
+  }
+  .level-heading {
+    margin: 0.7rem 0 0.15rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .level-heading:first-child { margin-top: 0; }
+  .spell-list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.6rem;
+    width: 100%;
+    padding: 0.5rem 0.8rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid transparent;
+    border-radius: 6px;
+    text-align: left;
+    cursor: pointer;
+  }
+  .spell-list-item:hover { border-color: var(--accent); }
+  .spell-list-item.active { background: var(--surface-alt); border-color: var(--accent); }
+  .sli-names { min-width: 0; display: flex; flex-direction: column; }
+  .sli-name { font-weight: 600; overflow-wrap: anywhere; }
+  .sli-en { font-size: 0.78rem; font-style: italic; color: var(--text-muted); overflow-wrap: anywhere; }
+
+  /* Карточка заклинания */
+  .spell-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 1.1rem 1.2rem;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+  }
+  .spell-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.6rem; }
+  .spell-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.2rem;
+    color: var(--accent);
+    overflow-wrap: anywhere;
+  }
+  .badges { display: flex; flex-wrap: wrap; gap: 0.25rem; flex-shrink: 0; }
+  .badge {
+    background: var(--badge-bg);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    border-radius: 4px;
+    padding: 0 0.4rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+  .spell-en {
+    font-size: 0.86rem;
+    font-style: italic;
+    color: var(--text-muted);
+    overflow-wrap: anywhere;
+    margin-bottom: 0.3rem;
+  }
+  .spell-meta { font-size: 0.88rem; font-weight: 600; margin-bottom: 0.7rem; }
+  .spell-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 0.5rem 1rem;
+    background: var(--badge-bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.65rem 0.8rem;
+    margin-bottom: 0.9rem;
+    font-size: 0.88rem;
+  }
+  .spell-stats .wide { grid-column: 1 / -1; }
+  .spell-stats dt { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); }
+  .spell-stats dd { overflow-wrap: anywhere; }
+  .spell-body { font-size: 0.93rem; }
+  .spell-body p { margin-bottom: 0.6rem; }
+  .spell-body p:last-child { margin-bottom: 0; }
+  .spell-body ul, .spell-body ol { padding-left: 1.3rem; margin-bottom: 0.6rem; }
+  .spell-body li { margin-bottom: 0.3rem; }
+  .spell-body h4 { margin: 0.8rem 0 0.3rem; color: var(--accent); }
+  .table-wrap { overflow-x: auto; margin-bottom: 0.7rem; }
+  .spell-body table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+  .spell-body th, .spell-body td { border: 1px solid var(--border); padding: 0.35rem 0.6rem; text-align: left; }
+  .spell-body th { background: var(--surface-alt); }
+  .spell-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+  .spell-actions .btn { font-size: 0.85rem; padding: 0.4rem 0.75rem; }
+  .detail-back { display: none; align-self: flex-start; margin-bottom: 0.75rem; }
+  footer {
+    max-width: 1180px;
+    margin: 1.5rem auto;
+    padding: 1rem 1.5rem 0;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-align: center;
+  }
+
+  @media (max-width: 860px) {
+    .spells-layout[data-view="list"] { grid-template-columns: 1fr; }
+    .spells-layout[data-view="list"] .spell-detail { display: none; position: static; max-height: none; }
+    .spells-layout[data-view="list"].has-selection .spell-detail { display: block; }
+    .spells-layout[data-view="list"].has-selection .cards-grid { display: none; }
+    .detail-back { display: inline-flex; }
+  }
+  @media (max-width: 600px) {
+    main { padding: 1rem; }
+    .cards-grid { grid-template-columns: 1fr; }
+    .form-grid { grid-template-columns: 1fr; }
+    .filter-label { min-width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="title-block">
+      <h1>Сборник заклинаний</h1>
+      <p>Хоумбрю D&amp;D 5e</p>
+    </div>
+    <button type="button" class="btn" id="themeToggle">Тема</button>
+  </div>
+</header>
+
+<main>
+  <section class="controls">
+    <div class="search-row">
+      <input type="text" id="searchInput" class="search-input" placeholder="Поиск по названию (RU/EN)..." autocomplete="off">
+      <button type="button" class="btn" id="resetBtn">Сбросить</button>
+    </div>
+    <label class="search-opt">
+      <input type="checkbox" id="deepSearch"> Искать также в описании и компонентах
+    </label>
+
+    <details class="filters" id="filtersBox">
+      <summary id="filtersSummary">Фильтры</summary>
+      <div class="filter-group"><span class="filter-label">Уровень:</span><span id="levelChips" class="filter-group" style="margin:0"></span></div>
+      <div class="filter-group"><span class="filter-label">Школа:</span><span id="schoolChips" class="filter-group" style="margin:0"></span></div>
+      <div class="filter-group"><span class="filter-label">Классы:</span><span id="classChips" class="filter-group" style="margin:0"></span></div>
+      <div class="filter-group">
+        <span class="filter-label">Особенности:</span>
+        <button type="button" class="chip" data-flag="ritual">Ритуал</button>
+        <button type="button" class="chip" data-flag="concentration">Концентрация</button>
+        <button type="button" class="chip" data-flag="alternative">Альтернативные</button>
+      </div>
+    </details>
+
+    <div class="controls-actions">
+      <span class="filter-label" style="min-width:auto;align-self:center">Вид:</span>
+      <button type="button" class="chip active" data-view="cards">Карточки</button>
+      <button type="button" class="chip" data-view="list">Список</button>
+      <button type="button" class="btn" id="addSpellBtn" style="margin-left:auto">＋ Предложить заклинание</button>
+    </div>
+  </section>
+
+  <form class="editor" id="spellEditor" hidden>
+    <h2>Предложить новое заклинание</h2>
+    <p class="editor-hint">Форма откроет страницу GitHub с готовым обращением. Нужен бесплатный аккаунт GitHub. После проверки заклинание появится на сайте у всех.</p>
+    <div class="form-grid">
+      <label class="field">Название (русское)
+        <input type="text" name="ru" required maxlength="120">
+      </label>
+      <label class="field">Название (английское)
+        <input type="text" name="en" maxlength="120">
+      </label>
+      <label class="field">Уровень
+        <select name="level" id="levelSelect"></select>
+      </label>
+      <label class="field">Школа магии
+        <select name="school" id="schoolSelect"></select>
+      </label>
+      <label class="field">Время накладывания
+        <input type="text" name="castingTime" list="castingTimeList" placeholder="1 действие">
+      </label>
+      <label class="field">Дистанция
+        <input type="text" name="range" list="rangeList" placeholder="30 футов">
+      </label>
+      <label class="field">Длительность
+        <input type="text" name="duration" list="durationList" placeholder="Мгновенная">
+      </label>
+      <label class="field">Компоненты
+        <input type="text" name="components" placeholder="В, С, М (щепотка серы)">
+      </label>
+      <div class="field full">Классы
+        <div class="checks" id="classChecks"></div>
+      </div>
+      <label class="field full">Другие классы (через запятую)
+        <input type="text" name="extraClasses" placeholder="Например: Магус, Шаман">
+      </label>
+      <div class="field full">
+        <div class="checks">
+          <label><input type="checkbox" name="ritual"> Ритуал</label>
+          <label><input type="checkbox" name="alternative"> Альтернативное заклинание</label>
+        </div>
+      </div>
+      <label class="field full">Описание
+        <textarea name="desc" required placeholder="Текст заклинания. Пустая строка начинает новый абзац. **Жирный**, *курсив*, списки через «- »."></textarea>
+      </label>
+    </div>
+    <datalist id="castingTimeList"></datalist>
+    <datalist id="rangeList"></datalist>
+    <datalist id="durationList"></datalist>
+    <div class="editor-actions">
+      <button type="submit" class="btn primary">Отправить на проверку</button>
+      <button type="button" class="btn" id="cancelSpellBtn">Отмена</button>
+    </div>
+    <textarea id="fallbackBody" readonly hidden rows="8"></textarea>
+  </form>
+
+  <div class="status-bar">
+    <div id="counterText">Загрузка…</div>
+  </div>
+
+  <div class="spells-layout" id="spellsLayout" data-view="cards">
+    <div class="cards-grid" id="cardsGrid"></div>
+    <aside class="spell-detail" id="spellDetail"></aside>
+  </div>
+</main>
+
+<footer>Неофициальный фанатский справочник. Права на оригинальные материалы принадлежат Wizards of the Coast и авторам хоумбрю.</footer>
+
+<script>
+// === НАСТРОЙКИ ===
+// Если сайт открыт по адресу аккаунт.github.io/репозиторий, репозиторий определится сам.
+// Если у сайта свой домен, впишите вручную: 'аккаунт/репозиторий'
+const GITHUB_REPO = '';
+
+// Длинные ссылки браузеры режут, поэтому длинный текст передаётся через буфер обмена
+const MAX_URL_LENGTH = 7000;
+
+const SCHOOLS = ['Ограждение', 'Вызов', 'Прорицание', 'Очарование', 'Воплощение', 'Иллюзия', 'Некромантия', 'Преобразование'];
+const STANDARD_CLASSES = ['Бард', 'Варвар', 'Волшебник', 'Воин', 'Друид', 'Жрец', 'Изобретатель', 'Колдун', 'Монах', 'Паладин', 'Плут', 'Следопыт', 'Чародей'];
+
+let SPELLS = [];
+
+function levelLabel(level) {
+  return level === 0 ? 'Заговор' : `${level} круг`;
+}
+
+function getRepo() {
+  if (GITHUB_REPO.trim()) return GITHUB_REPO.trim();
+  const match = location.hostname.match(/^([^.]+)\.github\.io$/);
+  if (!match) return null;
+  const firstFolder = location.pathname.split('/')[1];
+  return `${match[1]}/${firstFolder || match[1] + '.github.io'}`;
+}
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, char => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[char]);
+}
+
+// ---------- Загрузка данных ----------
+function normalizeSpell(raw) {
+  const level = Math.min(9, Math.max(0, parseInt(raw.level, 10) || 0));
+  const duration = String(raw.duration || '');
+  return {
+    id: String(raw.id || ''),
+    nameRu: String(raw.nameRu),
+    nameEn: String(raw.nameEn || ''),
+    level,
+    school: String(raw.school || ''),
+    ritual: Boolean(raw.ritual),
+    alternative: Boolean(raw.alternative),
+    classes: Array.isArray(raw.classes) ? raw.classes.map(String) : [],
+    castingTime: String(raw.castingTime || ''),
+    range: String(raw.range || ''),
+    components: String(raw.components || ''),
+    duration,
+    concentration: /концентрац|concentration/i.test(duration),
+    descriptionMarkdown: String(raw.descriptionMarkdown || '')
+  };
+}
+
+async function loadSpells() {
+  const response = await fetch('spells.json', { cache: 'no-cache' });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const data = await response.json();
+  SPELLS = data.filter(item => item && item.nameRu).map(normalizeSpell);
+}
+
+// ---------- Markdown -> безопасный HTML ----------
+function inlineMd(escaped) {
+  return escaped
+    .replace(/\*\*\*(.+?)\*\*\*/g, '<strong><em>$1</em></strong>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/__(.+?)__/g, '<strong>$1</strong>')
+    .replace(/\*(?=\S)([^*]+?)\*/g, '<em>$1</em>')
+    .replace(/(^|[\s(])_(\S[^_]*?)_(?=$|[\s.,;:!?)])/g, '$1<em>$2</em>');
+}
+
+function splitTableRow(line) {
+  return line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(cell => cell.trim());
+}
+
+function renderMarkdown(markdown) {
+  const lines = String(markdown).replace(/\r\n/g, '\n').split('\n');
+  const html = [];
+  let paragraph = [];
+  let i = 0;
+
+  const flushParagraph = () => {
+    if (paragraph.length) {
+      html.push('<p>' + inlineMd(escapeHtml(paragraph.join(' '))) + '</p>');
+      paragraph = [];
+    }
+  };
+
+  while (i < lines.length) {
+    const line = lines[i];
+
+    if (!line.trim()) { flushParagraph(); i++; continue; }
+
+    // Таблица: строка с | и следом строка-разделитель ---
+    if (line.trim().startsWith('|') && i + 1 < lines.length && /^\s*\|?\s*:?-{2,}/.test(lines[i + 1])) {
+      flushParagraph();
+      const head = splitTableRow(line);
+      i += 2;
+      const rows = [];
+      while (i < lines.length && lines[i].trim().startsWith('|')) {
+        rows.push(splitTableRow(lines[i]));
+        i++;
+      }
+      const cell = (tag, text) => `<${tag}>${inlineMd(escapeHtml(text))}</${tag}>`;
+      html.push(
+        '<div class="table-wrap"><table><thead><tr>' + head.map(c => cell('th', c)).join('') + '</tr></thead><tbody>' +
+        rows.map(r => '<tr>' + r.map(c => cell('td', c)).join('') + '</tr>').join('') +
+        '</tbody></table></div>'
+      );
+      continue;
+    }
+
+    // Списки
+    const bullet = /^\s*[-*•]\s+(.*)$/;
+    const numbered = /^\s*\d+[.)]\s+(.*)$/;
+    if (bullet.test(line) || numbered.test(line)) {
+      flushParagraph();
+      const ordered = numbered.test(line);
+      const pattern = ordered ? numbered : bullet;
+      const items = [];
+      while (i < lines.length && pattern.test(lines[i])) {
+        items.push(lines[i].match(pattern)[1]);
+        i++;
+      }
+      const tag = ordered ? 'ol' : 'ul';
+      html.push(`<${tag}>` + items.map(t => `<li>${inlineMd(escapeHtml(t))}</li>`).join('') + `</${tag}>`);
+      continue;
+    }
+
+    // Заголовок
+    const heading = line.match(/^#{1,6}\s+(.*)$/);
+    if (heading) {
+      flushParagraph();
+      html.push('<h4>' + inlineMd(escapeHtml(heading[1])) + '</h4>');
+      i++;
+      continue;
+    }
+
+    paragraph.push(line.trim());
+    i++;
+  }
+  flushParagraph();
+  return html.join('');
+}
+
+// ---------- Поиск и фильтры ----------
+function norm(value) {
+  return String(value).toLowerCase().replace(/ё/g, 'е');
+}
+
+function words(value) {
+  return norm(value).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+}
+
+// Все слова запроса должны совпасть с НАЧАЛОМ какого-либо слова
+function matchesTokens(tokens, wordList) {
+  return tokens.every(t => wordList.some(w => w.startsWith(t)));
+}
+
+const searchCache = new WeakMap();
+function getSearchIndex(spell) {
+  let idx = searchCache.get(spell);
+  if (!idx) {
+    idx = {
+      names: words(spell.nameRu + ' ' + spell.nameEn),
+      extra: words(spell.descriptionMarkdown + ' ' + spell.components + ' ' + spell.classes.join(' ') + ' ' + spell.school)
+    };
+    searchCache.set(spell, idx);
+  }
+  return idx;
+}
+
+function emptyState() {
+  return {
+    query: '', deep: false,
+    levels: new Set(), schools: new Set(), classes: new Set(),
+    ritual: false, concentration: false, alternative: false
+  };
+}
+let state = emptyState();
+
+let viewMode = 'cards';
+try { viewMode = localStorage.getItem('dnd-spell-view') === 'list' ? 'list' : 'cards'; } catch {}
+let selectedSpell = null;
+
+const cardsGrid = document.getElementById('cardsGrid');
+const spellsLayout = document.getElementById('spellsLayout');
+const spellDetail = document.getElementById('spellDetail');
+const counterText = document.getElementById('counterText');
+const searchInput = document.getElementById('searchInput');
+const deepSearch = document.getElementById('deepSearch');
+
+function activeFilterCount() {
+  return state.levels.size + state.schools.size + state.classes.size +
+    (state.ritual ? 1 : 0) + (state.concentration ? 1 : 0) + (state.alternative ? 1 : 0);
+}
+
+function updateFiltersSummary() {
+  const count = activeFilterCount();
+  document.getElementById('filtersSummary').textContent = count ? `Фильтры (${count})` : 'Фильтры';
+}
+
+function makeChip(container, label, value, set) {
+  const chip = document.createElement('button');
+  chip.type = 'button';
+  chip.className = 'chip';
+  chip.textContent = label;
+  chip.dataset.value = String(value);
+  chip.addEventListener('click', () => {
+    if (set.has(value)) set.delete(value); else set.add(value);
+    chip.classList.toggle('active', set.has(value));
+    updateFiltersSummary();
+    render();
+  });
+  container.appendChild(chip);
+}
+
+function buildFilters() {
+  const levelBox = document.getElementById('levelChips');
+  const schoolBox = document.getElementById('schoolChips');
+  const classBox = document.getElementById('classChips');
+  levelBox.innerHTML = schoolBox.innerHTML = classBox.innerHTML = '';
+
+  for (let level = 0; level <= 9; level++) {
+    makeChip(levelBox, level === 0 ? 'Заговор' : String(level), level, state.levels);
+  }
+  SCHOOLS.forEach(school => makeChip(schoolBox, school, school, state.schools));
+
+  const classes = [...new Set(SPELLS.flatMap(s => s.classes))].sort((a, b) => a.localeCompare(b, 'ru'));
+  classes.forEach(name => makeChip(classBox, name, name, state.classes));
+}
+
+function syncFilterUi() {
+  document.querySelectorAll('#levelChips .chip').forEach(c => c.classList.toggle('active', state.levels.has(Number(c.dataset.value))));
+  document.querySelectorAll('#schoolChips .chip').forEach(c => c.classList.toggle('active', state.schools.has(c.dataset.value)));
+  document.querySelectorAll('#classChips .chip').forEach(c => c.classList.toggle('active', state.classes.has(c.dataset.value)));
+  document.querySelectorAll('.chip[data-flag]').forEach(c => c.classList.toggle('active', state[c.dataset.flag]));
+  updateFiltersSummary();
+}
+
+document.querySelectorAll('.chip[data-flag]').forEach(chip => {
+  chip.addEventListener('click', () => {
+    const flag = chip.dataset.flag;
+    state[flag] = !state[flag];
+    chip.classList.toggle('active', state[flag]);
+    updateFiltersSummary();
+    render();
+  });
+});
+
+searchInput.addEventListener('input', e => { state.query = e.target.value; render(); });
+deepSearch.addEventListener('change', () => { state.deep = deepSearch.checked; render(); });
+
+document.getElementById('resetBtn').addEventListener('click', () => {
+  state = emptyState();
+  searchInput.value = '';
+  deepSearch.checked = false;
+  syncFilterUi();
+  render();
+});
+
+function filterSpells() {
+  const tokens = words(state.query);
+  const rank = new Map();
+
+  const filtered = SPELLS.filter(spell => {
+    if (state.levels.size && !state.levels.has(spell.level)) return false;
+    if (state.schools.size && !state.schools.has(spell.school)) return false;
+    if (state.classes.size && !spell.classes.some(c => state.classes.has(c))) return false;
+    if (state.ritual && !spell.ritual) return false;
+    if (state.concentration && !spell.concentration) return false;
+    if (state.alternative && !spell.alternative) return false;
+    if (tokens.length === 0) return true;
+
+    const idx = getSearchIndex(spell);
+    if (matchesTokens(tokens, idx.names)) { rank.set(spell, 0); return true; }
+    if (state.deep && matchesTokens(tokens, idx.names.concat(idx.extra))) { rank.set(spell, 1); return true; }
+    return false;
+  });
+
+  filtered.sort((a, b) =>
+    ((rank.get(a) ?? 0) - (rank.get(b) ?? 0)) ||
+    (a.level - b.level) ||
+    a.nameRu.localeCompare(b.nameRu, 'ru')
+  );
+  return { filtered, rank };
+}
+
+// ---------- Отображение ----------
+function badgesHtml(spell) {
+  const parts = [];
+  if (spell.ritual) parts.push('<span class="badge" title="Ритуал">Р</span>');
+  if (spell.concentration) parts.push('<span class="badge" title="Концентрация">К</span>');
+  if (spell.alternative) parts.push('<span class="badge" title="Альтернативное заклинание">ALT</span>');
+  return parts.length ? `<span class="badges">${parts.join('')}</span>` : '';
+}
+
+function statHtml(label, value, wide) {
+  if (!value) return '';
+  return `<div${wide ? ' class="wide"' : ''}><dt>${label}</dt><dd>${escapeHtml(value)}</dd></div>`;
+}
+
+function spellCardHtml(spell, { back = false } = {}) {
+  const index = SPELLS.indexOf(spell);
+  return `
+    <article class="spell-card">
+      ${back ? '<button type="button" class="btn detail-back" data-close-detail>← К списку</button>' : ''}
+      <div class="spell-header">
+        <h2 class="spell-title">${escapeHtml(spell.nameRu)}</h2>
+        ${badgesHtml(spell)}
+      </div>
+      ${spell.nameEn ? `<div class="spell-en">[${escapeHtml(spell.nameEn)}]</div>` : ''}
+      <div class="spell-meta">${levelLabel(spell.level)}${spell.school ? ' · ' + escapeHtml(spell.school) : ''}${spell.ritual ? ' · ритуал' : ''}</div>
+      <dl class="spell-stats">
+        ${statHtml('Время накладывания', spell.castingTime)}
+        ${statHtml('Дистанция', spell.range)}
+        ${statHtml('Длительность', spell.duration)}
+        ${statHtml('Компоненты', spell.components, true)}
+        ${statHtml('Классы', spell.classes.join(', '), true)}
+      </dl>
+      <div class="spell-body">${renderMarkdown(spell.descriptionMarkdown)}</div>
+      <div class="spell-actions">
+        <button type="button" class="btn" data-copy-spell="${index}">Скопировать</button>
+        <button type="button" class="btn" data-request-delete="${index}">Предложить удаление</button>
+      </div>
+    </article>`;
+}
+
+function render() {
+  const { filtered, rank } = filterSpells();
+  counterText.textContent = `Показано заклинаний: ${filtered.length} из ${SPELLS.length}`;
+
+  if (filtered.length === 0) {
+    cardsGrid.innerHTML = '<div class="empty-state">По заданным параметрам заклинания не найдены. Попробуйте изменить запрос или сбросить фильтры.</div>';
+    return;
+  }
+
+  if (viewMode === 'list') {
+    let lastKey = null;
+    cardsGrid.innerHTML = filtered.map(spell => {
+      const textMatch = rank.get(spell) === 1;
+      const key = `${textMatch ? 1 : 0}-${spell.level}`;
+      let heading = '';
+      if (key !== lastKey) {
+        heading = `<div class="level-heading">${textMatch ? 'В описании · ' : ''}${levelLabel(spell.level)}</div>`;
+        lastKey = key;
+      }
+      return `${heading}
+        <button type="button" class="spell-list-item${spell === selectedSpell ? ' active' : ''}" data-select-spell="${SPELLS.indexOf(spell)}">
+          <span class="sli-names">
+            <span class="sli-name">${escapeHtml(spell.nameRu)}</span>
+            ${spell.nameEn ? `<span class="sli-en">${escapeHtml(spell.nameEn)}</span>` : ''}
+          </span>
+          ${badgesHtml(spell)}
+        </button>`;
+    }).join('');
+  } else {
+    cardsGrid.innerHTML = filtered.map(spell => spellCardHtml(spell)).join('');
+  }
+}
+
+function renderDetail() {
+  spellsLayout.classList.toggle('has-selection', viewMode === 'list' && !!selectedSpell);
+  spellDetail.innerHTML = selectedSpell
+    ? spellCardHtml(selectedSpell, { back: true })
+    : '<div class="empty-state">Выберите заклинание из списка слева.</div>';
+  spellDetail.scrollTop = 0;
+}
+
+function markActiveListItem() {
+  const index = selectedSpell ? String(SPELLS.indexOf(selectedSpell)) : null;
+  cardsGrid.querySelectorAll('.spell-list-item').forEach(item => {
+    item.classList.toggle('active', item.dataset.selectSpell === index);
+  });
+}
+
+function selectSpell(index) {
+  const spell = SPELLS[index];
+  if (!spell) return;
+  selectedSpell = spell;
+  markActiveListItem();
+  renderDetail();
+  if (window.matchMedia('(max-width: 860px)').matches) {
+    spellsLayout.scrollIntoView({ block: 'start' });
+  }
+}
+
+function closeDetail() {
+  selectedSpell = null;
+  markActiveListItem();
+  renderDetail();
+}
+
+function applyViewUi() {
+  spellsLayout.dataset.view = viewMode;
+  document.querySelectorAll('.chip[data-view]').forEach(chip => {
+    chip.classList.toggle('active', chip.dataset.view === viewMode);
+  });
+  renderDetail();
+}
+
+document.querySelectorAll('.chip[data-view]').forEach(chip => {
+  chip.addEventListener('click', () => {
+    viewMode = chip.dataset.view === 'list' ? 'list' : 'cards';
+    selectedSpell = null;
+    try { localStorage.setItem('dnd-spell-view', viewMode); } catch {}
+    applyViewUi();
+    render();
+  });
+});
+
+// ---------- Копирование с оформлением ----------
+function spellToMarkdown(spell) {
+  const line = (label, value) => value ? `**${label}:** ${value}` : null;
+  return [
+    `**${spell.nameRu}**${spell.nameEn ? ` *[${spell.nameEn}]*` : ''}`,
+    `*${levelLabel(spell.level)}${spell.school ? ', ' + spell.school : ''}${spell.ritual ? ' (ритуал)' : ''}*`,
+    '',
+    line('Время накладывания', spell.castingTime),
+    line('Дистанция', spell.range),
+    line('Компоненты', spell.components),
+    line('Длительность', spell.duration),
+    line('Классы', spell.classes.join(', ')),
+    '',
+    spell.descriptionMarkdown.trim()
+  ].filter(item => item !== null).join('\n').replace(/\n{3,}/g, '\n\n');
+}
+
+function spellToHtml(spell) {
+  const line = (label, value) => value ? `<b>${label}:</b> ${escapeHtml(value)}<br>` : '';
+  const body = renderMarkdown(spell.descriptionMarkdown)
+    .replace(/<table>/g, '<table border="1" cellspacing="0" cellpadding="4">');
+  return `<p><b>${escapeHtml(spell.nameRu)}</b>${spell.nameEn ? ` <i>[${escapeHtml(spell.nameEn)}]</i>` : ''}<br>` +
+    `<i>${levelLabel(spell.level)}${spell.school ? ', ' + escapeHtml(spell.school) : ''}${spell.ritual ? ' (ритуал)' : ''}</i></p>` +
+    `<p>${line('Время накладывания', spell.castingTime)}${line('Дистанция', spell.range)}${line('Компоненты', spell.components)}` +
+    `${line('Длительность', spell.duration)}${line('Классы', spell.classes.join(', '))}</p>` + body;
+}
+
+async function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    await navigator.clipboard.writeText(text);
+    return;
+  }
+  const textarea = document.createElement('textarea');
+  textarea.value = text;
+  textarea.style.position = 'fixed';
+  textarea.style.left = '-9999px';
+  document.body.appendChild(textarea);
+  textarea.select();
+  const copied = document.execCommand('copy');
+  textarea.remove();
+  if (!copied) throw new Error('Браузер не разрешил копирование');
+}
+
+async function copySpell(spell) {
+  const html = spellToHtml(spell);
+  const text = spellToMarkdown(spell);
+
+  if (navigator.clipboard && window.ClipboardItem && window.isSecureContext) {
+    try {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], { type: 'text/html' }),
+        'text/plain': new Blob([text], { type: 'text/plain' })
+      })]);
+      return;
+    } catch {}
+  }
+
+  const onCopy = event => {
+    event.clipboardData.setData('text/html', html);
+    event.clipboardData.setData('text/plain', text);
+    event.preventDefault();
+  };
+  document.addEventListener('copy', onCopy);
+  const copied = document.execCommand('copy');
+  document.removeEventListener('copy', onCopy);
+  if (!copied) await copyText(text);
+}
+
+// ---------- Предложение удаления ----------
+function requestDelete(spell) {
+  const repo = getRepo();
+  if (!repo) {
+    alert('Не удалось определить репозиторий. Впишите его в константу GITHUB_REPO в коде сайта.');
+    return;
+  }
+  const body = [
+    '### Заклинание для удаления', spell.nameRu, '',
+    '### ID', spell.id || '-', '',
+    '### Причина', '(напишите, почему заклинание нужно удалить)'
+  ].join('\n');
+
+  window.open(
+    `https://github.com/${repo}/issues/new?title=${encodeURIComponent('Удалить заклинание: ' + spell.nameRu)}&body=${encodeURIComponent(body)}`,
+    '_blank',
+    'noopener'
+  );
+}
+
+spellsLayout.addEventListener('click', async event => {
+  const selectButton = event.target.closest('[data-select-spell]');
+  if (selectButton) { selectSpell(Number(selectButton.dataset.selectSpell)); return; }
+
+  if (event.target.closest('[data-close-detail]')) { closeDetail(); return; }
+
+  const deleteButton = event.target.closest('[data-request-delete]');
+  if (deleteButton) {
+    const spell = SPELLS[Number(deleteButton.dataset.requestDelete)];
+    if (spell) requestDelete(spell);
+    return;
+  }
+
+  const copyButton = event.target.closest('[data-copy-spell]');
+  if (!copyButton) return;
+  const spell = SPELLS[Number(copyButton.dataset.copySpell)];
+  if (!spell) return;
+
+  const originalText = copyButton.textContent;
+  try {
+    await copySpell(spell);
+    copyButton.textContent = 'Скопировано!';
+    setTimeout(() => { copyButton.textContent = originalText; }, 1200);
+  } catch {
+    alert('Не удалось скопировать. Проверьте разрешение браузера на копирование.');
+  }
+});
+
+// ---------- Предложение нового заклинания через GitHub Issues ----------
+const spellEditor = document.getElementById('spellEditor');
+const fallbackBody = document.getElementById('fallbackBody');
+
+function buildEditor() {
+  const levelSelect = document.getElementById('levelSelect');
+  levelSelect.innerHTML = '';
+  for (let level = 0; level <= 9; level++) {
+    levelSelect.add(new Option(level === 0 ? 'Заговор' : `${level} круг`, String(level)));
+  }
+
+  const schoolSelect = document.getElementById('schoolSelect');
+  schoolSelect.innerHTML = '';
+  SCHOOLS.forEach(school => schoolSelect.add(new Option(school, school)));
+
+  const classNames = [...new Set([...STANDARD_CLASSES, ...SPELLS.flatMap(s => s.classes)])]
+    .sort((a, b) => a.localeCompare(b, 'ru'));
+  document.getElementById('classChecks').innerHTML = classNames
+    .map(name => `<label><input type="checkbox" name="classes" value="${escapeHtml(name)}"> ${escapeHtml(name)}</label>`)
+    .join('');
+
+  const fillList = (id, key) => {
+    const values = [...new Set(SPELLS.map(s => s[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ru'));
+    document.getElementById(id).innerHTML = values.map(v => `<option value="${escapeHtml(v)}"></option>`).join('');
+  };
+  fillList('castingTimeList', 'castingTime');
+  fillList('rangeList', 'range');
+  fillList('durationList', 'duration');
+}
+
+function closeEditor() {
+  spellEditor.reset();
+  fallbackBody.hidden = true;
+  fallbackBody.value = '';
+  spellEditor.hidden = true;
+}
+
+document.getElementById('addSpellBtn').addEventListener('click', () => {
+  const wasHidden = spellEditor.hidden;
+  closeEditor();
+  if (wasHidden) {
+    spellEditor.hidden = false;
+    spellEditor.querySelector('[name="ru"]').focus();
+  }
+});
+document.getElementById('cancelSpellBtn').addEventListener('click', closeEditor);
+
+function buildIssueBody(spell) {
+  return [
+    '### Название на русском', spell.ru, '',
+    '### Название на английском', spell.en || '-', '',
+    '### Круг', String(spell.level), '',
+    '### Школа', spell.school, '',
+    '### Классы', spell.classes.join(', ') || '-', '',
+    '### Время накладывания', spell.castingTime || '-', '',
+    '### Дистанция', spell.range || '-', '',
+    '### Компоненты', spell.components || '-', '',
+    '### Длительность', spell.duration || '-', '',
+    '### Ритуал', spell.ritual ? 'да' : 'нет', '',
+    '### Альтернативное', spell.alternative ? 'да' : 'нет', '',
+    '### Описание', spell.desc
+  ].join('\n');
+}
+
+spellEditor.addEventListener('submit', event => {
+  event.preventDefault();
+
+  const form = new FormData(spellEditor);
+  const text = name => String(form.get(name) ?? '').trim();
+
+  const classes = [
+    ...form.getAll('classes').map(String),
+    ...text('extraClasses').split(',').map(s => s.trim()).filter(Boolean)
+  ];
+
+  const spell = {
+    ru: text('ru'),
+    en: text('en'),
+    level: parseInt(text('level'), 10) || 0,
+    school: text('school'),
+    classes: [...new Set(classes)],
+    castingTime: text('castingTime'),
+    range: text('range'),
+    components: text('components'),
+    duration: text('duration'),
+    ritual: form.get('ritual') === 'on',
+    alternative: form.get('alternative') === 'on',
+    desc: text('desc')
+  };
+
+  if (!spell.ru || !spell.desc) {
+    alert('Заполните название и описание заклинания.');
+    return;
+  }
+
+  const repo = getRepo();
+  if (!repo) {
+    alert('Не удалось определить репозиторий. Впишите его в константу GITHUB_REPO в коде сайта.');
+    return;
+  }
+
+  const body = buildIssueBody(spell);
+  const base = `https://github.com/${repo}/issues/new?title=${encodeURIComponent('Заклинание: ' + spell.ru)}`;
+  const fullUrl = `${base}&body=${encodeURIComponent(body)}`;
+
+  if (fullUrl.length <= MAX_URL_LENGTH) {
+    window.open(fullUrl, '_blank', 'noopener');
+    closeEditor();
+    return;
+  }
+
+  // Длинный текст: копируем в буфер, в обращение его вставит сам человек
+  const copying = copyText(body);
+  window.open(
+    `${base}&body=${encodeURIComponent('Вставьте сюда скопированный текст (Ctrl+V) и нажмите Submit new issue.')}`,
+    '_blank',
+    'noopener'
+  );
+
+  copying
+    .then(() => {
+      alert('Текст заклинания скопирован. Вставьте его в поле обращения на GitHub (Ctrl+V) и нажмите Submit new issue.');
+      closeEditor();
+    })
+    .catch(() => {
+      fallbackBody.value = body;
+      fallbackBody.hidden = false;
+      fallbackBody.select();
+      alert('Не удалось скопировать автоматически. Скопируйте текст из нижнего поля вручную и вставьте его в обращение на GitHub.');
+    });
+});
+
+// ---------- Тема и запуск ----------
+document.getElementById('themeToggle').addEventListener('click', () => {
+  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  try { localStorage.setItem('dnd-feat-theme', next); } catch {}
+});
+
+// Высота шапки нужна, чтобы панель заклинания не пряталась под ней
+function updateHeaderOffset() {
+  const header = document.querySelector('header');
+  if (header) document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+}
+updateHeaderOffset();
+window.addEventListener('resize', updateHeaderOffset);
+window.addEventListener('load', updateHeaderOffset);
+
+// На узком экране фильтры свёрнуты, на широком раскрыты
+document.getElementById('filtersBox').open = window.innerWidth > 700;
+
+applyViewUi();
+cardsGrid.innerHTML = '<div class="empty-state">Загрузка заклинаний…</div>';
+loadSpells()
+  .then(() => {
+    buildFilters();
+    buildEditor();
+    render();
+  })
+  .catch(error => {
+    console.error('Не удалось загрузить spells.json:', error);
+    counterText.textContent = '';
+    cardsGrid.innerHTML = '<div class="empty-state">Не удалось загрузить список заклинаний (spells.json). Если вы открыли файл прямо с диска, запустите сайт через GitHub Pages или локальный сервер.</div>';
+  });
+</script>
+</body>
+</html>
