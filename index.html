@@ -805,7 +805,7 @@ function spellCardHtml(spell, { back = false } = {}) {
       </dl>
       <div class="spell-body">${renderMarkdown(spell.descriptionMarkdown)}</div>
       <!-- Показ оригинала на английском -->
-      ${spell.originalText ? <details class="spell-original"><summary>Оригинал на английском</summary><div class="spell-original-text">${escapeHtml(spell.originalText)}</div></details> : ''}
+      ${spell.originalText ? `<details class="spell-original"><summary>Оригинал на английском</summary><div class="spell-original-text">${escapeHtml(spell.originalText)}</div></details>` : ''}
       <!-- Конец блока показа оригинала на английском -->
       <div class="spell-actions">
         <button type="button" class="btn" data-copy-spell="${index}">Скопировать</button>
