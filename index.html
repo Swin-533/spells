@@ -336,11 +336,12 @@
     margin-top: 0.55rem;
     padding-top: 0.55rem;
     border-top: 1px dashed var(--border);
-    white-space: pre-wrap;
     color: var(--text-muted);
     line-height: 1.5;
     overflow-wrap: anywhere;
   }
+  details.spell-original .spell-original-text { font-size: 0.85rem; }
+  details.spell-original .spell-original-text strong { color: var(--text); }
   /* Конец блока показа оригинала на английском */
   
   .spell-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
@@ -364,11 +365,106 @@
     .detail-back { display: inline-flex; }
   }
   @media (max-width: 600px) {
+    header { padding: 0.6rem 1rem; }
+    .header-inner { flex-direction: column; align-items: stretch; gap: 0.5rem; }
+    .title-block h1 { font-size: 1.2rem; }
+    .title-block p { display: none; }
+    .header-right { flex-wrap: nowrap; justify-content: space-between; }
+    .nav-tabs { flex-wrap: nowrap; }
     main { padding: 1rem; }
     .cards-grid { grid-template-columns: 1fr; }
     .form-grid { grid-template-columns: 1fr; }
     .filter-label { min-width: 100%; }
   }
+
+  /* Вкладки между справочниками */
+  .header-right { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+  .nav-tabs { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+  .nav-tab {
+    text-decoration: none;
+    color: var(--text);
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .nav-tab:hover { border-color: var(--accent); }
+  .nav-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; pointer-events: none; }
+
+  /* Моя книга заклинаний */
+  .fav-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.35rem;
+    line-height: 1;
+    color: var(--text-muted);
+    padding: 0 0.15rem;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+  .fav-btn:hover { color: var(--accent); }
+  .fav-btn.on { color: var(--accent); }
+  .spell-head-tools { display: flex; align-items: center; gap: 0.35rem; flex-shrink: 0; }
+  .spell-row { display: flex; gap: 0.3rem; align-items: stretch; }
+  .spell-row .spell-list-item { flex: 1; min-width: 0; width: auto; }
+  .spell-row .fav-btn {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0 0.6rem;
+  }
+  .spell-row .fav-btn:hover { border-color: var(--accent); }
+
+  /* Кнопки-кости в тексте и всплывающие броски */
+  .dice-roll {
+    font: inherit;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--badge-bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0 0.35rem;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .dice-roll:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .toasts {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 300;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: min(92vw, 360px);
+    pointer-events: none;
+  }
+  .toast {
+    pointer-events: auto;
+    cursor: pointer;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    padding: 0.55rem 0.8rem;
+    font-size: 0.92rem;
+    animation: toast-in 0.18s ease-out;
+    transition: opacity 0.25s, transform 0.25s;
+  }
+  .toast .toast-total { font-size: 1.25rem; font-weight: 700; color: var(--accent); }
+  .toast .toast-detail { color: var(--text-muted); }
+  .toast.out { opacity: 0; transform: translateY(6px); }
+  @keyframes toast-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (max-width: 600px) {
+    .toasts { left: 50%; right: auto; transform: translateX(-50%); bottom: calc(1rem + env(safe-area-inset-bottom, 0px)); width: calc(100vw - 2rem); }
+  }
+  @media (prefers-reduced-motion: reduce) { .toast { animation: none; transition: none; } }
 </style>
 </head>
 <body>
@@ -379,7 +475,13 @@
       <h1>Сборник заклинаний</h1>
       <p>Хоумбрю D&amp;D 5e</p>
     </div>
-    <button type="button" class="btn" id="themeToggle">Тема</button>
+    <div class="header-right">
+      <nav class="nav-tabs" aria-label="Справочники">
+        <a class="nav-tab" href="https://swin-533.github.io/feat/">Черты</a>
+        <a class="nav-tab active" href="./" aria-current="page">Заклинания</a>
+      </nav>
+      <button type="button" class="btn" id="themeToggle">Тема</button>
+    </div>
   </div>
 </header>
 
@@ -398,8 +500,11 @@
       <div class="filter-group"><span class="filter-label">Уровень:</span><span id="levelChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Школа:</span><span id="schoolChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Классы:</span><span id="classChips" class="filter-group" style="margin:0"></span></div>
+      <div class="filter-group"><span class="filter-label">Тип урона:</span><span id="damageChips" class="filter-group" style="margin:0"></span></div>
+      <div class="filter-group"><span class="filter-label">Спасбросок:</span><span id="saveChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group">
         <span class="filter-label">Особенности:</span>
+        <button type="button" class="chip" data-flag="favorites" id="favChip">Только моя книга</button>
         <button type="button" class="chip" data-flag="ritual">Ритуал</button>
         <button type="button" class="chip" data-flag="concentration">Концентрация</button>
         <button type="button" class="chip" data-flag="alternative">Альтернативные</button>
@@ -457,6 +562,9 @@
       <label class="field full">Описание
         <textarea name="desc" required placeholder="Текст заклинания. Пустая строка начинает новый абзац. **Жирный**, *курсив*, списки через «- »."></textarea>
       </label>
+      <label class="field full">Оригинал на английском (необязательно)
+        <textarea name="original" placeholder="Исходный английский текст заклинания. Можно вставить как есть, например из PDF."></textarea>
+      </label>
     </div>
     <datalist id="castingTimeList"></datalist>
     <datalist id="rangeList"></datalist>
@@ -478,6 +586,8 @@
   </div>
 </main>
 
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
 <footer>Неофициальный фанатский справочник. Права на оригинальные материалы принадлежат Wizards of the Coast и авторам хоумбрю.</footer>
 
 <script>
@@ -493,6 +603,76 @@ const SCHOOLS = ['Ограждение', 'Вызов', 'Прорицание', '
 const STANDARD_CLASSES = ['Бард', 'Варвар', 'Волшебник', 'Воин', 'Друид', 'Жрец', 'Изобретатель', 'Колдун', 'Монах', 'Паладин', 'Плут', 'Следопыт', 'Чародей'];
 
 let SPELLS = [];
+
+// ---------- Тип урона и спасбросок: определяются на лету по тексту ----------
+// Для каждого типа: ru — основы слов в русском описании, en — слово в английском оригинале.
+const DAMAGE_TYPES = [
+  { id: 'fire', label: 'Огонь', ru: 'огн[а-яё]*|огон[а-яё]*|пламен[а-яё]*', en: 'fire' },
+  { id: 'cold', label: 'Холод', ru: 'холод[а-яё]*|ледян[а-яё]*', en: 'cold' },
+  { id: 'lightning', label: 'Электричество', ru: 'электричеств[а-яё]*|электрическ[а-яё]*|молни[а-яё]*', en: 'lightning' },
+  { id: 'acid', label: 'Кислота', ru: 'кислот[а-яё]*', en: 'acid' },
+  { id: 'poison', label: 'Яд', ru: 'яд[а-яё]*|ядовит[а-яё]*', en: 'poison' },
+  { id: 'thunder', label: 'Звук', ru: 'звук[а-яё]*|гром[а-яё]*', en: 'thunder' },
+  { id: 'radiant', label: 'Излучение', ru: 'излучени[а-яё]*|лучист[а-яё]*', en: 'radiant' },
+  { id: 'necrotic', label: 'Некротическая энергия', ru: 'некротическ[а-яё]*(?:\\s+энерги[а-яё]*)?', en: 'necrotic' },
+  { id: 'psychic', label: 'Психическая энергия', ru: 'психическ[а-яё]*(?:\\s+энерги[а-яё]*)?', en: 'psychic' },
+  { id: 'force', label: 'Силовое поле', ru: 'силов[а-яё]*(?:\\s+пол[а-яё]*)?', en: 'force' },
+  { id: 'bludgeoning', label: 'Дробящий', ru: 'дробящ[а-яё]*', en: 'bludgeoning', anywhere: true },
+  { id: 'piercing', label: 'Колющий', ru: 'колющ[а-яё]*', en: 'piercing', anywhere: true },
+  { id: 'slashing', label: 'Рубящий', ru: 'рубящ[а-яё]*', en: 'slashing', anywhere: true }
+].map(type => {
+  const word = `(?:${type.ru})`;
+  return {
+    ...type,
+    // «урон огнём», «огненный урон», «урон от огня»
+    ruDirect: new RegExp(`(?:^|[^а-яё])${word}\\s+урон|(?:^|[^а-яё])урон[а-яё]*\\s+(?:(?:от|типа)\\s+)?${word}`, 'i'),
+    // слово как таковое: для перечислений и для дробящего/колющего/рубящего
+    ruWord: new RegExp(`(?:^|[^а-яё])${word}`, 'i'),
+    enDirect: new RegExp(`(?:^|[^a-z])${type.en}\\s+damage`, 'i'),
+    enWord: new RegExp(`(?:^|[^a-z])${type.en}(?![a-z])`, 'i')
+  };
+});
+
+const SAVE_TYPES = [
+  { id: 'str', label: 'Сила', ru: 'сил(?:а|ы|е|у|ой|ою)(?![а-яё])', en: 'strength' },
+  { id: 'dex', label: 'Ловкость', ru: 'ловкост[а-яё]*', en: 'dexterity' },
+  { id: 'con', label: 'Телосложение', ru: 'телосложени[а-яё]*', en: 'constitution' },
+  { id: 'int', label: 'Интеллект', ru: 'интеллект[а-яё]*', en: 'intelligence' },
+  { id: 'wis', label: 'Мудрость', ru: 'мудрост[а-яё]*', en: 'wisdom' },
+  { id: 'cha', label: 'Харизма', ru: 'харизм[а-яё]*', en: 'charisma' }
+].map(type => ({
+  ...type,
+  ruRe: new RegExp(`(?:^|[^а-яё])${type.ru}`, 'i'),
+  enRe: new RegExp(`(?:^|[^a-z])${type.en}\\s+sav(?:ing throw|e)`, 'i')
+}));
+
+function detectTags(description, original) {
+  const flat = text => String(text).replace(/[*_]/g, '').replace(/\s+/g, ' ').toLowerCase();
+  const ru = flat(description);
+  const en = flat(original);
+
+  // «…выберите один из типов урона: кислота, холод, огонь…»
+  const ruLists = [...ru.matchAll(/тип[а-яё]*\s+урона([^.]{0,200})/g)].map(m => m[1]);
+  const enLists = [...en.matchAll(/damage\s+types?([^.]{0,200})/g)].map(m => m[1]);
+  // «…урон психической энергией и некротической энергией»: типы после слова «урон» в пределах предложения
+  const ruWindows = [...ru.matchAll(/урон[а-яё]*([^.;]{0,70})/g)].map(m => m[1]);
+  const damage = DAMAGE_TYPES.filter(type =>
+    type.ruDirect.test(ru) ||
+    ruWindows.some(part => type.ruWord.test(part)) ||
+    (type.anywhere && type.ruWord.test(ru)) ||
+    ruLists.some(part => type.ruWord.test(part)) ||
+    type.enDirect.test(en) ||
+    enLists.some(part => type.enWord.test(part))
+  ).map(type => type.id);
+
+  // «…совершает спасбросок Ловкости или Силы»
+  const saveWindows = [...ru.matchAll(/спасбро[а-яё]*([^.;]{0,80})/g)].map(m => m[1]);
+  const saves = SAVE_TYPES.filter(type =>
+    saveWindows.some(part => type.ruRe.test(part)) || type.enRe.test(en)
+  ).map(type => type.id);
+
+  return { damage, saves };
+}
 
 function levelLabel(level) {
   return level === 0 ? 'Заговор' : `${level} круг`;
@@ -516,6 +696,7 @@ function escapeHtml(value) {
 function normalizeSpell(raw) {
   const level = Math.min(9, Math.max(0, parseInt(raw.level, 10) || 0));
   const duration = String(raw.duration || '');
+  const tags = detectTags(raw.descriptionMarkdown || '', raw.originalText || '');
   return {
     id: String(raw.id || ''),
     nameRu: String(raw.nameRu),
@@ -530,6 +711,8 @@ function normalizeSpell(raw) {
     components: String(raw.components || ''),
     duration,
     concentration: /концентрац|concentration/i.test(duration),
+    damage: tags.damage,
+    saves: tags.saves,
     descriptionMarkdown: String(raw.descriptionMarkdown || ''),
     // Показ оригинала на английском
     originalText: String(raw.originalText || '').trim()
@@ -545,13 +728,25 @@ async function loadSpells() {
 }
 
 // ---------- Markdown -> безопасный HTML ----------
+// Формулы костей: 1к6, 2к8 + 3, 1к4 - 1 (а в английском оригинале 1d6). Кнопку получают только они.
+const DICE_RE = /(^|[^A-Za-zА-Яа-яЁё0-9_])(\d*)([кdD])(\d+)(?:(\s*)([+\-−–])(\s*)(\d+)(?![\dкdD]))?(?![A-Za-zА-Яа-яЁё0-9_])/g;
+
+function diceButton(match, before, count, letter, sides, gap1, sign, gap2, modifier) {
+  const n = count ? parseInt(count, 10) : 1;
+  const signed = modifier ? (sign === '+' ? Number(modifier) : -Number(modifier)) : 0;
+  const shown = `${count}${letter}${sides}` + (modifier ? ` ${sign === '+' ? '+' : '-'} ${modifier}` : '');
+  const written = match.slice(before.length);
+  return `${before}<button type="button" class="dice-roll" data-dice="${n};${sides};${signed}" data-label="${shown}" title="Бросить ${shown}">${written}</button>`;
+}
+
 function inlineMd(escaped) {
   return escaped
     .replace(/\*\*\*(.+?)\*\*\*/g, '<strong><em>$1</em></strong>')
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/__(.+?)__/g, '<strong>$1</strong>')
     .replace(/\*(?=\S)([^*]+?)\*/g, '<em>$1</em>')
-    .replace(/(^|[\s(])_(\S[^_]*?)_(?=$|[\s.,;:!?)])/g, '$1<em>$2</em>');
+    .replace(/(^|[\s(])_(\S[^_]*?)_(?=$|[\s.,;:!?)])/g, '$1<em>$2</em>')
+    .replace(DICE_RE, diceButton);
 }
 
 function splitTableRow(line) {
@@ -628,6 +823,93 @@ function renderMarkdown(markdown) {
   return html.join('');
 }
 
+// ---------- Оригинал на английском ----------
+// Текст, скопированный из PDF, обычно разбит на строки фиксированной ширины и без разметки.
+// Склеиваем такие строки в абзацы, выделяем подписи (Classes: ...) и вводные слова
+// («Statistics.», «At Higher Levels.»), после чего отдаём тот же renderMarkdown.
+// Если в тексте уже есть пустые строки, он считается размеченным и не переделывается.
+function prepareOriginal(text) {
+  const source = String(text).replace(/\r\n/g, '\n').trim();
+  if (!source) return '';
+  if (/\n\s*\n/.test(source)) return source;
+
+  const lines = source.split('\n').map(line => line.trim()).filter(Boolean);
+  const maxLen = Math.max(...lines.map(line => line.length));
+  const isShort = line => line.length < maxLen * 0.85;
+  const labelRe = /^(Classes|Casting Time|Range|Components|Duration):\s*/i;
+  const bulletRe = /^([-*•]|\d+[.)])\s+/;
+  const endsSentence = /[.!?:”")\]]$/;
+  const startsSentence = /^[A-Z0-9“"(]/;
+  // Вводное слово абзаца: «Statistics. The ...», «At Higher Levels. When ...»
+  const runIn = /^([A-Z][\w'’&-]*(?:\s+(?:[A-Z][\w'’&-]*|of|the|and|in|to|a|for|&)){0,3})\.\s+(?=\S)/;
+
+  const blocks = [];
+  let start = 0;
+
+  // Название и строка «5th-level Conjuration» перед подписями
+  const firstLabel = lines.findIndex(line => labelRe.test(line));
+  if (firstLabel > 0 && firstLabel <= 3) {
+    lines.slice(0, firstLabel).forEach((line, i) => {
+      blocks.push({ kind: 'head', text: i === 0 ? `**${line}**` : `*${line}*`, last: line });
+    });
+    start = firstLabel;
+  }
+
+  let current = null;
+  for (let i = start; i < lines.length; i++) {
+    const line = lines[i];
+    const label = line.match(labelRe);
+
+    if (label) {
+      current = { kind: 'label', text: `**${label[1]}:** ${line.slice(label[0].length)}`, last: line };
+      blocks.push(current);
+      continue;
+    }
+    if (bulletRe.test(line)) {
+      current = { kind: 'bullet', text: line, last: line };
+      blocks.push(current);
+      continue;
+    }
+    if (line.startsWith('|')) {
+      current = { kind: 'table', text: line, last: line };
+      blocks.push(current);
+      continue;
+    }
+
+    let startNew = !current || current.kind === 'head' || current.kind === 'table';
+    if (!startNew) {
+      const prev = current.last;
+      startNew = current.kind === 'label'
+        ? isShort(prev)
+        : endsSentence.test(prev) && ((isShort(prev) && startsSentence.test(line)) || runIn.test(line));
+    }
+
+    if (startNew) {
+      current = { kind: 'para', text: line, last: line };
+      blocks.push(current);
+    } else {
+      current.text += ' ' + line;
+      current.last = line;
+    }
+  }
+
+  // «Statistics. The ...» -> «**Statistics.** The ...»
+  blocks.forEach(block => {
+    if (block.kind === 'para') block.text = block.text.replace(runIn, '**$1.** ');
+  });
+
+  // Пункты списка и строки таблицы идут подряд, остальное разделяется пустой строкой
+  return blocks.map((block, i) => {
+    if (i === 0) return block.text;
+    const same = block.kind === blocks[i - 1].kind && (block.kind === 'bullet' || block.kind === 'table');
+    return (same ? '\n' : '\n\n') + block.text;
+  }).join('');
+}
+
+function renderOriginal(text) {
+  return renderMarkdown(prepareOriginal(text));
+}
+
 // ---------- Поиск и фильтры ----------
 function norm(value) {
   return String(value).toLowerCase().replace(/ё/g, 'е');
@@ -659,7 +941,8 @@ function emptyState() {
   return {
     query: '', deep: false,
     levels: new Set(), schools: new Set(), classes: new Set(),
-    ritual: false, concentration: false, alternative: false
+    damages: new Set(), saves: new Set(),
+    favorites: false, ritual: false, concentration: false, alternative: false
   };
 }
 let state = emptyState();
@@ -677,6 +960,7 @@ const deepSearch = document.getElementById('deepSearch');
 
 function activeFilterCount() {
   return state.levels.size + state.schools.size + state.classes.size +
+    state.damages.size + state.saves.size + (state.favorites ? 1 : 0) +
     (state.ritual ? 1 : 0) + (state.concentration ? 1 : 0) + (state.alternative ? 1 : 0);
 }
 
@@ -704,7 +988,9 @@ function buildFilters() {
   const levelBox = document.getElementById('levelChips');
   const schoolBox = document.getElementById('schoolChips');
   const classBox = document.getElementById('classChips');
-  levelBox.innerHTML = schoolBox.innerHTML = classBox.innerHTML = '';
+  const damageBox = document.getElementById('damageChips');
+  const saveBox = document.getElementById('saveChips');
+  levelBox.innerHTML = schoolBox.innerHTML = classBox.innerHTML = damageBox.innerHTML = saveBox.innerHTML = '';
 
   for (let level = 0; level <= 9; level++) {
     makeChip(levelBox, level === 0 ? 'Заговор' : String(level), level, state.levels);
@@ -713,12 +999,16 @@ function buildFilters() {
 
   const classes = [...new Set(SPELLS.flatMap(s => s.classes))].sort((a, b) => a.localeCompare(b, 'ru'));
   classes.forEach(name => makeChip(classBox, name, name, state.classes));
+  DAMAGE_TYPES.forEach(type => makeChip(damageBox, type.label, type.id, state.damages));
+  SAVE_TYPES.forEach(type => makeChip(saveBox, type.label, type.id, state.saves));
 }
 
 function syncFilterUi() {
   document.querySelectorAll('#levelChips .chip').forEach(c => c.classList.toggle('active', state.levels.has(Number(c.dataset.value))));
   document.querySelectorAll('#schoolChips .chip').forEach(c => c.classList.toggle('active', state.schools.has(c.dataset.value)));
   document.querySelectorAll('#classChips .chip').forEach(c => c.classList.toggle('active', state.classes.has(c.dataset.value)));
+  document.querySelectorAll('#damageChips .chip').forEach(c => c.classList.toggle('active', state.damages.has(c.dataset.value)));
+  document.querySelectorAll('#saveChips .chip').forEach(c => c.classList.toggle('active', state.saves.has(c.dataset.value)));
   document.querySelectorAll('.chip[data-flag]').forEach(c => c.classList.toggle('active', state[c.dataset.flag]));
   updateFiltersSummary();
 }
@@ -744,6 +1034,51 @@ document.getElementById('resetBtn').addEventListener('click', () => {
   render();
 });
 
+// ---------- Моя книга заклинаний ----------
+const FAV_KEY = 'dnd-spell-favs';
+let favSet = new Set();
+try { favSet = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '[]')); } catch {}
+
+// Заклинание узнаётся по id, а если id в базе поменялся, то по русскому названию
+function favKeys(spell) {
+  return [spell.id && `id:${spell.id}`, `name:${norm(spell.nameRu)}`].filter(Boolean);
+}
+function isFav(spell) {
+  return favKeys(spell).some(key => favSet.has(key));
+}
+function saveFavs() {
+  try { localStorage.setItem(FAV_KEY, JSON.stringify([...favSet])); } catch {}
+}
+function favCount() {
+  return SPELLS.filter(isFav).length;
+}
+function updateFavChip() {
+  document.getElementById('favChip').textContent = `Только моя книга (${favCount()})`;
+}
+function favButtonHtml(spell, index) {
+  const on = isFav(spell);
+  return `<button type="button" class="fav-btn${on ? ' on' : ''}" data-fav="${index}" aria-pressed="${on}"
+    title="${on ? 'Убрать из моей книги' : 'Добавить в мою книгу'}" aria-label="${on ? 'Убрать из моей книги' : 'Добавить в мою книгу'}">${on ? '★' : '☆'}</button>`;
+}
+function toggleFav(index) {
+  const spell = SPELLS[index];
+  if (!spell) return;
+  const wasOn = isFav(spell);
+  favKeys(spell).forEach(key => wasOn ? favSet.delete(key) : favSet.add(key));
+  saveFavs();
+
+  const on = !wasOn;
+  document.querySelectorAll(`[data-fav="${index}"]`).forEach(button => {
+    button.classList.toggle('on', on);
+    button.setAttribute('aria-pressed', String(on));
+    button.textContent = on ? '★' : '☆';
+    button.title = on ? 'Убрать из моей книги' : 'Добавить в мою книгу';
+    button.setAttribute('aria-label', button.title);
+  });
+  updateFavChip();
+  if (state.favorites) render();
+}
+
 function filterSpells() {
   const tokens = words(state.query);
   const rank = new Map();
@@ -752,6 +1087,9 @@ function filterSpells() {
     if (state.levels.size && !state.levels.has(spell.level)) return false;
     if (state.schools.size && !state.schools.has(spell.school)) return false;
     if (state.classes.size && !spell.classes.some(c => state.classes.has(c))) return false;
+    if (state.damages.size && !spell.damage.some(t => state.damages.has(t))) return false;
+    if (state.saves.size && !spell.saves.some(t => state.saves.has(t))) return false;
+    if (state.favorites && !isFav(spell)) return false;
     if (state.ritual && !spell.ritual) return false;
     if (state.concentration && !spell.concentration) return false;
     if (state.alternative && !spell.alternative) return false;
@@ -792,7 +1130,7 @@ function spellCardHtml(spell, { back = false } = {}) {
       ${back ? '<button type="button" class="btn detail-back" data-close-detail>← К списку</button>' : ''}
       <div class="spell-header">
         <h2 class="spell-title">${escapeHtml(spell.nameRu)}</h2>
-        ${badgesHtml(spell)}
+        <span class="spell-head-tools">${badgesHtml(spell)}${favButtonHtml(spell, index)}</span>
       </div>
       ${spell.nameEn ? `<div class="spell-en">[${escapeHtml(spell.nameEn)}]</div>` : ''}
       <div class="spell-meta">${levelLabel(spell.level)}${spell.school ? ' · ' + escapeHtml(spell.school) : ''}${spell.ritual ? ' · ритуал' : ''}</div>
@@ -805,7 +1143,7 @@ function spellCardHtml(spell, { back = false } = {}) {
       </dl>
       <div class="spell-body">${renderMarkdown(spell.descriptionMarkdown)}</div>
       <!-- Показ оригинала на английском -->
-      ${spell.originalText ? `<details class="spell-original"><summary>Оригинал на английском</summary><div class="spell-original-text">${escapeHtml(spell.originalText)}</div></details>` : ''}
+      ${spell.originalText ? `<details class="spell-original"><summary>Оригинал на английском</summary><div class="spell-original-text spell-body">${renderOriginal(spell.originalText)}</div></details>` : ''}
       <!-- Конец блока показа оригинала на английском -->
       <div class="spell-actions">
         <button type="button" class="btn" data-copy-spell="${index}">Скопировать</button>
@@ -819,7 +1157,9 @@ function render() {
   counterText.textContent = `Показано заклинаний: ${filtered.length} из ${SPELLS.length}`;
 
   if (filtered.length === 0) {
-    cardsGrid.innerHTML = '<div class="empty-state">По заданным параметрам заклинания не найдены. Попробуйте изменить запрос или сбросить фильтры.</div>';
+    cardsGrid.innerHTML = state.favorites && favCount() === 0
+      ? '<div class="empty-state">Ваша книга заклинаний пока пуста. Нажмите ☆ у заклинания, чтобы добавить его.</div>'
+      : '<div class="empty-state">По заданным параметрам заклинания не найдены. Попробуйте изменить запрос или сбросить фильтры.</div>';
     return;
   }
 
@@ -833,14 +1173,18 @@ function render() {
         heading = `<div class="level-heading">${textMatch ? 'В описании · ' : ''}${levelLabel(spell.level)}</div>`;
         lastKey = key;
       }
+      const index = SPELLS.indexOf(spell);
       return `${heading}
-        <button type="button" class="spell-list-item${spell === selectedSpell ? ' active' : ''}" data-select-spell="${SPELLS.indexOf(spell)}">
-          <span class="sli-names">
-            <span class="sli-name">${escapeHtml(spell.nameRu)}</span>
-            ${spell.nameEn ? `<span class="sli-en">${escapeHtml(spell.nameEn)}</span>` : ''}
-          </span>
-          ${badgesHtml(spell)}
-        </button>`;
+        <div class="spell-row">
+          <button type="button" class="spell-list-item${spell === selectedSpell ? ' active' : ''}" data-select-spell="${index}">
+            <span class="sli-names">
+              <span class="sli-name">${escapeHtml(spell.nameRu)}</span>
+              ${spell.nameEn ? `<span class="sli-en">${escapeHtml(spell.nameEn)}</span>` : ''}
+            </span>
+            ${badgesHtml(spell)}
+          </button>
+          ${favButtonHtml(spell, index)}
+        </div>`;
     }).join('');
   } else {
     cardsGrid.innerHTML = filtered.map(spell => spellCardHtml(spell)).join('');
@@ -917,6 +1261,7 @@ function spellToMarkdown(spell) {
 function spellToHtml(spell) {
   const line = (label, value) => value ? `<b>${label}:</b> ${escapeHtml(value)}<br>` : '';
   const body = renderMarkdown(spell.descriptionMarkdown)
+    .replace(/<button[^>]*>([^<]*)<\/button>/g, '$1')
     .replace(/<table>/g, '<table border="1" cellspacing="0" cellpadding="4">');
   return `<p><b>${escapeHtml(spell.nameRu)}</b>${spell.nameEn ? ` <i>[${escapeHtml(spell.nameEn)}]</i>` : ''}<br>` +
     `<i>${levelLabel(spell.level)}${spell.school ? ', ' + escapeHtml(spell.school) : ''}${spell.ritual ? ' (ритуал)' : ''}</i></p>` +
@@ -985,7 +1330,64 @@ function requestDelete(spell) {
   );
 }
 
+// ---------- Бросок костей ----------
+const toastBox = document.getElementById('toasts');
+
+function showToast(label, total, detail) {
+  const toast = document.createElement('div');
+  toast.className = 'toast';
+  toast.setAttribute('role', 'status');
+
+  const title = document.createElement('span');
+  title.textContent = `Бросок ${label}:`;
+  const sum = document.createElement('strong');
+  sum.className = 'toast-total';
+  sum.textContent = String(total);
+  toast.append(title, ' ', sum);
+
+  if (detail) {
+    const part = document.createElement('span');
+    part.className = 'toast-detail';
+    part.textContent = `(${detail})`;
+    toast.append(' ', part);
+  }
+
+  toastBox.appendChild(toast);
+  while (toastBox.children.length > 4) toastBox.firstElementChild.remove();
+
+  const close = () => {
+    toast.classList.add('out');
+    setTimeout(() => toast.remove(), 300);
+  };
+  toast.addEventListener('click', close);
+  setTimeout(close, 4500);
+}
+
+function rollFromButton(button) {
+  const [count, sides, modifier] = button.dataset.dice.split(';').map(Number);
+  const label = button.dataset.label;
+
+  if (!(count >= 1 && count <= 100 && sides >= 2 && sides <= 1000)) {
+    showToast(label, '—', 'так много костей не бросить');
+    return;
+  }
+
+  const rolls = Array.from({ length: count }, () => 1 + Math.floor(Math.random() * sides));
+  const total = rolls.reduce((sum, value) => sum + value, 0) + modifier;
+
+  let detail = rolls.length > 20 ? `${rolls.length} костей` : rolls.join(' + ');
+  if (modifier) detail += ` ${modifier > 0 ? '+' : '-'} ${Math.abs(modifier)}`;
+  // Одна кость без модификатора: сумма и есть результат, скобки не нужны
+  showToast(label, total, rolls.length > 1 || modifier ? detail : '');
+}
+
 spellsLayout.addEventListener('click', async event => {
+  const diceButtonEl = event.target.closest('[data-dice]');
+  if (diceButtonEl) { rollFromButton(diceButtonEl); return; }
+
+  const favButton = event.target.closest('[data-fav]');
+  if (favButton) { toggleFav(Number(favButton.dataset.fav)); return; }
+
   const selectButton = event.target.closest('[data-select-spell]');
   if (selectButton) { selectSpell(Number(selectButton.dataset.selectSpell)); return; }
 
@@ -1073,7 +1475,8 @@ function buildIssueBody(spell) {
     '### Длительность', spell.duration || '-', '',
     '### Ритуал', spell.ritual ? 'да' : 'нет', '',
     '### Альтернативное', spell.alternative ? 'да' : 'нет', '',
-    '### Описание', spell.desc
+    '### Описание', spell.desc, '',
+    '### Оригинал на английском', spell.original || '-'
   ].join('\n');
 }
 
@@ -1100,7 +1503,8 @@ spellEditor.addEventListener('submit', event => {
     duration: text('duration'),
     ritual: form.get('ritual') === 'on',
     alternative: form.get('alternative') === 'on',
-    desc: text('desc')
+    desc: text('desc'),
+    original: text('original')
   };
 
   if (!spell.ru || !spell.desc) {
@@ -1170,6 +1574,7 @@ loadSpells()
   .then(() => {
     buildFilters();
     buildEditor();
+    updateFavChip();
     render();
   })
   .catch(error => {
