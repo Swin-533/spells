@@ -30,6 +30,7 @@ HEADINGS = {
     'Ритуал': 'ritual',
     'Альтернативное': 'alternative',
     'Описание': 'desc',
+    'Оригинал на английском': 'original',
 }
 
 
@@ -108,10 +109,11 @@ def main():
         'components': clean(data.get('components', '')),
         'duration': clean(data.get('duration', '')),
         'descriptionMarkdown': description,
-        'originalText': '',
+        'originalText': clean(data.get('original', '')),
     }
 
-    if len(name_ru) > 120 or len(spell['nameEn']) > 120 or len(description) > 20000:
+    if (len(name_ru) > 120 or len(spell['nameEn']) > 120 or len(description) > 20000
+            or len(spell['originalText']) > 20000):
         fail('слишком длинное название или описание.')
 
     spells = json.loads(SPELLS_FILE.read_text(encoding='utf-8'))
