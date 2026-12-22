@@ -20,5 +20,6 @@
   "components": "В, С",
   "duration": "Концентрация, вплоть до 1 минуты",
   "descriptionMarkdown": "Вы чертите в воздухе защитный знак. Пока действует заклинание, каждый раз, когда вы получаете дробящий, колющий или рубящий урон, вы можете уменьшить этот урон на 1к4.",
-  "originalText": "Blade Ward ALT\nAbjuration Cantrip\nClasses: Bard, Magus, Psion, Shaman, Sorcerer, Warlock,\nWizard\nCasting Time: 1 bonus action\nRange: Self\nComponents: V, S\nDuration: Concentration, up to 1 minute\nYou trace a sigil of warding into the air. Whenever you take\nbludgeoning, piercing, or slashing damage for the duration of\nthis spell, you can reduce the damage you would take by 1d4."
+  "originalText": "Blade Ward ALT\nAbjuration Cantrip\nClasses: Bard, Magus, Psion, Shaman, Sorcerer, Warlock,\nWizard\nCasting Time: 1 bonus action\nRange: Self\nComponents: V, S\nDuration: Concentration, up to 1 minute\nYou trace a sigil of warding into the air. Whenever you take\nbludgeoning, piercing, or slashing damage for the duration of\nthis spell, you can reduce the damage you would take by 1d4.",
+  "source": "Laserllama"
 }

@@ -85,6 +85,11 @@
   .btn:hover { border-color: var(--accent); }
   .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
   .btn.primary:hover { background: var(--accent-hover); }
+  .casting-note { position: relative; }
+  .casting-note > summary { cursor: pointer; list-style: none; }
+  .casting-note-body { position: absolute; right: 0; top: calc(100% + .4rem); width: min(430px, calc(100vw - 2rem)); max-height: 70vh; overflow: auto; padding: 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; box-shadow: var(--shadow); font-size: .82rem; line-height: 1.45; z-index: 110; }
+  .casting-note-body h3 { color: var(--accent); margin-bottom: .45rem; }
+  .casting-note-body p { margin: .45rem 0; }
   main { max-width: 1180px; margin: 0 auto; padding: 1.5rem; }
 
   /* Панель поиска и фильтров */
@@ -481,6 +486,17 @@
         <a class="nav-tab active" href="./" aria-current="page">Заклинания</a>
       </nav>
       <button type="button" class="btn" id="themeToggle">Тема</button>
+      <details class="casting-note">
+        <summary class="btn">Новые времена накладывания</summary>
+        <div class="casting-note-body">
+          <h3>NEW CASTING TIMES</h3>
+          <p>Multiple spells included in the laserllama spell compendium use the new casting times detailed below: On hit and 1 attack.</p>
+          <h3>ON HIT</h3>
+          <p>Spells with the casting time of "on hit" can be cast whenever you hit the specified target with a weapon attack during your turn, much like a Paladin's Divine Smite feature. However, you cannot expend more than one spell slot as part of an attack.</p>
+          <h3>1 ATTACK</h3>
+          <p>Spells with the casting time of "1 attack" can be cast in place of a single attack, whenever you could make a weapon attack during your turn. The spells cannot be cast in place of a spell attack, and to cast them as part of an opportunity attack, you need the War Caster Feat or a similar feature.</p>
+        </div>
+      </details>
     </div>
   </div>
 </header>
@@ -705,6 +721,7 @@ function normalizeSpell(raw) {
     school: String(raw.school || ''),
     ritual: Boolean(raw.ritual),
     alternative: Boolean(raw.alternative),
+    source: String(raw.source || raw.book || 'Laserllama'),
     classes: Array.isArray(raw.classes) ? raw.classes.map(String) : [],
     castingTime: String(raw.castingTime || ''),
     range: String(raw.range || ''),
@@ -1119,6 +1136,7 @@ function badgesHtml(spell) {
   if (spell.ritual) parts.push('<span class="badge" title="Ритуал">Р</span>');
   if (spell.concentration) parts.push('<span class="badge" title="Концентрация">К</span>');
   if (spell.alternative) parts.push('<span class="badge" title="Альтернативное заклинание">ALT</span>');
+  if (spell.source) parts.push(`<span class="badge source-badge" title="Источник">${escapeHtml(spell.source)}</span>`);
   return parts.length ? `<span class="badges">${parts.join('')}</span>` : '';
 }
 
