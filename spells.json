@@ -42,7 +42,7 @@
   },
   {
     "id": "585431fc-9ce4-4af9-881c-3a7fcff23c58",
-    "nameRu": "Верный удар",
+    "nameRu": "Меткий удар",
     "nameEn": "True Strike",
     "level": 0,
     "school": "Прорицание",
@@ -312,7 +312,7 @@
   },
   {
     "id": "90d265fd-2c7b-4c7b-8ebd-84d057e1cb38",
-    "nameRu": "Притягивающая молния",
+    "nameRu": "Лассо молнии",
     "nameEn": "Lightning Lure",
     "level": 0,
     "school": "Воплощение",
@@ -542,7 +542,7 @@
   },
   {
     "id": "a4fd6006-e6b4-4f39-85f8-cc9e138735eb",
-    "nameRu": "Вынужденная дуэль",
+    "nameRu": "Вызов на дуэль",
     "nameEn": "Compelled Duel",
     "level": 1,
     "school": "Очарование",
@@ -754,7 +754,7 @@
   },
   {
     "id": "3bb98ba0-2c47-436e-b4ad-3ebb272f30d7",
-    "nameRu": "Связь со зверем",
+    "nameRu": "Звериные узы",
     "nameEn": "Beast Bond",
     "level": 1,
     "school": "Прорицание",
@@ -1195,7 +1195,7 @@
   },
   {
     "id": "988b386b-9821-4f12-a3a3-c7756b5e243a",
-    "nameRu": "Стрелковый кордон",
+    "nameRu": "Завеса стрел",
     "nameEn": "Cordon of Arrows",
     "level": 2,
     "school": "Преобразование",
@@ -1433,7 +1433,7 @@
   },
   {
     "id": "fbef16f2-29f8-4073-9a4a-659f5656edf0",
-    "nameRu": "Огненные стрелы",
+    "nameRu": "Пылающие стрелы",
     "nameEn": "Flame Arrows",
     "level": 3,
     "school": "Преобразование",
@@ -1592,7 +1592,7 @@
   },
   {
     "id": "a00ca657-0f69-4861-b937-9d23be6b9510",
-    "nameRu": "Стихийное проклятие",
+    "nameRu": "Проклятие стихии",
     "nameEn": "Elemental Bane",
     "level": 3,
     "school": "Преобразование",
@@ -1616,7 +1616,7 @@
   },
   {
     "id": "965297a9-d565-4f5f-beb2-fd39cf62f020",
-    "nameRu": "Стрела-молния",
+    "nameRu": "Молниевая стрела",
     "nameEn": "Lightning Arrow",
     "level": 3,
     "school": "Преобразование",
@@ -1749,7 +1749,7 @@
   },
   {
     "id": "380f98aa-f6af-46cf-88de-32153f92d306",
-    "nameRu": "Ошеломляющая кара",
+    "nameRu": "Оглушающая кара",
     "nameEn": "Staggering Smite",
     "level": 4,
     "school": "Воплощение",
@@ -1857,7 +1857,7 @@
   },
   {
     "id": "80b2f0ec-ad18-426f-91f4-253f41901aa5",
-    "nameRu": "Создание нежити",
+    "nameRu": "Сотворение нежити",
     "nameEn": "Create Undead",
     "level": 4,
     "school": "Некромантия",
@@ -1877,7 +1877,7 @@
   },
   {
     "id": "cf4aae27-3f70-49bd-bece-6fdcf8390feb",
-    "nameRu": "Стена шипов",
+    "nameRu": "Терновая стена",
     "nameEn": "Wall of Thorns",
     "level": 4,
     "school": "Вызов",
@@ -2123,7 +2123,7 @@
   },
   {
     "id": "725a76da-42b6-4040-a561-60806dac5959",
-    "nameRu": "Астральная проекция",
+    "nameRu": "Проекция в астрал",
     "nameEn": "Astral Projection",
     "level": 6,
     "school": "Прорицание",
@@ -2234,7 +2234,7 @@
     "range": "Касание",
     "components": "В, С, М (трупы соответствующих Зверей и кровь заклинателя; оба компонента расходуются)",
     "duration": "Мгновенная",
-    "descriptionMarkdown": "Вы проливаете кровь на трупы, связывая их в новую форму. Ваш максимум хитов уменьшается на 5, а под вашим контролем появляется Гиппогриф (Hippogriff), Грифон (Griffon) или Перитон (Peryton). Созданные Монстры используют следующие правила.\n\n**Управление.** Бонусным действием вы можете мысленно приказать любым созданным этим заклинанием Монстрам в пределах 60 футов. Вы определяете их действия или задаёте общий порядок действий («защищай это подземелье»).\n\nМонстры исполняют приказы до завершения. Без приказа Монстр защищает себя с крайней жестокостью.\n\n**Связь с создателем.** Пока Монстр под вашим контролем, вы не можете восстановить потраченный на создание максимум хитов. Завершая продолжительный отдых, вы можете отпустить Монстра и вернуть потраченный на него максимум хитов. Освободившиеся Монстры враждебны ко всему живому, особенно к создавшему их заклинателю.\n\n**На более высоких уровнях.** Более высокие ячейки и затраты максимума хитов позволяют создавать более сильных Монстров:\n\n| Уровень ячейки | Максимум хитов | Монстр |\n| --- | --- | --- |\n| 7-й | 8 | Мантикора (Manticore), Совомед (Owlbear) |\n| 8-й | 10 | Булетт (Bulette), Гираллон (Girallon) |\n| 9-й | 15 | Химера (Chimera) |",
+    "descriptionMarkdown": "Вы проливаете кровь на трупы, связывая их в новую форму. Ваш максимум хитов уменьшается на 5, а под вашим контролем появляется Гиппогриф [Hippogriff], Грифон [Griffon] или Перитон [Peryton]. Созданные Монстры используют следующие правила.\n\n**Управление.** Бонусным действием вы можете мысленно приказать любым созданным этим заклинанием Монстрам в пределах 60 футов. Вы определяете их действия или задаёте общий порядок действий («защищай это подземелье»).\n\nМонстры исполняют приказы до завершения. Без приказа Монстр защищает себя с крайней жестокостью.\n\n**Связь с создателем.** Пока Монстр под вашим контролем, вы не можете восстановить потраченный на создание максимум хитов. Завершая продолжительный отдых, вы можете отпустить Монстра и вернуть потраченный на него максимум хитов. Освободившиеся Монстры враждебны ко всему живому, особенно к создавшему их заклинателю.\n\n**На более высоких уровнях.** Более высокие ячейки и затраты максимума хитов позволяют создавать более сильных Монстров:\n\n| Уровень ячейки | Максимум хитов | Монстр |\n| --- | --- | --- |\n| 7-й | 8 | Мантикора [Manticore], Совомед [Owlbear] |\n| 8-й | 10 | Булетт [Bulette], Гираллон [Girallon] |\n| 9-й | 15 | Химера [Chimera] |",
     "originalText": "Create Monstrosity\n6th-level Transmutation\nClasses: Wizard\nCasting Time: 1 hour\nRange: Touch\nComponents: V, S, M (the corpses of the appropriate Beasts\nand blood of the spellcaster, both of which are consumed)\nDuration: Instantaneous\nYou spill your blood onto the corpses binding them together\ninto a new form, reducing your maximum hit points by 5 and\ncreating a Hippogriff, Griffon, or Peryton under your control.\nMonstrosities created by this spell use the rules below:\nControl. As a bonus action, you can mentally command\nany Monstrosities created by this spell, so long as they are\nwithin 60 feet. You determine how they act or set a general\ncourse of action for them (\"defend this dungeon\").\nMonstrosities follow commands until they are complete. If\nyour Monstrosity is not given a command, it defends itself\nwith extreme prejudice.\nCreator's Bond. While a Monstrosity is under your control\nyou can't regain the maximum hit points spent in its creation.\nHowever, when you finish a long rest, you can release control\nover a Monstrosity to regain the maximum hit points spent to\ncreate it. When released, Monstrosities becomes hostile to all\nliving things, the spellcaster that created it in particular.\nAt Higher Levels. You can cast this spell with a spell slot\nof a higher level, and expend maximum hit points (Max. HP)\nto create more powerful Monstrosities, as shown here:\nSlot Level Max. HP Monstrosity\n7th 8 Manticore, Owlbear\n8th 10 Bulette, Girallon\n9th 15 Chimera"
   },
   {
@@ -2259,7 +2259,7 @@
   },
   {
     "id": "7b07ed94-f619-4d74-a773-98ec3a17e828",
-    "nameRu": "Силовая клетка",
+    "nameRu": "Узилище",
     "nameEn": "Forcecage",
     "level": 7,
     "school": "Вызов",
@@ -2339,7 +2339,7 @@
   },
   {
     "id": "307e3d9b-9a5b-41ce-adc1-4b254d042ccb",
-    "nameRu": "Звериные облики",
+    "nameRu": "Превращение в животных",
     "nameEn": "Animal Shapes",
     "level": 8,
     "school": "Преобразование",
@@ -2357,7 +2357,7 @@
   },
   {
     "id": "9037e5ba-305b-40fe-8d49-a75000946353",
-    "nameRu": "Буря возмездия",
+    "nameRu": "Гроза гнева",
     "nameEn": "Storm of Vengeance",
     "level": 9,
     "school": "Вызов",
@@ -2376,7 +2376,7 @@
   },
   {
     "id": "d4bb9cdf-f262-4e22-ae00-138cc2c06a49",
-    "nameRu": "Изменение облика",
+    "nameRu": "Полное превращение",
     "nameEn": "Shapechange",
     "level": 9,
     "school": "Преобразование",
@@ -2417,7 +2417,7 @@
   },
   {
     "id": "d91716da-32b6-4a7b-bbbf-0d024a7de5b9",
-    "nameRu": "Кошмар",
+    "nameRu": "Смертный ужас",
     "nameEn": "Weird",
     "level": 9,
     "school": "Иллюзия",

@@ -11,6 +11,8 @@ import uuid
 from pathlib import Path
 
 SPELLS_FILE = Path('spells.json')
+SPELLS_DIR = Path('spells-data')
+MANIFEST_FILE = Path('spells-manifest.json')
 
 SCHOOLS = {
     'Ограждение', 'Вызов', 'Прорицание', 'Очарование',
@@ -83,6 +85,23 @@ def sort_key(spell):
     return (spell['level'], spell['nameRu'].lower().replace('ё', 'е'))
 
 
+def slug(value):
+    value = re.sub(r'[^\w]+', '-', value.lower(), flags=re.UNICODE).strip('-')
+    return value or 'spell'
+
+
+def sync_split_files(spells):
+    SPELLS_DIR.mkdir(exist_ok=True)
+    for path in SPELLS_DIR.glob('*.json'):
+        path.unlink()
+    files = []
+    for spell in spells:
+        path = SPELLS_DIR / f"{spell['level']}-{slug(spell['nameRu'])}.json"
+        path.write_text(json.dumps(spell, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        files.append(path.as_posix())
+    MANIFEST_FILE.write_text(json.dumps(sorted(files), ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+
 def main():
     data = parse_body(os.environ.get('ISSUE_BODY', ''))
 
@@ -127,6 +146,7 @@ def main():
         json.dumps(spells, ensure_ascii=False, indent=2) + '\n',
         encoding='utf-8',
     )
+    sync_split_files(spells)
     print(f'Добавлено заклинание: {name_ru}')
 
 

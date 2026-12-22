@@ -1,10 +1,27 @@
-
+import json
+import os
+import re
+import sys
+from pathlib import Path
 SPELLS_FILE = Path('spells.json')
+SPELLS_DIR = Path('spells-data')
+MANIFEST_FILE = Path('spells-manifest.json')
 
 
 def fail(message):
     print(f'Ошибка: {message}', file=sys.stderr)
     sys.exit(1)
+
+
+def sync_split_files(spells):
+    for path in SPELLS_DIR.glob('*.json'):
+        path.unlink()
+    files = []
+    for spell in spells:
+        path = SPELLS_DIR / f"{spell['level']}-{re.sub(r'[^\w]+', '-', spell['nameRu'].lower(), flags=re.UNICODE).strip('-')}.json"
+        path.write_text(json.dumps(spell, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        files.append(path.as_posix())
+    MANIFEST_FILE.write_text(json.dumps(sorted(files), ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
 def get_block(body, heading):
@@ -39,6 +56,7 @@ def main():
         json.dumps(kept, ensure_ascii=False, indent=2) + '\n',
         encoding='utf-8',
     )
+    sync_split_files(kept)
     print(f'Удалено заклинание: {name or spell_id}')
 
 
