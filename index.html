@@ -207,12 +207,11 @@
   .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 1rem; }
   .spells-layout[data-view="list"] {
     display: grid;
-    grid-template-columns: minmax(250px, 360px) 1fr;
+    grid-template-columns: minmax(420px, 1.1fr) minmax(360px, 1.3fr);
     gap: 1rem;
     align-items: start;
   }
   .spells-layout[data-view="list"] .cards-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem; align-items: start; }
-  .spells-layout[data-view="list"] { grid-template-columns: 1fr; }
   .spells-layout[data-view="list"] .level-heading { grid-column: 1 / -1; }
   .spells-layout[data-view="cards"] .spell-detail { display: none; }
   .spell-detail {
@@ -529,7 +528,6 @@
       <div class="filter-group"><span class="filter-label">Спасбросок:</span><span id="saveChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Ритуал:</span><button type="button" class="chip" data-bool="ritual" data-value="true">Да</button><button type="button" class="chip" data-bool="ritual" data-value="false">Нет</button></div>
       <div class="filter-group"><span class="filter-label">Концентрация:</span><button type="button" class="chip" data-bool="concentration" data-value="true">Да</button><button type="button" class="chip" data-bool="concentration" data-value="false">Нет</button></div>
-      <div class="filter-group"><span class="filter-label">Альтернативные:</span><button type="button" class="chip" data-flag="alternative">Да</button></div>
       <div class="filter-group"><span class="filter-label">Книга:</span><span id="sourceChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Лечение:</span><button type="button" class="chip" data-flag="healing">Лечение</button><button type="button" class="chip" data-flag="tempHits">Временные хиты</button></div>
       <div class="filter-group"><span class="filter-label">Дистанция:</span><span id="rangeChips" class="filter-group" style="margin:0"></span></div>
