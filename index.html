@@ -211,7 +211,7 @@
     gap: 1rem;
     align-items: start;
   }
-  .spells-layout[data-view="list"] .cards-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem; align-items: start; }
+  .spells-layout[data-view="list"] .cards-grid { display: flex; flex-direction: column; gap: 0.35rem; }
   .spells-layout[data-view="list"] .level-heading { grid-column: 1 / -1; }
   .spells-layout[data-view="cards"] .spell-detail { display: none; }
   .spell-detail {
@@ -256,7 +256,7 @@
   .spell-list-item:hover { border-color: var(--accent); }
   .spell-list-item.active { background: var(--surface-alt); border-color: var(--accent); }
   .sli-names { min-width: 0; display: flex; flex-direction: column; }
-  .sli-name { font-weight: 600; overflow-wrap: anywhere; }
+  .sli-name { font-weight: 600; overflow-wrap: normal; }
   .sli-en { font-size: 0.78rem; font-style: italic; color: var(--text-muted); overflow-wrap: anywhere; }
 
   /* Карточка заклинания */
@@ -516,11 +516,11 @@
     <label class="search-opt">
       <input type="checkbox" id="deepSearch"> Искать также в описании и компонентах
     </label>
-    <div class="quick-books"><span class="filter-label">Книга:</span><span id="quickSourceChips"></span></div>
 
     <button type="button" class="chip" id="favChip" data-flag="favorites">Избранное</button>
     <details class="filters" id="filtersBox">
       <summary id="filtersSummary">Фильтры</summary>
+      <div class="filter-group"><span class="filter-label">Книга:</span><span id="sourceChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Уровень:</span><span id="levelChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Школа:</span><span id="schoolChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Классы:</span><span id="classChips" class="filter-group" style="margin:0"></span></div>
@@ -528,7 +528,7 @@
       <div class="filter-group"><span class="filter-label">Спасбросок:</span><span id="saveChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Ритуал:</span><button type="button" class="chip" data-bool="ritual" data-value="true">Да</button><button type="button" class="chip" data-bool="ritual" data-value="false">Нет</button></div>
       <div class="filter-group"><span class="filter-label">Концентрация:</span><button type="button" class="chip" data-bool="concentration" data-value="true">Да</button><button type="button" class="chip" data-bool="concentration" data-value="false">Нет</button></div>
-      <div class="filter-group"><span class="filter-label">Книга:</span><span id="sourceChips" class="filter-group" style="margin:0"></span></div>
+      <div class="filter-group"><span class="filter-label">Альтернативные:</span><button type="button" class="chip" data-flag="alternative">Да</button></div>
       <div class="filter-group"><span class="filter-label">Лечение:</span><button type="button" class="chip" data-flag="healing">Лечение</button><button type="button" class="chip" data-flag="tempHits">Временные хиты</button></div>
       <div class="filter-group"><span class="filter-label">Дистанция:</span><span id="rangeChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Время:</span><span id="castingChips" class="filter-group" style="margin:0"></span></div>
@@ -1051,10 +1051,9 @@ function buildFilters() {
   classes.forEach(name => makeChip(classBox, name, name, state.classes));
   DAMAGE_TYPES.forEach(type => makeChip(damageBox, type.label, type.id, state.damages));
   SAVE_TYPES.forEach(type => makeChip(saveBox, type.label, type.id, state.saves));
-  ['PHB 2014', 'Котёл Таши со всякой всячиной', 'Руководство Занатара обо всём'].forEach(source => makeChip(sourceBox, source, source, state.sources));
-  const quickBox = document.getElementById('quickSourceChips'); quickBox.innerHTML=''; ['PHB 2014', 'Котёл Таши со всякой всячиной', 'Руководство Занатара обо всём', 'Laserllama'].forEach(source => makeChip(quickBox, source, source, state.sources));
+  [['PHB 2014','PHB 2014'], ['Таша','Котёл Таши со всякой всячиной'], ['Занатар','Руководство Занатара обо всём']].forEach(([label, source]) => makeChip(sourceBox, label, source, state.sources));
   const laser = document.createElement('details'); laser.className = 'laser-source-menu'; laser.innerHTML = '<summary class="chip">Laserllama</summary><div class="filter-group"><button type="button" class="chip" data-laser="all">Все</button><button type="button" class="chip" data-laser="alt">Только ALT</button><button type="button" class="chip" data-laser="new">Только новые</button></div>';
-  laser.querySelectorAll('[data-laser]').forEach(b => b.addEventListener('click', () => { state.sources.delete('Laserllama'); state.laserAlt = b.dataset.laser === 'alt'; state.laserNew = b.dataset.laser === 'new'; if (b.dataset.laser !== 'all') state.sources.add('Laserllama'); else { state.laserAlt = false; state.laserNew = false; state.sources.add('Laserllama'); } syncFilterUi(); render(); })); sourceBox.appendChild(laser);
+  laser.querySelectorAll('[data-laser]').forEach(b => b.addEventListener('click', () => { state.sources.add('Laserllama'); state.laserAlt = b.dataset.laser === 'alt'; state.laserNew = b.dataset.laser === 'new'; syncFilterUi(); render(); })); sourceBox.appendChild(laser);
   const rangeSort = v => { const m = v.match(/(\d+)\s*фут/i); return m ? Number(m[1]) : (/касан|на себя/i.test(v) ? 0 : 100000); };
   const ranges = [...new Set(SPELLS.map(s => rangeValue(s.range)).filter(Boolean))].sort((a,b) => rangeSort(a)-rangeSort(b) || a.localeCompare(b,'ru'));
   ranges.forEach(v => makeChip(rangeBox, v, v, state.ranges));
@@ -1072,6 +1071,8 @@ function syncFilterUi() {
   document.querySelectorAll('#damageChips .chip').forEach(c => c.classList.toggle('active', state.damages.has(c.dataset.value)));
   document.querySelectorAll('#saveChips .chip').forEach(c => c.classList.toggle('active', state.saves.has(c.dataset.value)));
   document.querySelectorAll('#sourceChips .chip').forEach(c => c.classList.toggle('active', state.sources.has(c.dataset.value)));
+  document.querySelectorAll('[data-laser]').forEach(c => c.classList.toggle('active', state.sources.has('Laserllama') && (c.dataset.laser === 'alt' ? state.laserAlt : c.dataset.laser === 'new' ? state.laserNew : !state.laserAlt && !state.laserNew)));
+  document.querySelector('.laser-source-menu > summary')?.classList.toggle('active', state.sources.has('Laserllama'));
   document.querySelectorAll('#rangeChips .chip').forEach(c => c.classList.toggle('active', state.ranges.has(c.dataset.value)));
   document.querySelectorAll('#castingChips .chip').forEach(c => c.classList.toggle('active', state.castings.has(c.dataset.value)));
   document.querySelectorAll('#durationChips .chip').forEach(c => c.classList.toggle('active', state.durations.has(c.dataset.value)));
@@ -1120,7 +1121,7 @@ function favCount() {
   return SPELLS.filter(isFav).length;
 }
 function updateFavChip() {
-  document.getElementById('favChip').textContent = `Только моя книга (${favCount()})`;
+  document.getElementById('favChip').textContent = `Избранное (${favCount()})`;
 }
 function favButtonHtml(spell, index) {
   const on = isFav(spell);
