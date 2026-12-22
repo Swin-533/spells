@@ -210,7 +210,7 @@
     gap: 1rem;
     align-items: start;
   }
-  .spells-layout[data-view="list"] .cards-grid { display: flex; flex-direction: column; gap: 0.35rem; }
+  .spells-layout[data-view="list"] .cards-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem; align-items: start; }
   .spells-layout[data-view="cards"] .spell-detail { display: none; }
   .spell-detail {
     position: sticky;
@@ -366,6 +366,7 @@
   }
 
   @media (max-width: 860px) {
+    .spells-layout[data-view="list"] .cards-grid { grid-template-columns: 1fr; }
     .spells-layout[data-view="list"] { grid-template-columns: 1fr; }
     .spells-layout[data-view="list"] .spell-detail { display: none; position: static; max-height: none; }
     .spells-layout[data-view="list"].has-selection .spell-detail { display: block; }
@@ -540,6 +541,7 @@
       <span class="filter-label" style="min-width:auto;align-self:center">Вид:</span>
       <button type="button" class="chip active" data-view="cards">Карточки</button>
       <button type="button" class="chip" data-view="list">Список</button>
+      <button type="button" class="btn" id="toggleFiltersBtn">Скрыть фильтры</button>
       <button type="button" class="btn" id="addSpellBtn" style="margin-left:auto">＋ Предложить заклинание</button>
     </div>
   </section>
@@ -1315,6 +1317,8 @@ document.querySelectorAll('.chip[data-view]').forEach(chip => {
     render();
   });
 });
+const toggleFiltersBtn = document.getElementById('toggleFiltersBtn');
+toggleFiltersBtn.addEventListener('click', () => { const hidden = document.getElementById('filtersBox').hidden = !document.getElementById('filtersBox').hidden; toggleFiltersBtn.textContent = hidden ? 'Показать фильтры' : 'Скрыть фильтры'; });
 
 // ---------- Копирование с оформлением ----------
 function spellToMarkdown(spell) {
