@@ -1,0 +1,27 @@
+{
+  "nameRu": "Рассеивание зла и добра",
+  "nameEn": "Dispel evil and good",
+  "level": 5,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/300-dispel-evil-and-good/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (святая вода или порошок серебра и железа)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "cha"
+  ],
+  "id": "dndsu-300",
+  "alternative": false,
+  "descriptionMarkdown": "Существа определённых потусторонних типов атакуют вас с помехой. Действием можно освободить существо от очарования, испуга или одержимости либо рукопашной атакой и спасброском Харизмы изгнать чужепланное существо. Любой из последних эффектов завершает заклинание.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

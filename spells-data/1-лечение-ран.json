@@ -1,0 +1,29 @@
+{
+  "nameRu": "Лечение ран",
+  "nameEn": "Cure wounds",
+  "level": 1,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/145-cure-wounds/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Друид",
+    "Жрец",
+    "Изобретатель",
+    "Паладин",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-145",
+  "alternative": false,
+  "descriptionMarkdown": "Касание восстанавливает 1к8 + модификатор заклинательной характеристики хитов живому существу, кроме нежити и конструкта. +1к8 за уровень ячейки выше первого.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

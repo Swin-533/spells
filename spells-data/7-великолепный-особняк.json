@@ -1,0 +1,29 @@
+{
+  "nameRu": "Великолепный особняк",
+  "nameEn": "Magnificent Mansion",
+  "level": 7,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/16-mordenkainens-magnificent-mansion/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник"
+  ],
+  "castingTime": "1 минута",
+  "range": "300 футов",
+  "components": "В, С, М (миниатюрная дверь из слоновой кости, кусочек полированного мрамора и крошечная серебряная ложка, каждый предмет должен стоить как минимум 5 зм)",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-16",
+  "alternative": false,
+  "descriptionMarkdown": "Откройте портал во внепространственный особняк. Внутреннюю планировку, обстановку и допущенных гостей определяете вы; есть пища и обслуживающие магические слуги. По окончании оставшиеся существа и предметы выходят наружу.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Великолепный особняк Морденкайнена",
+    "Mordenkainen's magnificent mansion"
+  ]
+}

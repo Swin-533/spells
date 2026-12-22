@@ -1,0 +1,30 @@
+{
+  "nameRu": "Свет",
+  "nameEn": "Light",
+  "level": 0,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/307-light/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Жрец",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, М (светлячок или фосфоресцирующий мох)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-307",
+  "alternative": false,
+  "descriptionMarkdown": "Коснитесь предмета размером до 10 футов: он даёт яркий свет на 20 футов и ещё 20 футов тусклого света. Непрозрачное покрытие скрывает свет. Если предмет несёт противник, он может избежать эффекта спасброском Ловкости.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

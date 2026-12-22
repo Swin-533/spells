@@ -1,0 +1,28 @@
+{
+  "nameRu": "Волшебная рука",
+  "nameEn": "Mage hand",
+  "level": 0,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/26-mage-hand/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "1 минута",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-26",
+  "alternative": false,
+  "descriptionMarkdown": "Призовите призрачную руку для манипуляций предметами в пределах дистанции. Действием перемещайте её до 30 футов. Груз — не более 10 фунтов; рука не атакует и не активирует магические предметы.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

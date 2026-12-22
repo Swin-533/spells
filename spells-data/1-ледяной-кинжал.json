@@ -1,0 +1,31 @@
+{
+  "nameRu": "Ледяной кинжал",
+  "nameEn": "Ice knife",
+  "level": 1,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/388-ice-knife/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "С, М (капля воды или кусочек льда)",
+  "duration": "Мгновенная",
+  "damage": [
+    "cold",
+    "piercing"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-388",
+  "alternative": false,
+  "descriptionMarkdown": "Дальнобойная атака наносит 1к10 колющего урона. Ледяной осколок взрывается независимо от попадания: цель и существа в пределах 5 футов делают спасбросок Ловкости против 2к6 урона холодом. +1к6 холода за дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,35 @@
+{
+  "nameRu": "Радужная стена",
+  "nameEn": "Prismatic wall",
+  "level": 9,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/290-prismatic-wall/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "10 минут",
+  "damage": [
+    "fire",
+    "cold",
+    "lightning",
+    "poison",
+    "acid"
+  ],
+  "saves": [
+    "con",
+    "dex",
+    "wis"
+  ],
+  "id": "dndsu-290",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте сияющую стену или сферу из семи цветных слоёв. Слои при прохождении наносят по 10к6 различных типов урона или вызывают окаменение, слепоту и изгнание с отдельными спасбросками. Каждый слой уничтожается определённым эффектом; близость к стене может ослеплять.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

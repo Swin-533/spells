@@ -1,0 +1,27 @@
+{
+  "nameRu": "Волшебная стрела",
+  "nameEn": "Magic missile",
+  "level": 1,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/27-magic-missile/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "force"
+  ],
+  "saves": [],
+  "id": "dndsu-27",
+  "alternative": false,
+  "descriptionMarkdown": "Три магических снаряда автоматически поражают выбранных видимых существ в пределах дистанции. Каждый наносит 1к4 + 1 урона силовым полем. +1 снаряд за уровень ячейки выше первого; защита Щит [Shield] блокирует их.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

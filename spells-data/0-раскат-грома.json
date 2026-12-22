@@ -1,0 +1,33 @@
+{
+  "nameRu": "Раскат грома",
+  "nameEn": "Thunderclap",
+  "level": 0,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/407-thunderclap/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Изобретатель",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "5 футов",
+  "components": "С",
+  "duration": "Мгновенная",
+  "damage": [
+    "thunder"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-407",
+  "alternative": false,
+  "descriptionMarkdown": "Другие существа в пределах 5 футов совершают спасбросок Телосложения, при провале получают 1к6 урона звуком. Слышно за 100 футов. Урон растёт на 1к6 на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,27 @@
+{
+  "nameRu": "Горящий клинок",
+  "nameEn": "Flame blade",
+  "level": 2,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/48-flame-blade/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "На себя",
+  "components": "В, С, М (лист сумаха)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [
+    "fire"
+  ],
+  "saves": [],
+  "id": "dndsu-48",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте огненный клинок. Действием совершайте им рукопашную атаку заклинанием на 3к6 урона огнём. Выпущенный клинок исчезает, его можно вернуть бонусным действием. За каждые два уровня ячейки выше второго +1к6.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

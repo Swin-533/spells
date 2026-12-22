@@ -1,0 +1,26 @@
+{
+  "nameRu": "Размытый образ",
+  "nameEn": "Blur",
+  "level": 2,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/295-blur/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-295",
+  "alternative": false,
+  "descriptionMarkdown": "Ваш силуэт искажён. Существа, которые полагаются на зрение при атаке, атакуют вас с помехой. Истинное зрение и аналогичные способы восприятия обходят эффект.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

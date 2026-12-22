@@ -1,0 +1,29 @@
+{
+  "nameRu": "Слово силы: ошеломление",
+  "nameEn": "Power word stun",
+  "level": 8,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/321-power-word-stun/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-321",
+  "alternative": false,
+  "descriptionMarkdown": "Существо с текущими хитами 150 или меньше становится ошеломлённым. В конце каждого своего хода оно совершает спасбросок Телосложения, успех завершает эффект. На цель с большим количеством хитов эффекта нет.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

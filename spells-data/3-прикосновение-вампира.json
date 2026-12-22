@@ -1,0 +1,28 @@
+{
+  "nameRu": "Прикосновение вампира",
+  "nameEn": "Vampiric touch",
+  "level": 3,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/277-vampiric-touch/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [],
+  "id": "dndsu-277",
+  "alternative": false,
+  "descriptionMarkdown": "При попадании рукопашной атакой заклинанием цель получает 3к6 некротического урона, а вы восстанавливаете половину этого урона в хитах. На последующих ходах можно повторять атаку действием. +1к6 за уровень ячейки.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

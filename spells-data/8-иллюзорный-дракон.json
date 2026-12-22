@@ -1,0 +1,34 @@
+{
+  "nameRu": "Иллюзорный дракон",
+  "nameEn": "Illusory dragon",
+  "level": 8,
+  "school": "Иллюзия",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/504-illusory-dragon/",
+  "ritual": false,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "fire",
+    "cold",
+    "lightning",
+    "poison",
+    "acid",
+    "necrotic"
+  ],
+  "saves": [
+    "int",
+    "wis"
+  ],
+  "id": "dndsu-504",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте огромного иллюзорного дракона из теневой материи. Видящие его враги сопротивляются испугу спасброском Мудрости. Бонусным действием перемещайте дракона и выдыхайте конус 60 футов на 7к6 выбранного урона с соответствующим спасброском; Расследование позволяет распознать иллюзию.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

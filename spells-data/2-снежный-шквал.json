@@ -1,0 +1,33 @@
+{
+  "nameRu": "Снежный шквал",
+  "nameEn": "Snowball Swarm",
+  "level": 2,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/409-snillocs-snowball-swarm/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "90 футов",
+  "components": "В, С, М (кусочек льда или маленький осколок белого камня)",
+  "duration": "Мгновенная",
+  "damage": [
+    "cold"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-409",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера 5 футов заполняется снежками. Спасбросок Ловкости против 3к6 урона холодом, при успехе половина. +1к6 за уровень ячейки выше второго.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Снежный шквал Сниллока",
+    "Snilloc's snowball swarm"
+  ]
+}

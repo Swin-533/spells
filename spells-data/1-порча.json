@@ -1,0 +1,27 @@
+{
+  "nameRu": "Порча",
+  "nameEn": "Bane",
+  "level": 1,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/254-bane/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (капля крови)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "cha"
+  ],
+  "id": "dndsu-254",
+  "alternative": false,
+  "descriptionMarkdown": "До трёх целей совершают спасбросок Харизмы. На время заклинания провалившие вычитают 1к4 из бросков атаки и спасбросков. +1 цель за дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

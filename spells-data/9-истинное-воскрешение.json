@@ -1,0 +1,25 @@
+{
+  "nameRu": "Истинное воскрешение",
+  "nameEn": "True resurrection",
+  "level": 9,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/125-true-resurrection/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Жрец"
+  ],
+  "castingTime": "1 час",
+  "range": "Касание",
+  "components": "В, С, М (немного святой воды и бриллианты, стоящие как минимум 25 000 зм, расходуемые заклинанием)",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-125",
+  "alternative": false,
+  "descriptionMarkdown": "Верните к жизни согласную и свободную душу существа, умершего не более 200 лет назад, кроме смерти от старости. Восстанавливает хиты, тело, снимает яды и болезни, может создать новое тело по имени умершего; нежить возвращается к прежней живой форме.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

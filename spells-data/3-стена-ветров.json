@@ -1,0 +1,29 @@
+{
+  "nameRu": "Стена ветров",
+  "nameEn": "Wind wall",
+  "level": 3,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/337-wind-wall/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С, М (крошечный веер и перо экзотического происхождения)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-337",
+  "alternative": false,
+  "descriptionMarkdown": "Создаёт стену ветра. При её появлении существа делают спасбросок Силы против 3к8 дробящего урона, успех — половина. Стена блокирует обычные снаряды, газ, туман и мелких летающих существ.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

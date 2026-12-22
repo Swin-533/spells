@@ -1,0 +1,26 @@
+{
+  "nameRu": "Необнаружимость",
+  "nameEn": "Nondetection",
+  "level": 3,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/185-nondetection/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (щепотка алмазной пыли, стоящая 25 зм, которой посыпается цель, расходуемая заклинанием)",
+  "duration": "8 часов",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-185",
+  "alternative": false,
+  "descriptionMarkdown": "Касание скрывает согласное существо, объект или небольшое место от магии прорицания и наблюдения через магические сенсоры на длительность.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

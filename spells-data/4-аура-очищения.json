@@ -1,0 +1,25 @@
+{
+  "nameRu": "Аура очищения",
+  "nameEn": "Aura of purity",
+  "level": 4,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/5-aura-of-purity/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (30-футовый радиус)",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-5",
+  "alternative": false,
+  "descriptionMarkdown": "Аура 30 футов вокруг вас. Не враждебные вам существа в ней невосприимчивы к болезням, сопротивляются урону ядом, получают преимущество к спасброскам против ряда состояний, включая ослепление, испуг, паралич и отравление.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

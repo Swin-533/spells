@@ -1,0 +1,29 @@
+{
+  "nameRu": "Священное оружие",
+  "nameEn": "Holy weapon",
+  "level": 5,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/490-holy-weapon/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [
+    "radiant"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-490",
+  "alternative": false,
+  "descriptionMarkdown": "Оружие светится и наносит дополнительно 2к8 урона излучением при попадании. Бонусным действием можно завершить заклинание вспышкой: выбранные существа поблизости делают спасбросок Телосложения против 4к8 урона излучением и ослепления, при успехе половина без ослепления.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,26 @@
+{
+  "nameRu": "Невидимый слуга",
+  "nameEn": "Unseen servant",
+  "level": 1,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/184-unseen-servant/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С, М (часть тетивы и кусочек дерева)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-184",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте невидимую безвольную силу для простых бытовых задач в пределах 60 футов. Бонусным действием поручайте действия и перемещайте слугу на 15 футов. Атаковать он не способен.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

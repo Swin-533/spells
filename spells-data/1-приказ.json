@@ -1,0 +1,28 @@
+{
+  "nameRu": "Приказ",
+  "nameEn": "Command",
+  "level": 1,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/276-command/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В",
+  "duration": "1 раунд",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-276",
+  "alternative": false,
+  "descriptionMarkdown": "Произнесите однословный приказ. Цель, понимающая язык, делает спасбросок Мудрости и при провале выполняет приказ на следующем ходу. Не действует на нежить и непосредственно вредящие приказы. +1 цель за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

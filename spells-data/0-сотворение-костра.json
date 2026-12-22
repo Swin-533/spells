@@ -1,0 +1,32 @@
+{
+  "nameRu": "Сотворение костра",
+  "nameEn": "Create bonfire",
+  "level": 0,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/410-create-bonfire/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Изобретатель",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-410",
+  "alternative": false,
+  "descriptionMarkdown": "В кубе со стороной 5 футов появляется костёр. Спасбросок Ловкости при появлении огня, входе в него впервые за ход или окончании хода в нём; провал — 1к8 урона огнём. Урон растёт на 1к8 на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

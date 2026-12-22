@@ -1,0 +1,25 @@
+{
+  "nameRu": "Изготовление",
+  "nameEn": "Fabricate",
+  "level": 4,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/118-fabricate/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель"
+  ],
+  "castingTime": "10 минут",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-118",
+  "alternative": false,
+  "descriptionMarkdown": "Преобразуйте видимое сырьё в изделие из того же материала, с ограничениями размера. Магические предметы и существа создавать нельзя; для изделия высокого качества нужен навык обращения с подходящими инструментами.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

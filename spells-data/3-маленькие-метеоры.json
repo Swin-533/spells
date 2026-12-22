@@ -1,0 +1,33 @@
+{
+  "nameRu": "Маленькие метеоры",
+  "nameEn": "Minute Meteors",
+  "level": 3,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/390-melfs-minute-meteors/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (селитра, сера и шарик сосновой смолы)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-390",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте шесть маленьких метеоров. При накладывании и позднее бонусным действием направляйте по одному или два к точкам в пределах 120 футов. Взрыв радиусом 5 футов: спасбросок Ловкости против 2к6 урона огнём. +2 метеора за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Мельфовы маленькие метеоры",
+    "Melf's minute meteors"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "nameRu": "Ментальная связь",
+  "nameEn": "Telepathic Bond",
+  "level": 5,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/160-rarys-telepathic-bond/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (кусочки яичной скорлупы двух разных видов существ)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-160",
+  "alternative": false,
+  "descriptionMarkdown": "До восьми согласных разумных существ получают общую телепатическую связь на длительность. Могут общаться вне зависимости от языка и расстояния, пока остаются на одном плане.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Ментальная связь Рэри",
+    "Rary's telepathic bond"
+  ]
+}

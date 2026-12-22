@@ -1,0 +1,30 @@
+{
+  "nameRu": "Воображаемая сила",
+  "nameEn": "Phantasmal force",
+  "level": 2,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/31-phantasmal-force/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С, М (кусок овечьей шерсти)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "int"
+  ],
+  "id": "dndsu-31",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Интеллекта против иллюзии в сознании цели размером до куба 10 футов. Она считает её реальной и может получать 1к6 психического урона за раунд, если иллюзия способна вредить. Проверка Расследования позволяет прекратить эффект.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

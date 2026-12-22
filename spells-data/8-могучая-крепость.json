@@ -1,0 +1,24 @@
+{
+  "nameRu": "Могучая крепость",
+  "nameEn": "Mighty fortress",
+  "level": 8,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/505-mighty-fortress/",
+  "ritual": false,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 минута",
+  "range": "1 миля",
+  "components": "В, С, М (бриллиант стоимостью не менее 500 зм, расходуемый заклинанием)",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-505",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте каменную крепость с башнями и стенами на свободной площади земли, с помещениями, магическими слугами и запасами. Существам в месте строительства необходимо безопасно выйти; ежедневные накладывания не требуются, а повторение раз в неделю в течение года закрепляет крепость.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

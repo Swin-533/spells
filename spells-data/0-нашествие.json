@@ -1,0 +1,31 @@
+{
+  "nameRu": "Нашествие",
+  "nameEn": "Infestation",
+  "level": 0,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/456-infestation/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (живая блоха)",
+  "duration": "Мгновенная",
+  "damage": [
+    "poison"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-456",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Телосложения против 1к6 урона ядом и перемещения на 5 футов в случайном направлении без провоцирования атак. Урон растёт на 1к6 на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

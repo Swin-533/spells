@@ -1,0 +1,28 @@
+{
+  "nameRu": "Корона звёзд",
+  "nameEn": "Crown of stars",
+  "level": 7,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/501-crown-of-stars/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "1 час",
+  "damage": [
+    "radiant"
+  ],
+  "saves": [],
+  "id": "dndsu-501",
+  "alternative": false,
+  "descriptionMarkdown": "Семь светящихся звёзд кружат вокруг головы. Бонусным действием направляйте одну в цель в пределах 120 футов: дальнобойная атака наносит 4к12 урона излучением. Пока звёзд много, они ярко светят. +2 звезды за уровень ячейки выше седьмого.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

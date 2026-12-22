@@ -1,0 +1,33 @@
+{
+  "nameRu": "Стихийное оружие",
+  "nameEn": "Elemental weapon",
+  "level": 3,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/339-elemental-weapon/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Изобретатель",
+    "Паладин",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [
+    "fire",
+    "cold",
+    "lightning",
+    "acid",
+    "thunder"
+  ],
+  "saves": [],
+  "id": "dndsu-339",
+  "alternative": false,
+  "descriptionMarkdown": "Немагическое оружие становится магическим: +1 к атакам и +1к4 выбранного урона кислотой, холодом, огнём, электричеством или звуком. При высоких ячейках увеличиваются бонус и число костей.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

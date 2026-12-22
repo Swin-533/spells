@@ -1,0 +1,27 @@
+{
+  "nameRu": "Изменение памяти",
+  "nameEn": "Modify memory",
+  "level": 5,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/119-modify-memory/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-119",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Мудрости. При провале цель очарована и недееспособна; за время разговора можно стереть, изменить или создать воспоминание о событии до 10 минут. Искажённое воспоминание должно быть правдоподобно для цели. Высокие ячейки увеличивают давность события.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

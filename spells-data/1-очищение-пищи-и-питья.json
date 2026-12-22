@@ -1,0 +1,27 @@
+{
+  "nameRu": "Очищение пищи и питья",
+  "nameEn": "Purify food and drink",
+  "level": 1,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/222-purify-food-and-drink/",
+  "ritual": true,
+  "classes": [
+    "Друид",
+    "Жрец",
+    "Изобретатель",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "10 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-222",
+  "alternative": false,
+  "descriptionMarkdown": "Немагические пища и питьё в сфере радиусом 5 футов освобождаются от ядов и болезней.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

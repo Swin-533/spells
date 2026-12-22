@@ -1,0 +1,26 @@
+{
+  "nameRu": "Сотворение пищи и воды",
+  "nameEn": "Create food and water",
+  "level": 3,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/335-create-food-and-water/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Изобретатель",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-335",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте 45 фунтов пищи и 30 галлонов воды — достаточно для питания пятнадцати гуманоидов или пяти скакунов на сутки. Пища портится через 24 часа.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

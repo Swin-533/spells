@@ -1,0 +1,25 @@
+{
+  "nameRu": "Молебен лечения",
+  "nameEn": "Prayer of healing",
+  "level": 2,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/173-prayer-of-healing/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "10 минут",
+  "range": "30 футов",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-173",
+  "alternative": false,
+  "descriptionMarkdown": "До шести видимых существ восстанавливают по 2к8 + модификатор заклинательной характеристики хитов. Не действует на нежить и конструктов. +1к8 за уровень ячейки выше второго.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

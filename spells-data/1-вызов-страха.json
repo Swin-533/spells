@@ -1,0 +1,27 @@
+{
+  "nameRu": "Вызов страха",
+  "nameEn": "Cause fear",
+  "level": 1,
+  "school": "Некромантия",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/462-cause-fear/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-462",
+  "alternative": false,
+  "descriptionMarkdown": "Существо, кроме конструкта и нежити, делает спасбросок Мудрости или становится испуганным вами. Повторяет спасбросок в конце хода. За дополнительный уровень ячейки можно воздействовать на ещё одну цель.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

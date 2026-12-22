@@ -1,0 +1,26 @@
+{
+  "nameRu": "Регенерация",
+  "nameEn": "Regenerate",
+  "level": 7,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/302-regenerate/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Друид",
+    "Жрец"
+  ],
+  "castingTime": "1 минута",
+  "range": "Касание",
+  "components": "В, С, М (молитвенный барабан и святая вода)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-302",
+  "alternative": false,
+  "descriptionMarkdown": "Восстанавливает цели 4к8 + 15 хитов и затем по 1 хиту в начале каждого её хода. Утраченная часть тела отрастает примерно за 2 минуты; приложенная к месту отрубленная часть может соединиться немедленно.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

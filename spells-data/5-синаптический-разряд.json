@@ -1,0 +1,32 @@
+{
+  "nameRu": "Синаптический разряд",
+  "nameEn": "Synaptic static",
+  "level": 5,
+  "school": "Очарование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/491-synaptic-static/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "con",
+    "int"
+  ],
+  "id": "dndsu-491",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера 20 футов: спасбросок Интеллекта против 8к6 психического урона (успех — половина). Провал также заставляет вычитать 1к6 из атак, проверок и спасбросков Телосложения для концентрации, пока цель не преуспеет в повторном спасброске в конце хода.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

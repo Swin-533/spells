@@ -1,0 +1,28 @@
+{
+  "nameRu": "Область истины",
+  "nameEn": "Zone of truth",
+  "level": 2,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/192-zone-of-truth/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "10 минут",
+  "damage": [],
+  "saves": [
+    "cha"
+  ],
+  "id": "dndsu-192",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера 15 футов. Существа при входе или начале хода делают спасбросок Харизмы; провалившие не могут сознательно лгать в зоне. Вы знаете, кто преуспел, а цели могут уклоняться от ответа.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

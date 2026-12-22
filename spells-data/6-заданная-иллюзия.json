@@ -1,0 +1,25 @@
+{
+  "nameRu": "Заданная иллюзия",
+  "nameEn": "Programmed illusion",
+  "level": 6,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/82-programmed-illusion/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С, М (кусок овечьей шерсти и порошок нефрита, стоящий как минимум 25 зм)",
+  "duration": "Пока не рассеяно",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-82",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте сенсорную иллюзию до куба 30 футов, которая активируется по заданному сигналу и выполняет сценарий продолжительностью до 5 минут. Через 10 минут снова готова сработать. Проверка Расследования или взаимодействие раскрывает её.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

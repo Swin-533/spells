@@ -1,0 +1,25 @@
+{
+  "nameRu": "Телекинез",
+  "nameEn": "Telekinesis",
+  "level": 5,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/344-telekinesis/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-344",
+  "alternative": false,
+  "descriptionMarkdown": "Действием перемещайте Огромное или меньшее существо на 30 футов после состязания вашей заклинательной характеристики с его Силой; при успехе оно также опутано. Незакреплённые предметы до 1 000 фунтов можно перемещать и точно управлять ими.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

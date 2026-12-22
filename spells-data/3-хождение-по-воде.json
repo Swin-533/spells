@@ -1,0 +1,28 @@
+{
+  "nameRu": "Хождение по воде",
+  "nameEn": "Water walk",
+  "level": 3,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/88-water-walk/",
+  "ritual": true,
+  "classes": [
+    "Друид",
+    "Жрец",
+    "Изобретатель",
+    "Следопыт",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (кусочек пробки)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-88",
+  "alternative": false,
+  "descriptionMarkdown": "До десяти согласных существ могут ходить по жидким поверхностям как по земле; жара лавы остаётся опасной. Погружённые цели быстро поднимаются на поверхность.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

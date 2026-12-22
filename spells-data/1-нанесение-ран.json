@@ -1,0 +1,26 @@
+{
+  "nameRu": "Нанесение ран",
+  "nameEn": "Inflict wounds",
+  "level": 1,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/177-inflict-wounds/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [],
+  "id": "dndsu-177",
+  "alternative": false,
+  "descriptionMarkdown": "Рукопашная атака заклинанием наносит 3к10 некротического урона при попадании. +1к10 за каждый уровень ячейки выше первого.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

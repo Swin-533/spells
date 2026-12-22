@@ -1,0 +1,29 @@
+{
+  "nameRu": "Воображаемый убийца",
+  "nameEn": "Phantasmal killer",
+  "level": 4,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/32-phantasmal-killer/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-32",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Мудрости против ужасающей иллюзии. При провале цель испугана и в конце каждого хода повторяет спасбросок; неудача наносит 4к10 психического урона, успех прекращает эффект. +1к10 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

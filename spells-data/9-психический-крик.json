@@ -1,0 +1,31 @@
+{
+  "nameRu": "Психический крик",
+  "nameEn": "Psychic scream",
+  "level": 9,
+  "school": "Очарование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/509-psychic-scream/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "90 футов",
+  "components": "С",
+  "duration": "Мгновенная",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "int"
+  ],
+  "id": "dndsu-509",
+  "alternative": false,
+  "descriptionMarkdown": "До десяти существ с Интеллектом не ниже 3 совершают спасбросок Интеллекта против 14к6 психического урона и ошеломления. При успехе половина без ошеломления. Провалившие повторяют спасбросок в конце хода; убитая этим заклинанием цель может лишиться головы.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

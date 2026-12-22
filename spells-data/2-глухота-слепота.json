@@ -1,0 +1,29 @@
+{
+  "nameRu": "Глухота/слепота",
+  "nameEn": "Blindness/deafness",
+  "level": 2,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/45-blindnessdeafness/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Жрец",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В",
+  "duration": "1 минута",
+  "damage": [],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-45",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Телосложения. Провал — цель ослеплена или оглохла по вашему выбору. Повторяет спасбросок в конце каждого хода. Дополнительная цель за уровень ячейки выше второго.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

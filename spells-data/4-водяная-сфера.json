@@ -1,0 +1,28 @@
+{
+  "nameRu": "Водяная сфера",
+  "nameEn": "Watery sphere",
+  "level": 4,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/377-watery-sphere/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "90 футов",
+  "components": "В, С, М (капля воды)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-377",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера воды радиусом 5 футов захватывает существ при провале спасброска Силы, опутывая их. Большие цели могут заполнить сферу, Огромные и крупнее преуспевают автоматически. Действием перемещается до 30 футов; внутри можно повторять спасбросок.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

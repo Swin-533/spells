@@ -1,0 +1,26 @@
+{
+  "nameRu": "Магические врата",
+  "nameEn": "Arcane gate",
+  "level": 6,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/150-arcane-gate/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "500 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-150",
+  "alternative": false,
+  "descriptionMarkdown": "Создаёт два связанных видимых портала диаметром 10 футов. Войдя с активной стороны одного, существо появляется с активной стороны другого. Бонусным действием можно менять ориентацию порталов.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,28 @@
+{
+  "nameRu": "Клинок разрушения",
+  "nameEn": "Blade of Disaster",
+  "level": 9,
+  "school": "Вызов",
+  "source": "TCE",
+  "sourceUrl": "https://5e14.dnd.su/spells/3048-blade-of-disaster/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "force"
+  ],
+  "saves": [],
+  "id": "dndsu-3048",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте парящий клинок в форме планарной трещины. Бонусным действием перемещайте его и совершайте до двух рукопашных атак заклинанием на 4к12 урона силовым полем. Крит на 18–20 наносит 12к12. Клинок способен проходить через многие магические преграды.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

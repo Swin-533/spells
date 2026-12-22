@@ -1,0 +1,28 @@
+{
+  "nameRu": "Огненный снаряд",
+  "nameEn": "Fire bolt",
+  "level": 0,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/204-fire-bolt/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "fire"
+  ],
+  "saves": [],
+  "id": "dndsu-204",
+  "alternative": false,
+  "descriptionMarkdown": "Дальнобойная атака по существу или предмету наносит 1к10 урона огнём. Поджигает горючий предмет, если его не носят и не несут. На уровнях 5, 11 и 17 добавляется по 1к10.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,29 @@
+{
+  "nameRu": "Узы земли",
+  "nameEn": "Earthbind",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/413-earthbind/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "300 футов",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-413",
+  "alternative": false,
+  "descriptionMarkdown": "Летающая цель делает спасбросок Силы. При провале её скорость полёта обнуляется; она опускается на землю со скоростью 60 футов за раунд.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

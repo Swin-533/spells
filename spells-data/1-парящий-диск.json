@@ -1,0 +1,28 @@
+{
+  "nameRu": "Парящий диск",
+  "nameEn": "Floating Disk",
+  "level": 1,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/346-tensers-floating-disk/",
+  "ritual": true,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (капля ртути)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-346",
+  "alternative": false,
+  "descriptionMarkdown": "Горизонтальный диск диаметром 3 фута несёт до 500 фунтов. Он следует за вами на расстоянии 20 футов и не может пересечь резкое изменение высоты более 10 футов; если удалиться более чем на 100 футов, исчезает.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Тензеров парящий диск",
+    "Tenser’s floating disk"
+  ]
+}

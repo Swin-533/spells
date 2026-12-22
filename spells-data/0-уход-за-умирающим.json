@@ -1,0 +1,25 @@
+{
+  "nameRu": "Уход за умирающим",
+  "nameEn": "Spare the dying",
+  "level": 0,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/94-spare-the-dying/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Изобретатель"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-94",
+  "alternative": false,
+  "descriptionMarkdown": "При касании живого существа с 0 хитов оно стабилизируется. На нежить и конструктов эффекта нет.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

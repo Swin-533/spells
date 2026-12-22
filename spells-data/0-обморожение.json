@@ -1,0 +1,32 @@
+{
+  "nameRu": "Обморожение",
+  "nameEn": "Frostbite",
+  "level": 0,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/396-frostbite/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Изобретатель",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "cold"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-396",
+  "alternative": false,
+  "descriptionMarkdown": "Цель делает спасбросок Телосложения. При провале получает 1к6 урона холодом и помеху на ближайшую атаку оружием до конца своего следующего хода. Урон увеличивается на 1к6 на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

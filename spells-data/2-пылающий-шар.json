@@ -1,0 +1,30 @@
+{
+  "nameRu": "Пылающий шар",
+  "nameEn": "Flaming sphere",
+  "level": 2,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/289-flaming-sphere/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С, М (кусок сала, щепотка серы и толченого железа)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-289",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте сферу огня диаметром 5 футов. Существа, закончившие ход рядом, совершают спасбросок Ловкости против 2к6 урона огнём, успех — половина. Бонусным действием перемещайте сферу до 30 футов и направляйте в цель. +1к6 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

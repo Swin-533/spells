@@ -1,0 +1,27 @@
+{
+  "nameRu": "Передача жизни",
+  "nameEn": "Life transference",
+  "level": 3,
+  "school": "Некромантия",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/475-life-transference/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [],
+  "id": "dndsu-475",
+  "alternative": false,
+  "descriptionMarkdown": "Вы получаете 4к8 некротического урона, который нельзя уменьшить. Выбранное видимое существо восстанавливает вдвое больше хитов, чем вы потеряли. +1к8 за уровень ячейки.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

@@ -1,0 +1,30 @@
+{
+  "nameRu": "Нашествие насекомых",
+  "nameEn": "Insect plague",
+  "level": 5,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/180-insect-plague/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Жрец",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "300 футов",
+  "components": "В, С, М (несколько крупинок сахара, немного зёрнышек и капля жира)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [
+    "piercing"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-180",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера насекомых радиусом 20 футов. Это труднопроходимая и слабо заслонённая область; появление, вход или конец хода требуют спасброска Телосложения против 4к10 колющего урона, успех — половина. +1к10 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,24 @@
+{
+  "nameRu": "Хождение по ветру",
+  "nameEn": "Wind walk",
+  "level": 6,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/90-wind-walk/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 минута",
+  "range": "30 футов",
+  "components": "В, С, М (огонь и святая вода)",
+  "duration": "8 часов",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-90",
+  "alternative": false,
+  "descriptionMarkdown": "До десяти согласных существ становятся облакоподобными, с полётом 300 футов и сопротивлением немагическому урону. Действия ограничены Рывком и возвращением к обычному виду, а трансформация занимает минуту. На окончании в воздухе облака безопасно опускаются.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

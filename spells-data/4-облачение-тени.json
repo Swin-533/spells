@@ -1,0 +1,26 @@
+{
+  "nameRu": "Облачение тени",
+  "nameEn": "Shadow of Moil",
+  "level": 4,
+  "school": "Некромантия",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/478-shadow-of-moil/",
+  "ritual": false,
+  "classes": [
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (глазное яблоко Нежити, заключенное в драгоценный камень стоимостью не менее 150 зм)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [],
+  "id": "dndsu-478",
+  "alternative": false,
+  "descriptionMarkdown": "Тёмное пламя сильно заслоняет вас от окружающих, ослабляет свет поблизости и даёт сопротивление излучению. Существо в пределах 10 футов, попавшее по вам атакой, получает 2к8 некротического урона.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,31 @@
+{
+  "nameRu": "Усыхание",
+  "nameEn": "Blight",
+  "level": 4,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/96-blight/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-96",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Телосложения против 8к8 некротического урона, успех — половина. Растения совершают спасбросок с помехой и получают максимальный урон; обычное растение засыхает. Нежить и конструкты невосприимчивы. +1к8 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

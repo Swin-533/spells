@@ -1,0 +1,31 @@
+{
+  "nameRu": "Землетрясение",
+  "nameEn": "Earthquake",
+  "level": 8,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/111-earthquake/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Жрец",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "500 футов",
+  "components": "В, С, М (щепотка земли, кусочек камня и комочек глины)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [
+    "con",
+    "dex"
+  ],
+  "id": "dndsu-111",
+  "alternative": false,
+  "descriptionMarkdown": "Вызывайте землетрясение в радиусе 100 футов. Земля становится труднопроходимой; спасброски Ловкости против падения и Телосложения для концентрации. Разломы и обрушение построек могут захватывать и повреждать существ; структура получает значительный урон.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

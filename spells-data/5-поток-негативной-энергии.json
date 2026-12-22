@@ -1,0 +1,29 @@
+{
+  "nameRu": "Поток негативной энергии",
+  "nameEn": "Negative energy flood",
+  "level": 5,
+  "school": "Некромантия",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/488-negative-energy-flood/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С, М (сломанная кость и квадрат черного шелка)",
+  "duration": "Мгновенная",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-488",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Телосложения против 5к12 некротического урона, успех — половина. Убитая цель на следующем ходу встаёт зомби [Zombie]. Если целью выбрана нежить, она вместо этого получает временные хиты в размере половины броска 5к12.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": true
+}

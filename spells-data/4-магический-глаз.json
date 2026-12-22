@@ -1,0 +1,25 @@
+{
+  "nameRu": "Магический глаз",
+  "nameEn": "Arcane eye",
+  "level": 4,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/151-arcane-eye/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (мех летучей мыши)",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-151",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте невидимый магический глаз с обычным и тёмным зрением 30 футов. Действием перемещайте его на 30 футов, наблюдая через него в любом направлении. Может проходить через отверстия диаметром 1 дюйм.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

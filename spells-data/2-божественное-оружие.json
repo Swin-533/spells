@@ -1,0 +1,26 @@
+{
+  "nameRu": "Божественное оружие",
+  "nameEn": "Spiritual weapon",
+  "level": 2,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/11-spiritual-weapon/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "1 минута",
+  "damage": [
+    "force"
+  ],
+  "saves": [],
+  "id": "dndsu-11",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте плавающее оружие. При накладывании и следующим бонусным действием можете перемещать его до 20 футов и совершать рукопашную атаку заклинанием на 1к8 + модификатор заклинательной характеристики урона силовым полем. +1к8 за каждые два уровня ячейки выше второго.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,28 @@
+{
+  "nameRu": "Газообразная форма",
+  "nameEn": "Gaseous form",
+  "level": 3,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/41-gaseous-form/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (кусок марли и клуб дыма)",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-41",
+  "alternative": false,
+  "descriptionMarkdown": "Согласное существо принимает газообразную форму со скоростью полёта 10 футов, сопротивлением немагическому урону и преимуществом на спасброски Силы, Ловкости и Телосложения. Проходит через щели, но не атакует и не накладывает заклинания.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

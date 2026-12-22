@@ -1,0 +1,29 @@
+{
+  "nameRu": "Метель",
+  "nameEn": "Sleet storm",
+  "level": 3,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/162-sleet-storm/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С, М (щепотка пыли и несколько капель воды)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "con",
+    "dex"
+  ],
+  "id": "dndsu-162",
+  "alternative": false,
+  "descriptionMarkdown": "Цилиндр 40 футов радиусом и 20 высотой заполняется ледяными осадками, сильно заслоняет и делает землю скользкой. Спасбросок Ловкости при входе или начале хода против падения; концентрация также проверяется спасброском Телосложения.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

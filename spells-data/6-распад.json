@@ -1,0 +1,29 @@
+{
+  "nameRu": "Распад",
+  "nameEn": "Disintegrate",
+  "level": 6,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/299-disintegrate/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С, М (магнетит и щепотка пыли)",
+  "duration": "Мгновенная",
+  "damage": [
+    "force"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-299",
+  "alternative": false,
+  "descriptionMarkdown": "Цель делает спасбросок Ловкости против 10к6 + 40 урона силовым полем. Если этот урон оставляет её с 0 хитов, тело и немагические вещи распадаются. Немагический предмет или создание магической силы также разрушается с учётом размера. +3к6 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,33 @@
+{
+  "nameRu": "Снаряд хаоса",
+  "nameEn": "Chaos bolt",
+  "level": 1,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/464-chaos-bolt/",
+  "ritual": false,
+  "classes": [
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "fire",
+    "cold",
+    "lightning",
+    "poison",
+    "acid",
+    "thunder",
+    "force",
+    "psychic"
+  ],
+  "saves": [],
+  "id": "dndsu-464",
+  "alternative": false,
+  "descriptionMarkdown": "Дальнобойная атака: 2к8 + 1к6 урона. Один из результатов к8 определяет тип урона из восьми возможных. При одинаковых к8 энергия перескакивает на новую цель в пределах 30 футов. +1к6 за дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

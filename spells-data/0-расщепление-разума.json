@@ -1,0 +1,30 @@
+{
+  "nameRu": "Расщепление разума",
+  "nameEn": "Mind Sliver",
+  "level": 0,
+  "school": "Очарование",
+  "source": "TCE",
+  "sourceUrl": "https://5e14.dnd.su/spells/3050-mind-sliver/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В",
+  "duration": "1 раунд",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "int"
+  ],
+  "id": "dndsu-3050",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Интеллекта: 1к6 психического урона при провале и −1к4 к следующему спасброску цели до конца вашего следующего хода. Урон увеличивается на 1к6 на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

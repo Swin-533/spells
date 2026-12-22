@@ -1,0 +1,26 @@
+{
+  "nameRu": "Тишина",
+  "nameEn": "Silence",
+  "level": 2,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/349-silence/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Жрец",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-349",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера радиусом 20 футов полностью блокирует звуки. Внутри существа оглохшие и иммунны к урону звуком, а заклинания с вербальным компонентом наложить невозможно.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

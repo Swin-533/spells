@@ -1,0 +1,26 @@
+{
+  "nameRu": "Маяк надежды",
+  "nameEn": "Beacon of hope",
+  "level": 3,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/158-beacon-of-hope/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-158",
+  "alternative": false,
+  "descriptionMarkdown": "Выбранные существа получают преимущество на спасброски Мудрости и от смерти; любое восстановление хитов даёт им максимально возможное количество хитов.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

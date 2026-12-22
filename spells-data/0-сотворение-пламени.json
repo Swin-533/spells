@@ -1,0 +1,26 @@
+{
+  "nameRu": "Сотворение пламени",
+  "nameEn": "Produce flame",
+  "level": 0,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/336-produce-flame/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "10 минут",
+  "damage": [
+    "fire"
+  ],
+  "saves": [],
+  "id": "dndsu-336",
+  "alternative": false,
+  "descriptionMarkdown": "В руке возникает безвредное пламя с освещением на 10 + 10 футов. Его можно бросить в цель в пределах 30 футов: дальнобойная атака на 1к8 урона огнём, после чего пламя исчезает. Урон растёт на 1к8 на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

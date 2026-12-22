@@ -1,0 +1,26 @@
+{
+  "nameRu": "Почтовое животное",
+  "nameEn": "Animal messenger",
+  "level": 2,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/259-animal-messenger/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (кусочек пищи)",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-259",
+  "alternative": false,
+  "descriptionMarkdown": "Маленький или Крошечный зверь доставляет описанному получателю сообщение до 25 слов в знакомое место. Дальность зависит от пути и скорости зверя. +48 часов длительности за каждый дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

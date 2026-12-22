@@ -1,0 +1,27 @@
+{
+  "nameRu": "Паук",
+  "nameEn": "Spider climb",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/226-spider-climb/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (капля битума и паук)",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-226",
+  "alternative": false,
+  "descriptionMarkdown": "Согласное существо получает скорость лазания, равную скорости ходьбы, и может передвигаться по стенам и потолку, оставляя руки свободными.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,28 @@
+{
+  "nameRu": "Кости земли",
+  "nameEn": "Bones of the earth",
+  "level": 6,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/387-bones-of-the-earth/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-387",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте до шести каменных столбов диаметром 5 футов и высотой до 30 футов. Их подъём может поднять существо, которое может уклониться спасброском Ловкости; при зажатии о потолок — 6к6 дробящего урона и опутанность. +2 столба за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

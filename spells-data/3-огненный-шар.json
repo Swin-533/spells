@@ -1,0 +1,29 @@
+{
+  "nameRu": "Огненный шар",
+  "nameEn": "Fireball",
+  "level": 3,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/205-fireball/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С, М (крошечный шарик из гуано летучей мыши и серы)",
+  "duration": "Мгновенная",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-205",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера огня радиусом 20 футов: спасбросок Ловкости против 8к6 урона огнём, успех — половина. Огонь огибает углы и зажигает свободные горючие предметы. +1к6 за уровень ячейки выше третьего.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,24 @@
+{
+  "nameRu": "Создание прохода",
+  "nameEn": "Passwall",
+  "level": 5,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/327-passwall/",
+  "ritual": false,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (щепотка кунжутного семени)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-327",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте проход длиной до 20 футов и сечением до 5 × 8 футов в видимой поверхности из дерева, штукатурки или камня. Не повреждает конструкцию, а при закрытии безопасно выталкивает существ из прохода.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

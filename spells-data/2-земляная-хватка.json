@@ -1,0 +1,33 @@
+{
+  "nameRu": "Земляная хватка",
+  "nameEn": "Earthen Grasp",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/383-maximilians-earthen-grasp/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (миниатюрная рука из глины)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-383",
+  "alternative": false,
+  "descriptionMarkdown": "Каменная рука захватывает цель рядом. Спасбросок Силы: 2к6 дробящего урона и опутанность при провале. Действием сжимайте руку снова либо перемещайте и выбирайте новую цель; опутанная цель может освобождаться проверкой Силы.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Земляная хватка Максимилиана",
+    "Maximilian's earthen grasp"
+  ]
+}

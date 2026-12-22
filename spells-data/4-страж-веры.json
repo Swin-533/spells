@@ -1,0 +1,28 @@
+{
+  "nameRu": "Страж веры",
+  "nameEn": "Guardian of faith",
+  "level": 4,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/340-guardian-of-faith/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В",
+  "duration": "8 часов",
+  "damage": [
+    "radiant"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-340",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте неподвижного спектрального стража. Враждебные существа при первом за ход перемещении в пределах 10 футов делают спасбросок Ловкости против 20 урона излучением, успех — половина. Страж исчезает после суммарных 60 урона.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

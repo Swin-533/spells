@@ -1,0 +1,24 @@
+{
+  "nameRu": "Роща друида",
+  "nameEn": "Druid grove",
+  "level": 6,
+  "school": "Ограждение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/498-druid-grove/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "10 минут",
+  "range": "Касание",
+  "components": "В, С, М (омела, расходуемая заклинанием, которая была собрана золотым серпом под светом полной луны)",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-498",
+  "alternative": false,
+  "descriptionMarkdown": "Защитите природную область выбранными эффектами: плотный туман, цепляющиеся растения, пробуждённые деревья [Awakened Tree] и дополнительные природные заклинания. Укажите существ, которым преграда разрешает проход. Ежедневное повторение в течение года делает защиту постоянной.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

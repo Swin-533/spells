@@ -1,0 +1,30 @@
+{
+  "nameRu": "Болезненное сияние",
+  "nameEn": "Sickening radiance",
+  "level": 4,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/477-sickening-radiance/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [
+    "radiant"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-477",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера зеленоватого света радиусом 30 футов. При входе впервые за ход или начале хода — спасбросок Телосложения против 4к10 урона излучением, одного уровня истощения и свечения, раскрывающего невидимость. Накопленное этим заклинанием истощение исчезает по окончании.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

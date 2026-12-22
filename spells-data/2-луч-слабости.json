@@ -1,0 +1,27 @@
+{
+  "nameRu": "Луч слабости",
+  "nameEn": "Ray of enfeeblement",
+  "level": 2,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/148-ray-of-enfeeblement/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-148",
+  "alternative": false,
+  "descriptionMarkdown": "Дальнобойная атака заклинанием: при попадании цель наносит половину урона атаками оружием, использующими Силу. Спасбросок Телосложения в конце каждого её хода прекращает эффект.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

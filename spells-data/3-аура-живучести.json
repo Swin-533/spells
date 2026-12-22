@@ -1,0 +1,26 @@
+{
+  "nameRu": "Аура живучести",
+  "nameEn": "Aura of vitality",
+  "level": 3,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/3-aura-of-vitality/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (30-футовый радиус)",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-3",
+  "alternative": false,
+  "descriptionMarkdown": "Аура радиусом 30 футов вокруг вас. Пока она действует, бонусным действием восстанавливайте по 2к6 хитов одному существу внутри ауры, включая себя.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

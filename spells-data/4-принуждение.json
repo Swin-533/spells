@@ -1,0 +1,26 @@
+{
+  "nameRu": "Принуждение",
+  "nameEn": "Compulsion",
+  "level": 4,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/278-compulsion/",
+  "ritual": false,
+  "classes": [
+    "Бард"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-278",
+  "alternative": false,
+  "descriptionMarkdown": "Выбранные слышащие вас существа делают спасбросок Мудрости. При провале вынуждены в свой следующий ход использовать перемещение в направлении, которое вы определяете бонусным действием. После перемещения могут повторить спасбросок.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

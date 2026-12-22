@@ -1,0 +1,25 @@
+{
+  "nameRu": "Воскрешение",
+  "nameEn": "Resurrection",
+  "level": 7,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/33-resurrection/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Жрец"
+  ],
+  "castingTime": "1 час",
+  "range": "Касание",
+  "components": "В, С, М (бриллиант, стоящий как минимум 1 000 зм, расходуемый заклинанием)",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-33",
+  "alternative": false,
+  "descriptionMarkdown": "Возвращает с полными хитами умершего не более века назад (кроме смерти от старости и нежити), если душа свободна и согласна. Восстанавливает утраченные части тела. Штраф −4 постепенно исчезает после отдыхов; долго умершая цель дополнительно истощает заклинателя.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

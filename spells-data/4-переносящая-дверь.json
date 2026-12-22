@@ -1,0 +1,27 @@
+{
+  "nameRu": "Переносящая дверь",
+  "nameEn": "Dimension door",
+  "level": 4,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/228-dimension-door/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "500 футов",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-228",
+  "alternative": false,
+  "descriptionMarkdown": "Телепортируйтесь на расстояние до 500 футов, даже в невидимое место, указав направление и расстояние. Можно взять согласное существо своего размера или меньше. Попытка переместиться в занятое пространство не удаётся и наносит 4к6 урона силовым полем.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

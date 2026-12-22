@@ -1,0 +1,29 @@
+{
+  "nameRu": "Молния",
+  "nameEn": "Lightning bolt",
+  "level": 3,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/175-lightning-bolt/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (100-футовая линия)",
+  "components": "В, С, М (кусочек меха и жезл из янтаря, кристалла или стекла)",
+  "duration": "Мгновенная",
+  "damage": [
+    "lightning"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-175",
+  "alternative": false,
+  "descriptionMarkdown": "Линия 100 футов длиной и 5 футов шириной. Спасбросок Ловкости против 8к6 урона электричеством, успех — половина. Поджигает свободные горючие предметы. +1к6 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

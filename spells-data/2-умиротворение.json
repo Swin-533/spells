@@ -1,0 +1,27 @@
+{
+  "nameRu": "Умиротворение",
+  "nameEn": "Calm emotions",
+  "level": 2,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/102-calm-emotions/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "cha"
+  ],
+  "id": "dndsu-102",
+  "alternative": false,
+  "descriptionMarkdown": "Гуманоиды в сфере 20 футов делают спасбросок Харизмы. Можно временно подавить очарование или испуг либо сделать враждебность безразличием; нападение на цель или её друзей прекращает безразличие.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

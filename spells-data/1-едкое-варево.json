@@ -1,0 +1,34 @@
+{
+  "nameRu": "Едкое варево",
+  "nameEn": "Caustic Brew",
+  "level": 1,
+  "school": "Воплощение",
+  "source": "TCE",
+  "sourceUrl": "https://5e14.dnd.su/spells/3047-tashas-caustic-brew/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (30-футовая линия)",
+  "components": "В, С, М (немного тухлой пищи)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "acid"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-3047",
+  "alternative": false,
+  "descriptionMarkdown": "Линия кислоты 30 футов длиной и 5 футов шириной. При провале спасброска Ловкости цель покрывается кислотой и получает 2к4 урона кислотой в начале каждого хода, пока не смоет её действием. +2к4 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Едкое варево Таши",
+    "Tasha's Caustic Brew"
+  ]
+}

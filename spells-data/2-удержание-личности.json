@@ -1,0 +1,31 @@
+{
+  "nameRu": "Удержание личности",
+  "nameEn": "Hold person",
+  "level": 2,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/356-hold-person/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Жрец",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С, М (небольшой прямой кусочек железа)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-356",
+  "alternative": false,
+  "descriptionMarkdown": "Гуманоид делает спасбросок Мудрости. При провале парализован; повторяет спасбросок в конце хода. +1 гуманоид за каждый уровень ячейки выше второго.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

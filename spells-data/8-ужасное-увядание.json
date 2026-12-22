@@ -1,0 +1,33 @@
+{
+  "nameRu": "Ужасное увядание",
+  "nameEn": "Horrid Wilting",
+  "level": 8,
+  "school": "Некромантия",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/412-abi-dalzims-horrid-wilting/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С, М (кусочек губки)",
+  "duration": "Мгновенная",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-412",
+  "alternative": false,
+  "descriptionMarkdown": "Куб 30 футов: спасбросок Телосложения против 12к8 некротического урона, успех — половина. Растения и водные элементали делают спасбросок с помехой, обычные растения засыхают; нежить и конструкты не получают эффекта.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Ужасное увядание Аби-Далзима",
+    "Abi-Dalzim's horrid wilting"
+  ]
+}

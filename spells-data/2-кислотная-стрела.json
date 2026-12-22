@@ -1,0 +1,30 @@
+{
+  "nameRu": "Кислотная стрела",
+  "nameEn": "Acid Arrow",
+  "level": 2,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/159-melfs-acid-arrow/",
+  "ritual": false,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "90 футов",
+  "components": "В, С, М (порошок из листьев ревеня и желудок гадюки)",
+  "duration": "Мгновенная",
+  "damage": [
+    "acid"
+  ],
+  "saves": [],
+  "id": "dndsu-159",
+  "alternative": false,
+  "descriptionMarkdown": "Дальнобойная атака наносит 4к4 урона кислотой сейчас и 2к4 в конце следующего хода цели. При промахе — половина начального урона без последующего. За дополнительный уровень ячейки +1к4 к каждому броску.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Мельфова кислотная стрела",
+    "Melf's acid arrow"
+  ]
+}

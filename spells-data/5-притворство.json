@@ -1,0 +1,28 @@
+{
+  "nameRu": "Притворство",
+  "nameEn": "Seeming",
+  "level": 5,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/281-seeming/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "8 часов",
+  "damage": [],
+  "saves": [
+    "cha"
+  ],
+  "id": "dndsu-281",
+  "alternative": false,
+  "descriptionMarkdown": "Измените иллюзорный внешний вид любого количества видимых существ в радиусе. Несогласные делают спасбросок Харизмы. Можно изменить рост, одежду и снаряжение, в пределах формы тела; прикосновение и проверка Расследования раскрывают иллюзию.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

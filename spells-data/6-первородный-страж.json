@@ -1,0 +1,24 @@
+{
+  "nameRu": "Первородный страж",
+  "nameEn": "Primordial ward",
+  "level": 6,
+  "school": "Ограждение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/398-primordial-ward/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-398",
+  "alternative": false,
+  "descriptionMarkdown": "Получите сопротивление урону кислотой, холодом, огнём, электричеством и звуком. Когда получаете урон одного такого типа, реакцией можно получить иммунитет к нему до конца следующего хода; тогда общее сопротивление прекращается, а затем заканчивается заклинание.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

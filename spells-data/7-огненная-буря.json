@@ -1,0 +1,30 @@
+{
+  "nameRu": "Огненная буря",
+  "nameEn": "Fire storm",
+  "level": 7,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/201-fire-storm/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Жрец",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-201",
+  "alternative": false,
+  "descriptionMarkdown": "Разместите до десяти смежных кубов 10 футов. Существа в них делают спасбросок Ловкости против 7к10 урона огнём, успех — половина. Пламя повреждает свободные предметы; растительность можно оставить нетронутой.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

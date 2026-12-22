@@ -15,5 +15,7 @@
   "duration": "Мгновенная",
   "descriptionMarkdown": "Вы обрушиваете поток псионической силы на разум существа в пределах дистанции. Совершите дальнобойную атаку заклинанием по цели. При попадании существо получает 1к10 урона психической энергией и не может совершать реакции до начала вашего следующего хода.\n\n**На более высоких уровнях.** Урон увеличивается на 1к10 на 5-м (2к10), 11-м (3к10) и 17-м (4к10) уровнях.",
   "originalText": "Mind Thrust\nEvocation Cantrip\nClasses: Psion\nCasting Time: 1 action\nRange: 120 feet\nComponents: V, S\nDuration: Instantaneous\nYou assault the mind a creature within range with a torrent of\npsionic power. Make a ranged spell attack against the target.\nOn hit, the creature takes 1d10 psychic damage and it cannot\ntake reactions until the start of your next turn.\nAt Higher Levels. This spell’s damage increases by 1d10\nat 5th level (2d10), 11th level (3d10), and 17th level (4d10).",
-  "source": "Laserllama"
+  "source": "Laserllama",
+  "healing": false,
+  "tempHits": false
 }

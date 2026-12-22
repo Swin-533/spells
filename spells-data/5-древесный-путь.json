@@ -1,0 +1,25 @@
+{
+  "nameRu": "Древесный путь",
+  "nameEn": "Tree stride",
+  "level": 5,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/65-tree-stride/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-65",
+  "alternative": false,
+  "descriptionMarkdown": "Войдите в живое дерево и переместитесь к другому живому дереву того же вида в пределах 500 футов. Оба должны быть не меньше вас. В каждый ход можно выполнить один такой переход, выходя из дерева.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

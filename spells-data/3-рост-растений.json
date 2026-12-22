@@ -1,0 +1,26 @@
+{
+  "nameRu": "Рост растений",
+  "nameEn": "Plant growth",
+  "level": 3,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/304-plant-growth/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие или 8 часов",
+  "range": "150 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-304",
+  "alternative": false,
+  "descriptionMarkdown": "Действием превращайте растения в особо густую труднопроходимую поверхность радиусом 100 футов; можно исключать участки. Восьмичасовое накладывание обогащает урожай на территории радиусом полмили на год.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

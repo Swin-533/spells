@@ -1,0 +1,27 @@
+{
+  "nameRu": "Понимание языков",
+  "nameEn": "Comprehend languages",
+  "level": 1,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/252-comprehend-languages/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (щепотка сажи и соли)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-252",
+  "alternative": false,
+  "descriptionMarkdown": "Позволяет понимать буквальный смысл услышанных языков и прочитанного текста при касании поверхности. На чтение страницы требуется минута. Шифры и скрытые послания не раскрываются автоматически.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

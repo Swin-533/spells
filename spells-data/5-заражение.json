@@ -1,0 +1,31 @@
+{
+  "nameRu": "Заражение",
+  "nameEn": "Contagion",
+  "level": 5,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/92-contagion/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "7 дней",
+  "damage": [],
+  "saves": [
+    "con",
+    "dex",
+    "int",
+    "str",
+    "wis"
+  ],
+  "id": "dndsu-92",
+  "alternative": false,
+  "descriptionMarkdown": "Рукопашная атака заклинанием заражает цель ядом и вызывает цепочку спасбросков Телосложения в конце её ходов. Три успеха прекращают эффект, три провала вызывают одну из шести болезней на длительность, с отдельными последствиями для характеристик и состояний.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

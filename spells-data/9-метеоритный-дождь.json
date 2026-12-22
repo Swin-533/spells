@@ -1,0 +1,30 @@
+{
+  "nameRu": "Метеоритный дождь",
+  "nameEn": "Meteor swarm",
+  "level": 9,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/163-meteor-swarm/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "1 миля",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "bludgeoning",
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-163",
+  "alternative": false,
+  "descriptionMarkdown": "Четыре видимые точки, каждая вызывает взрыв сферы радиусом 40 футов. Спасбросок Ловкости против 20к6 урона огнём и 20к6 дробящего урона, успех — половина. Существо в нескольких взрывах получает урон от одного; незащищённые горючие предметы загораются.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

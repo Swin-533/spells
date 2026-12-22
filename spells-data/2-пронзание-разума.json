@@ -1,0 +1,30 @@
+{
+  "nameRu": "Пронзание разума",
+  "nameEn": "Mind spike",
+  "level": 2,
+  "school": "Прорицание",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/469-mind-spike/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-469",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Мудрости против 3к8 психического урона. При провале вы также знаете местоположение цели на одном плане и она не может спрятаться от вас невидимостью. При успехе половина урона. +1к6 за уровень ячейки выше второго.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

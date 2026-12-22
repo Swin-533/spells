@@ -1,0 +1,26 @@
+{
+  "nameRu": "Мерцание",
+  "nameEn": "Blink",
+  "level": 3,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/161-blink/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "1 минута",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-161",
+  "alternative": false,
+  "descriptionMarkdown": "В конце каждого своего хода бросайте к20. На 11+ переходите на Эфирный план и возвращаетесь в начале следующего хода в свободное место в пределах 10 футов от точки исчезновения.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,26 @@
+{
+  "nameRu": "Нетленные останки",
+  "nameEn": "Gentle repose",
+  "level": 2,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/186-gentle-repose/",
+  "ritual": true,
+  "classes": [
+    "Волшебник",
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (щепотка соли и по одной медной монетке на каждый глаз трупа, которые должны оставаться там все время, пока активно заклинание)",
+  "duration": "10 дней",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-186",
+  "alternative": false,
+  "descriptionMarkdown": "Труп или останки защищены от разложения и превращения в нежить. Время под этим заклинанием не учитывается в сроке, ограничивающем применение заклинаний воскрешения.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

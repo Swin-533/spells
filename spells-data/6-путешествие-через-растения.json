@@ -1,0 +1,24 @@
+{
+  "nameRu": "Путешествие через растения",
+  "nameEn": "Transport via plants",
+  "level": 6,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/288-transport-via-plants/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 действие",
+  "range": "10 футов",
+  "components": "В, С",
+  "duration": "1 раунд",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-288",
+  "alternative": false,
+  "descriptionMarkdown": "Создаёт проход между Большим или более крупным растением в пределах дистанции и известным растением на том же плане. Существа могут потратить 5 футов движения на переход в течение одного раунда.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

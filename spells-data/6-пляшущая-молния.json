@@ -1,0 +1,29 @@
+{
+  "nameRu": "Пляшущая молния",
+  "nameEn": "Chain lightning",
+  "level": 6,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/233-chain-lightning/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С, М (кусочек меха, кусок янтаря, стекла или кристаллический жезл, три серебряные булавки)",
+  "duration": "Мгновенная",
+  "damage": [
+    "lightning"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-233",
+  "alternative": false,
+  "descriptionMarkdown": "Молния поражает первую цель, затем до трёх целей в 30 футах от неё. Каждая совершает спасбросок Ловкости против 10к8 урона электричеством, успех — половина. +1 дополнительная цель за каждый уровень ячейки выше шестого.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

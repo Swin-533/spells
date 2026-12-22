@@ -1,0 +1,24 @@
+{
+  "nameRu": "Множественное полное исцеление",
+  "nameEn": "Mass heal",
+  "level": 9,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/172-mass-heal/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-172",
+  "alternative": false,
+  "descriptionMarkdown": "Распределите до 700 восстанавливаемых хитов между видимыми существами в пределах дистанции. Также устраняются болезни и эффекты ослепления или глухоты. Нежить и конструкты не получают эффекта.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

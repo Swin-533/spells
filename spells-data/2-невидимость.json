@@ -1,0 +1,28 @@
+{
+  "nameRu": "Невидимость",
+  "nameEn": "Invisibility",
+  "level": 2,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/183-invisibility/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (ресница в смоле)",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-183",
+  "alternative": false,
+  "descriptionMarkdown": "Коснувшееся существо и его снаряжение становятся невидимыми. Для отдельной цели эффект заканчивается после атаки или наложения заклинания. +1 цель за дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

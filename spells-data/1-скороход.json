@@ -1,0 +1,28 @@
+{
+  "nameRu": "Скороход",
+  "nameEn": "Longstrider",
+  "level": 1,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/316-longstrider/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Изобретатель",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (щепотка земли)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-316",
+  "alternative": false,
+  "descriptionMarkdown": "Скорость существа увеличивается на 10 футов на длительность. За каждый уровень ячейки выше первого можно коснуться ещё одной цели.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

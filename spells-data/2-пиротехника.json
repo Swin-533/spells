@@ -1,0 +1,29 @@
+{
+  "nameRu": "Пиротехника",
+  "nameEn": "Pyrotechnics",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/400-pyrotechnics/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-400",
+  "alternative": false,
+  "descriptionMarkdown": "Выберите немагическое пламя в кубе 5 футов и погасите его, создав либо ослепляющую вспышку (спасбросок Телосложения), либо сферу густого дыма радиусом 20 футов на минуту.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

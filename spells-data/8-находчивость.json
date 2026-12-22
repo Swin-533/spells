@@ -1,0 +1,25 @@
+{
+  "nameRu": "Находчивость",
+  "nameEn": "Glibness",
+  "level": 8,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/179-glibness/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-179",
+  "alternative": false,
+  "descriptionMarkdown": "При проверке Харизмы можете считать результат к20 равным 15, если он меньше. Магия определения правдивости воспринимает ваши слова как правду.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

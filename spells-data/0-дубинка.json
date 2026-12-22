@@ -1,0 +1,24 @@
+{
+  "nameRu": "Дубинка",
+  "nameEn": "Shillelagh",
+  "level": 0,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/73-shillelagh/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "Касание",
+  "components": "В, С, М (омела, лист клевера и дубинка или боевой посох)",
+  "duration": "1 минута",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-73",
+  "alternative": false,
+  "descriptionMarkdown": "Дубинка или боевой посох становится магическим оружием с костью урона 1к8. Для рукопашных бросков атаки и урона можно применять заклинательную характеристику вместо Силы. Эффект заканчивается, если выпустить оружие.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

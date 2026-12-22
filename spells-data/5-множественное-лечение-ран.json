@@ -1,0 +1,26 @@
+{
+  "nameRu": "Множественное лечение ран",
+  "nameEn": "Mass cure wounds",
+  "level": 5,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/171-mass-cure-wounds/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Друид",
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-171",
+  "alternative": false,
+  "descriptionMarkdown": "До шести существ в сфере радиусом 30 футов восстанавливают по 3к8 + модификатор заклинательной характеристики хитов. Нежить и конструкты не получают эффекта. +1к8 за уровень ячейки.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

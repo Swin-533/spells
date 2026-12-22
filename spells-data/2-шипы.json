@@ -1,0 +1,27 @@
+{
+  "nameRu": "Шипы",
+  "nameEn": "Spike growth",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/77-spike-growth/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С, М (семь острых шипов или семь заострённых веточек)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [
+    "piercing"
+  ],
+  "saves": [],
+  "id": "dndsu-77",
+  "alternative": false,
+  "descriptionMarkdown": "Зона радиусом 20 футов становится труднопроходимой местностью. За каждые 5 футов перемещения внутри неё существо получает 2к4 колющего урона. Замаскированную опасность можно распознать Восприятием.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,30 @@
+{
+  "nameRu": "Ледяной доспех",
+  "nameEn": "Frost Armor",
+  "level": 1,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/59-armor-of-agathys/",
+  "ritual": false,
+  "classes": [
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (чашка воды)",
+  "duration": "1 час",
+  "damage": [
+    "cold"
+  ],
+  "saves": [],
+  "id": "dndsu-59",
+  "alternative": false,
+  "descriptionMarkdown": "Получите 5 временных хитов. Пока именно эти хиты сохраняются, попадание по вам рукопашной атакой причиняет атакующему 5 урона холодом. Оба значения растут на 5 за каждый дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": true,
+  "aliases": [
+    "Доспех Агатиса",
+    "Armor of Agathys"
+  ]
+}

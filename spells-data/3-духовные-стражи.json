@@ -1,0 +1,29 @@
+{
+  "nameRu": "Духовные стражи",
+  "nameEn": "Spirit guardians",
+  "level": 3,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/75-spirit-guardians/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (15-футовый радиус)",
+  "components": "В, С, М (символ веры)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [
+    "radiant",
+    "necrotic"
+  ],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-75",
+  "alternative": false,
+  "descriptionMarkdown": "Вокруг вас аура 15 футов. Вы можете исключить выбранных существ. У остальных скорость внутри вдвое; при входе или начале хода спасбросок Мудрости против 3к8 урона излучением или некротического в зависимости от мировоззрения, успех — половина. +1к8 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

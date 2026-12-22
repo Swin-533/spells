@@ -1,0 +1,25 @@
+{
+  "nameRu": "Животные чувства",
+  "nameEn": "Beast sense",
+  "level": 2,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/76-beast-sense/",
+  "ritual": true,
+  "classes": [
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-76",
+  "alternative": false,
+  "descriptionMarkdown": "Коснитесь согласного зверя и действием воспринимайте мир его зрением и слухом, включая особые чувства. Пока используете его органы чувств, ваши собственные зрение и слух недоступны.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

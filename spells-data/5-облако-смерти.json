@@ -1,0 +1,29 @@
+{
+  "nameRu": "Облако смерти",
+  "nameEn": "Cloudkill",
+  "level": 5,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/191-cloudkill/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [
+    "poison"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-191",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера ядовитого тумана радиусом 20 футов, сильно заслоняющая область. При входе или начале хода — спасбросок Телосложения против 5к8 урона ядом, успех — половина. Облако движется от вас на 10 футов в начале хода и стелется вниз. +1к8 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

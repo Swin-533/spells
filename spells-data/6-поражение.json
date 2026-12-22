@@ -1,0 +1,28 @@
+{
+  "nameRu": "Поражение",
+  "nameEn": "Harm",
+  "level": 6,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/253-harm/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-253",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Телосложения против 14к6 некротического урона, успех — половина. Хиты цели не могут снизиться ниже 1 этим эффектом, а при провале её максимум хитов временно уменьшается на нанесённый урон.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

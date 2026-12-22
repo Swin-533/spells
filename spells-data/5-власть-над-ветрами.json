@@ -1,0 +1,28 @@
+{
+  "nameRu": "Власть над ветрами",
+  "nameEn": "Control winds",
+  "level": 5,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/373-control-winds/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "300 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-373",
+  "alternative": false,
+  "descriptionMarkdown": "В кубе до 100 футов задайте порывистый горизонтальный ветер, нисходящий поток либо восходящий поток. Ветер влияет на стрельбу, полёт, прыжки и падения; действием меняйте режим.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

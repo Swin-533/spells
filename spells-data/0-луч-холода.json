@@ -1,0 +1,28 @@
+{
+  "nameRu": "Луч холода",
+  "nameEn": "Ray of frost",
+  "level": 0,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/149-ray-of-frost/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "cold"
+  ],
+  "saves": [],
+  "id": "dndsu-149",
+  "alternative": false,
+  "descriptionMarkdown": "Дальнобойная атака заклинанием наносит 1к8 урона холодом и уменьшает скорость цели на 10 футов до начала вашего следующего хода. Урон растёт на 1к8 на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

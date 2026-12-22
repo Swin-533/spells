@@ -1,0 +1,26 @@
+{
+  "nameRu": "Фальшивый двойник",
+  "nameEn": "Mislead",
+  "level": 5,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/93-mislead/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-93",
+  "alternative": false,
+  "descriptionMarkdown": "Вы становитесь невидимыми, а на вашем месте появляется иллюзорный двойник. Действием перемещайте его и управляйте поведением. Бонусным действием переключайте восприятие между собой и двойником; ваша невидимость заканчивается при атаке или заклинании.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

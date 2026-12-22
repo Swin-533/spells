@@ -1,0 +1,33 @@
+{
+  "nameRu": "Психическая плеть",
+  "nameEn": "Mind Whip",
+  "level": 2,
+  "school": "Очарование",
+  "source": "TCE",
+  "sourceUrl": "https://5e14.dnd.su/spells/3053-tashas-mind-whip/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "90 футов",
+  "components": "В",
+  "duration": "1 раунд",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "int"
+  ],
+  "id": "dndsu-3053",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Интеллекта против 3к6 психического урона. Провал также лишает реакции до конца следующего хода и заставляет в следующий ход выбрать только одно из перемещения, действия и бонусного действия. Успех — половина урона, без ограничений. +1 цель за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Психическая плеть Таши",
+    "Tasha's mind whip"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "nameRu": "Сфера бури",
+  "nameEn": "Storm sphere",
+  "level": 4,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/411-storm-sphere/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "bludgeoning",
+    "lightning"
+  ],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-411",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера 20 футов радиусом становится труднопроходимой зоной бури. Сила против 2к6 дробящего урона при появлении и окончании хода. Бонусным действием совершайте дальнобойную атаку молнией из центра на 4к6 урона электричеством (с преимуществом по цели внутри). +1к6 к обоим за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

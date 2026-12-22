@@ -1,0 +1,28 @@
+{
+  "nameRu": "Защита от зла и добра",
+  "nameEn": "Protection from evil and good",
+  "level": 1,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/99-protection-from-evil-and-good/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Жрец",
+    "Колдун",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (святая вода или порошок серебра и железа, расходуемые заклинанием)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-99",
+  "alternative": false,
+  "descriptionMarkdown": "Выберите согласное существо. Аберрации, небожители, элементали, феи, исчадия и нежить атакуют его с помехой и не могут очаровать, испугать или одержать его. Уже действующим таким эффектам цель сопротивляется с преимуществом.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

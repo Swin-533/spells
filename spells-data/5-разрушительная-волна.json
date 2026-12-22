@@ -1,0 +1,30 @@
+{
+  "nameRu": "Разрушительная волна",
+  "nameEn": "Destructive wave",
+  "level": 5,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/296-destructive-wave/",
+  "ritual": false,
+  "classes": [
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (30-футовый радиус)",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [
+    "thunder",
+    "radiant",
+    "necrotic"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-296",
+  "alternative": false,
+  "descriptionMarkdown": "Выбранные существа в пределах 30 футов делают спасбросок Телосложения против 5к6 урона звуком и 5к6 выбранного урона излучением или некротической энергией. При провале также падают ничком; при успехе половина урона.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

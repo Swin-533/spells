@@ -1,0 +1,28 @@
+{
+  "nameRu": "Теневой клинок",
+  "nameEn": "Shadow blade",
+  "level": 2,
+  "school": "Иллюзия",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/470-shadow-blade/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [],
+  "id": "dndsu-470",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте магический меч из тени: 2к8 психического урона, свойства фехтовальное, лёгкое и метательное (20/60). Атаки по целям в тусклом свете или темноте с преимуществом. Меч можно вернуть бонусным действием; высокие ячейки увеличивают кости урона.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

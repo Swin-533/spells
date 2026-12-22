@@ -24,6 +24,7 @@ HEADINGS = {
     'Название на английском': 'en',
     'Круг': 'level',
     'Школа': 'school',
+    'Источник': 'source',
     'Классы': 'classes',
     'Время накладывания': 'castingTime',
     'Дистанция': 'range',
@@ -120,6 +121,7 @@ def main():
         'nameEn': clean(data.get('en', '')),
         'level': parse_level(data.get('level', '')),
         'school': school,
+        'source': clean(data.get('source', '')) or 'Laserllama',
         'ritual': parse_bool(data.get('ritual', '')),
         'alternative': parse_bool(data.get('alternative', '')),
         'classes': [c.strip() for c in clean(data.get('classes', '')).split(',') if c.strip()],
@@ -130,6 +132,9 @@ def main():
         'descriptionMarkdown': description,
         'originalText': clean(data.get('original', '')),
     }
+
+    if spell['source'] not in {'PHB 2014', 'TCE', 'XGE', 'Laserllama'}:
+        fail(f'неизвестный источник: «{spell["source"]}»')
 
     if (len(name_ru) > 120 or len(spell['nameEn']) > 120 or len(description) > 20000
             or len(spell['originalText']) > 20000):

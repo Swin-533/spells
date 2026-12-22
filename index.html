@@ -316,6 +316,7 @@
   .spell-body p:last-child { margin-bottom: 0; }
   .spell-body ul, .spell-body ol { padding-left: 1.3rem; margin-bottom: 0.6rem; }
   .spell-body li { margin-bottom: 0.3rem; }
+  .spell-source-link { display: inline-block; margin-top: .75rem; color: var(--accent); font-size: .85rem; }
   .spell-body h4 { margin: 0.8rem 0 0.3rem; color: var(--accent); }
   .table-wrap { overflow-x: auto; margin-bottom: 0.7rem; }
   .spell-body table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
@@ -560,6 +561,9 @@
       <label class="field">Школа магии
         <select name="school" id="schoolSelect"></select>
       </label>
+      <label class="field">Источник
+        <select name="source"><option>Laserllama</option><option>PHB 2014</option><option>TCE</option><option>XGE</option></select>
+      </label>
       <label class="field">Время накладывания
         <input type="text" name="castingTime" list="castingTimeList" placeholder="1 действие">
       </label>
@@ -731,16 +735,19 @@ function normalizeSpell(raw) {
     ritual: Boolean(raw.ritual),
     alternative: Boolean(raw.alternative),
     source: String(raw.source || raw.book || 'Laserllama'),
+    originBooks: Array.isArray(raw.originBooks) ? raw.originBooks.map(String) : [],
+    aliases: Array.isArray(raw.aliases) ? raw.aliases.map(String) : [],
+    sourceUrl: /^https:\/\/(?:5e14\.)?dnd\.su\/spells\/[^\s]+$/i.test(raw.sourceUrl || '') ? raw.sourceUrl : '',
     classes: Array.isArray(raw.classes) ? raw.classes.map(String) : [],
     castingTime: String(raw.castingTime || ''),
     range: String(raw.range || ''),
     components: String(raw.components || ''),
     duration,
     concentration: /концентрац|concentration/i.test(duration),
-    healing: /(лечен|восстанов|heal)/i.test(String(raw.descriptionMarkdown || '')),
-    tempHits: /(временн(?:ые|ых) хиты|временные хиты|temporary hit points)/i.test(String(raw.descriptionMarkdown || '')),
-    damage: tags.damage,
-    saves: tags.saves,
+    healing: typeof raw.healing === 'boolean' ? raw.healing : /(лечен|восстанов\w*[^.]{0,40}хит|heal)/i.test(String(raw.descriptionMarkdown || '')),
+    tempHits: typeof raw.tempHits === 'boolean' ? raw.tempHits : /временн[а-яё]*\s+хит|temporary hit points/i.test(String(raw.descriptionMarkdown || '')),
+    damage: Array.isArray(raw.damage) ? raw.damage : tags.damage,
+    saves: Array.isArray(raw.saves) ? raw.saves : tags.saves,
     descriptionMarkdown: String(raw.descriptionMarkdown || ''),
     // Показ оригинала на английском
     originalText: String(raw.originalText || '').trim()
@@ -751,6 +758,13 @@ function normalizeSpell(raw) {
 async function loadSpells() {
   let data;
   try {
+    // Both the aggregate and the separate JSON files are regenerated together.
+    // One request avoids hundreds of simultaneous requests when opening the catalog.
+    const aggregate = await fetch('spells.json', { cache: 'no-cache' });
+    if (!aggregate.ok) throw new Error(`HTTP ${aggregate.status}`);
+    data = await aggregate.json();
+    if (!Array.isArray(data)) throw new Error('Invalid spells.json');
+  } catch (aggregateError) {
     const manifestResponse = await fetch('spells-manifest.json', { cache: 'no-cache' });
     if (!manifestResponse.ok) throw new Error(`HTTP ${manifestResponse.status}`);
     const files = await manifestResponse.json();
@@ -758,10 +772,6 @@ async function loadSpells() {
     const failed = responses.find(response => !response.ok);
     if (failed) throw new Error(`HTTP ${failed.status}`);
     data = await Promise.all(responses.map(response => response.json()));
-  } catch (splitError) {
-    const aggregate = await fetch('spells.json', { cache: 'no-cache' });
-    if (!aggregate.ok) throw splitError;
-    data = await aggregate.json();
   }
   SPELLS = data.filter(item => item && item.nameRu).map(normalizeSpell);
 }
@@ -968,7 +978,7 @@ function getSearchIndex(spell) {
   let idx = searchCache.get(spell);
   if (!idx) {
     idx = {
-      names: words(spell.nameRu + ' ' + spell.nameEn),
+      names: words([spell.nameRu, spell.nameEn, ...spell.aliases].join(' ')),
       extra: words(spell.descriptionMarkdown + ' ' + spell.components + ' ' + spell.classes.join(' ') + ' ' + spell.school)
     };
     searchCache.set(spell, idx);
@@ -981,7 +991,7 @@ function emptyState() {
     query: '', deep: false,
     levels: new Set(), schools: new Set(), classes: new Set(),
     damages: new Set(), saves: new Set(),
-    favorites: false, ritual: false, concentration: false, alternative: false, healing: false, tempHits: false,
+    favorites: false, ritual: null, concentration: null, healing: false, tempHits: false,
     sources: new Set(), laserAlt: false, laserNew: false,
     ranges: new Set(), castings: new Set(), durations: new Set(), components: new Set()
   };
@@ -1002,8 +1012,8 @@ const deepSearch = document.getElementById('deepSearch');
 function activeFilterCount() {
   return state.levels.size + state.schools.size + state.classes.size +
     state.damages.size + state.saves.size + state.sources.size + state.ranges.size + state.castings.size + state.durations.size + state.components.size + (state.favorites ? 1 : 0) +
-    (state.ritual ? 1 : 0) + (state.concentration ? 1 : 0) + (state.alternative ? 1 : 0) +
-    (state.laserAlt ? 1 : 0) + (state.laserNew ? 1 : 0) + (state.healing ? 1 : 0) + (state.tempHits ? 1 : 0);
+    (state.ritual !== null ? 1 : 0) + (state.concentration !== null ? 1 : 0) +
+    (state.healing ? 1 : 0) + (state.tempHits ? 1 : 0);
     
 }
 
@@ -1027,10 +1037,50 @@ function makeChip(container, label, value, set) {
   container.appendChild(chip);
 }
 
-function rangeValue(v) { return /^на себя(?:\s*\(|\s|$)/i.test(v) ? 'На себя' : v; }
-function castingValue(v) { if (/реакц/i.test(v)) return 'Реакция'; if (/бонусн/i.test(v)) return 'Бонусное действие'; if (/действ/i.test(v)) return 'Действие'; if (/1\s*атак/i.test(v)) return '1 атака'; if (/попадан/i.test(v)) return 'При попадании'; return v; }
-function durationValue(v) { return String(v).replace(/^концентрация\s*,?\s*/i, '').replace(/,?\s*концентрация$/i, '').replace(/^(?:вплоть\s+до|до)\s+/i, '').trim(); }
-function durationSort(v) { const s=String(v).toLowerCase(); const m=s.match(/(\d+)\s*(раунд|минут|час|дн|сут|год)/); if(!m)return 999999; const n=Number(m[1]); const u=m[2]; return n*({раунд:1,минут:10,час:600,дн:14400,сут:14400,год:525600}[u]||1); }
+function rangeValue(value) {
+  if (/^на себя(?:\s|\(|$)/i.test(value)) return 'На себя';
+  if (/^(?:без ограничений|неограниченная)$/i.test(value)) return 'Неограниченная';
+  return value;
+}
+function rangeSort(value) {
+  if (value === 'На себя') return -2;
+  if (value === 'Касание') return -1;
+  const match = value.match(/(\d+)\s*(фут|мил)/i);
+  if (match) return Number(match[1]) * (/мил/i.test(match[2]) ? 5280 : 1);
+  return value === 'В пределах видимости' ? Number.MAX_SAFE_INTEGER - 2 : value === 'Неограниченная' ? Number.MAX_SAFE_INTEGER - 1 : Number.MAX_SAFE_INTEGER;
+}
+function castingValue(value) {
+  if (/реакц/i.test(value)) return 'Реакция';
+  if (/бонусн/i.test(value)) return 'Бонусное действие';
+  if (/действ/i.test(value)) return 'Действие';
+  if (/1\s*атак/i.test(value)) return '1 атака';
+  if (/попадан/i.test(value)) return 'При попадании';
+  return value;
+}
+function castingValues(value) {
+  return value.split(/\s+или\s+(?=\d+\s+(?:час|минут))/i).map(castingValue);
+}
+function durationValue(value) {
+  const clean = String(value).trim().replace(/^концентрация\s*,?\s*/i, '')
+    .replace(/,?\s*концентрация$/i, '').replace(/^(?:вплоть\s+до|до)\s+/i, '').trim();
+  return ({'1 раунда': '1 раунд', '1 минуты': '1 минута', '1 часа': '1 час',
+    '2 часов': '2 часа', '24 часов': '24 часа', '1 дня': '24 часа', '1 день': '24 часа'})[clean] || clean;
+}
+function durationSort(value) {
+  if (/^мгновенн/i.test(value)) return 0;
+  if (/^1 действие/i.test(value)) return 1;
+  const match = value.toLowerCase().match(/(\d+)\s*(раунд|минут|час|день|дн|сут|год)/);
+  if (!match) return Number.MAX_SAFE_INTEGER;
+  const units = {раунд: 6, минут: 60, час: 3600, день: 86400, дн: 86400, сут: 86400, год: 31536000};
+  return Number(match[1]) * units[match[2]];
+}
+function castingSort(value) {
+  const first = {'Действие': 1, 'Бонусное действие': 2, 'Реакция': 3, '1 атака': 4, 'При попадании': 5};
+  return first[value] || 10 + durationSort(value);
+}
+function componentValues(value) {
+  return value.split('(')[0].split(',').map(part => part.trim()).filter(part => /^[ВСМ]$/.test(part));
+}
 function buildFilters() {
   const levelBox = document.getElementById('levelChips');
   const schoolBox = document.getElementById('schoolChips');
@@ -1050,7 +1100,7 @@ function buildFilters() {
   classes.forEach(name => makeChip(classBox, name, name, state.classes));
   DAMAGE_TYPES.forEach(type => makeChip(damageBox, type.label, type.id, state.damages));
   SAVE_TYPES.forEach(type => makeChip(saveBox, type.label, type.id, state.saves));
-  [['PHB 2014','PHB 2014'], ['TCE','Котёл Таши со всякой всячиной'], ['XGE','Руководство Занатара обо всём']].forEach(([label, source]) => makeChip(sourceBox, label, source, state.sources));
+  ['PHB 2014', 'TCE', 'XGE'].forEach(source => makeChip(sourceBox, source, source, state.sources));
   const laser = document.createElement('details'); laser.className = 'laser-source-menu'; laser.innerHTML = '<summary class="chip">Laserllama</summary><div class="filter-group"><button type="button" class="chip" data-laser="all">Все</button><button type="button" class="chip" data-laser="alt">Только ALT</button><button type="button" class="chip" data-laser="new">Только новые</button></div>';
   laser.querySelectorAll('[data-laser]').forEach(button => button.addEventListener('click', () => {
     const alreadySelected = button.classList.contains('active');
@@ -1062,11 +1112,9 @@ function buildFilters() {
     render();
   }));
   sourceBox.appendChild(laser);
-  const rangeSort = v => { const m = v.match(/(\d+)\s*фут/i); return m ? Number(m[1]) : (/касан|на себя/i.test(v) ? 0 : 100000); };
   const ranges = [...new Set(SPELLS.map(s => rangeValue(s.range)).filter(Boolean))].sort((a,b) => rangeSort(a)-rangeSort(b) || a.localeCompare(b,'ru'));
   ranges.forEach(v => makeChip(rangeBox, v, v, state.ranges));
-  const castingSort = v => ({'Действие':1,'Бонусное действие':2,'Реакция':3,'1 атака':4,'При попадании':5}[v] || 100 + v.length);
-  const castings = [...new Set(SPELLS.map(s => castingValue(s.castingTime)).filter(Boolean))].sort((a,b) => castingSort(a)-castingSort(b) || a.localeCompare(b,'ru'));
+  const castings = [...new Set(SPELLS.flatMap(s => castingValues(s.castingTime)).filter(Boolean))].sort((a,b) => castingSort(a)-castingSort(b) || a.localeCompare(b,'ru'));
   castings.forEach(v => makeChip(castingBox, v, v, state.castings));
   const durations = [...new Set(SPELLS.map(s => durationValue(s.duration)).filter(Boolean))].sort((a,b) => durationSort(a)-durationSort(b) || a.localeCompare(b,'ru')); durations.forEach(v => makeChip(durationBox, v, v, state.durations));
   ['В','С','М'].forEach(v => makeChip(componentBox, v, v, state.components));
@@ -1086,6 +1134,7 @@ function syncFilterUi() {
   document.querySelectorAll('#durationChips .chip').forEach(c => c.classList.toggle('active', state.durations.has(c.dataset.value)));
   document.querySelectorAll('#componentChips .chip').forEach(c => c.classList.toggle('active', state.components.has(c.dataset.value)));
   document.querySelectorAll('.chip[data-flag]').forEach(c => c.classList.toggle('active', state[c.dataset.flag]));
+  document.querySelectorAll('.chip[data-bool]').forEach(c => c.classList.toggle('active', state[c.dataset.bool] === (c.dataset.value === 'true')));
   updateFiltersSummary();
 }
 
@@ -1106,6 +1155,7 @@ document.getElementById('resetBtn').addEventListener('click', () => {
   state = emptyState();
   searchInput.value = '';
   deepSearch.checked = false;
+  buildFilters();
   syncFilterUi();
   render();
 });
@@ -1167,15 +1217,13 @@ function filterSpells() {
     if (state.saves.size && !spell.saves.some(t => state.saves.has(t))) return false;
     if (state.sources.size && !state.sources.has(spell.source)) return false;
     if (state.ranges.size && !state.ranges.has(rangeValue(spell.range))) return false;
-    if (state.castings.size && !state.castings.has(castingValue(spell.castingTime))) return false;
+    if (state.castings.size && !castingValues(spell.castingTime).some(value => state.castings.has(value))) return false;
     if (state.durations.size && !state.durations.has(durationValue(spell.duration))) return false;
-    if (state.components.size && ![...state.components].every(c => spell.components.includes(c))) return false;
+    if (state.components.size && ![...state.components].every(c => componentValues(spell.components).includes(c))) return false;
     if (state.favorites && !isFav(spell)) return false;
-    if (state.ritual && !spell.ritual) return false;
-    if (state.concentration && !spell.concentration) return false;
-    if (state.alternative && !spell.alternative) return false;
-    if (state.healing && !spell.healing) return false;
-    if (state.tempHits && !spell.tempHits) return false;
+    if (state.ritual !== null && state.ritual !== spell.ritual) return false;
+    if (state.concentration !== null && state.concentration !== spell.concentration) return false;
+    if ((state.healing || state.tempHits) && !((state.healing && spell.healing) || (state.tempHits && spell.tempHits))) return false;
     if (spell.source === 'Laserllama' && state.laserAlt && !spell.alternative) return false;
     if (spell.source === 'Laserllama' && state.laserNew && spell.alternative) return false;
     if (tokens.length === 0) return true;
@@ -1227,7 +1275,10 @@ function spellCardHtml(spell, { back = false } = {}) {
         ${statHtml('Компоненты', spell.components, true)}
         ${statHtml('Классы', spell.classes.join(', '), true)}
       </dl>
+      ${spell.sourceUrl ? '<div class="spell-meta">Краткое описание правил</div>' : ''}
       <div class="spell-body">${renderMarkdown(spell.descriptionMarkdown)}</div>
+      ${spell.originBooks.length ? `<div class="spell-meta">Исходные книги: ${escapeHtml(spell.originBooks.join(', '))}</div>` : ''}
+      ${spell.sourceUrl ? `<a class="spell-source-link" href="${escapeHtml(spell.sourceUrl)}" target="_blank" rel="noopener noreferrer">Полное описание на dnd.su (2014) ↗</a>` : ''}
       <!-- Показ оригинала на английском -->
       ${spell.originalText ? `<details class="spell-original"><summary>Оригинал на английском</summary><div class="spell-original-text spell-body">${renderOriginal(spell.originalText)}</div></details>` : ''}
       <!-- Конец блока показа оригинала на английском -->
@@ -1240,6 +1291,10 @@ function spellCardHtml(spell, { back = false } = {}) {
 
 function render() {
   const { filtered, rank } = filterSpells();
+  if (selectedSpell && !filtered.includes(selectedSpell)) {
+    selectedSpell = null;
+    renderDetail();
+  }
   counterText.textContent = `Показано заклинаний: ${filtered.length} из ${SPELLS.length}`;
 
   if (filtered.length === 0) {
@@ -1265,7 +1320,7 @@ function render() {
           <button type="button" class="spell-list-item${spell === selectedSpell ? ' active' : ''}" data-select-spell="${index}">
             <span class="sli-names">
               <span class="sli-name">${escapeHtml(spell.nameRu)}</span>
-              ${spell.nameEn ? `<span class="sli-en">${escapeHtml(spell.nameEn)}</span>` : ''}
+              ${spell.nameEn ? `<span class="sli-en">[${escapeHtml(spell.nameEn)}]</span>` : ''}
             </span>
             ${badgesHtml(spell)}
           </button>
@@ -1326,7 +1381,13 @@ document.querySelectorAll('.chip[data-view]').forEach(chip => {
     render();
   });
 });
-document.querySelectorAll('.chip[data-bool]').forEach(chip => chip.addEventListener('click', () => { const key=chip.dataset.bool, value=chip.dataset.value === 'true'; state[key]=value; document.querySelectorAll(`.chip[data-bool="${key}"]`).forEach(c=>c.classList.toggle('active', c.dataset.value === String(value))); updateFiltersSummary(); render(); }));
+document.querySelectorAll('.chip[data-bool]').forEach(chip => chip.addEventListener('click', () => {
+  const key = chip.dataset.bool;
+  const value = chip.dataset.value === 'true';
+  state[key] = state[key] === value ? null : value;
+  syncFilterUi();
+  render();
+}));
 const toggleFiltersBtn = document.getElementById('toggleFiltersBtn');
 toggleFiltersBtn.addEventListener('click', () => { const hidden = document.getElementById('filtersBox').hidden = !document.getElementById('filtersBox').hidden; toggleFiltersBtn.textContent = hidden ? 'Показать фильтры' : 'Скрыть фильтры'; });
 
@@ -1342,8 +1403,10 @@ function spellToMarkdown(spell) {
     line('Компоненты', spell.components),
     line('Длительность', spell.duration),
     line('Классы', spell.classes.join(', ')),
+    line('Источник', spell.source),
     '',
-    spell.descriptionMarkdown.trim()
+    spell.descriptionMarkdown.trim(),
+    spell.sourceUrl || null
   ].filter(item => item !== null).join('\n').replace(/\n{3,}/g, '\n\n');
 }
 
@@ -1355,7 +1418,8 @@ function spellToHtml(spell) {
   return `<p><b>${escapeHtml(spell.nameRu)}</b>${spell.nameEn ? ` <i>[${escapeHtml(spell.nameEn)}]</i>` : ''}<br>` +
     `<i>${levelLabel(spell.level)}${spell.school ? ', ' + escapeHtml(spell.school) : ''}${spell.ritual ? ' (ритуал)' : ''}</i></p>` +
     `<p>${line('Время накладывания', spell.castingTime)}${line('Дистанция', spell.range)}${line('Компоненты', spell.components)}` +
-    `${line('Длительность', spell.duration)}${line('Классы', spell.classes.join(', '))}</p>` + body;
+    `${line('Длительность', spell.duration)}${line('Классы', spell.classes.join(', '))}${line('Источник', spell.source)}</p>` + body +
+    (spell.sourceUrl ? `<p><a href="${escapeHtml(spell.sourceUrl)}">Полное описание на dnd.su</a></p>` : '');
 }
 
 async function copyText(text) {
@@ -1557,6 +1621,7 @@ function buildIssueBody(spell) {
     '### Название на английском', spell.en || '-', '',
     '### Круг', String(spell.level), '',
     '### Школа', spell.school, '',
+    '### Источник', spell.source, '',
     '### Классы', spell.classes.join(', ') || '-', '',
     '### Время накладывания', spell.castingTime || '-', '',
     '### Дистанция', spell.range || '-', '',
@@ -1585,6 +1650,7 @@ spellEditor.addEventListener('submit', event => {
     en: text('en'),
     level: parseInt(text('level'), 10) || 0,
     school: text('school'),
+    source: text('source'),
     classes: [...new Set(classes)],
     castingTime: text('castingTime'),
     range: text('range'),

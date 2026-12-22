@@ -1,0 +1,26 @@
+{
+  "nameRu": "Водяная стена",
+  "nameEn": "Wall of water",
+  "level": 3,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/376-wall-of-water/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С, М (капля воды)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-376",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте водяную стену или кольцо. Через стену дальнобойные атаки оружием получают помеху; урон огнём при прохождении уменьшается вдвое, а холод замораживает участки воды, которые можно разрушить.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

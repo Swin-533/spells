@@ -1,0 +1,26 @@
+{
+  "nameRu": "Власть над погодой",
+  "nameEn": "Control weather",
+  "level": 8,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/22-control-weather/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Жрец"
+  ],
+  "castingTime": "10 минут",
+  "range": "На себя (радиус 5 миль)",
+  "components": "В, С, М (горящее благовоние и кусочки земли и дерева, смешанные с водой)",
+  "duration": "Концентрация, вплоть до 8 часов",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-22",
+  "alternative": false,
+  "descriptionMarkdown": "Меняйте влажность, температуру и ветер в пределах 5 миль, сдвигая каждую характеристику на одну ступень. Перемены занимают 1к4 × 10 минут; после окончания погода постепенно возвращается к норме.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

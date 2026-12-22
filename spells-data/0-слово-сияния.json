@@ -1,0 +1,28 @@
+{
+  "nameRu": "Слово сияния",
+  "nameEn": "Word of radiance",
+  "level": 0,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/455-word-of-radiance/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "5 футов",
+  "components": "В, М (священный символ)",
+  "duration": "Мгновенная",
+  "damage": [
+    "radiant"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-455",
+  "alternative": false,
+  "descriptionMarkdown": "Выбранные видимые существа в пределах 5 футов совершают спасбросок Телосложения. Провал — 1к6 урона излучением, с дополнительной костью на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

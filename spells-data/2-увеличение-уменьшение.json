@@ -1,0 +1,31 @@
+{
+  "nameRu": "Увеличение/уменьшение",
+  "nameEn": "Enlarge/reduce",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/355-enlargereduce/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (щепотка толченого железа)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "con",
+    "str"
+  ],
+  "id": "dndsu-355",
+  "alternative": false,
+  "descriptionMarkdown": "Меняет размер существа или предмета. Несогласное существо делает спасбросок Телосложения. Увеличение даёт преимущество к Силе и +1к4 урона оружием, уменьшение — помеху и −1к4 урона; масса меняется в восемь раз.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

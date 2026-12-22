@@ -1,0 +1,36 @@
+{
+  "nameRu": "Радужные брызги",
+  "nameEn": "Prismatic spray",
+  "level": 7,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/291-prismatic-spray/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (60-футовый конус)",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "fire",
+    "cold",
+    "lightning",
+    "poison",
+    "acid"
+  ],
+  "saves": [
+    "con",
+    "dex",
+    "wis"
+  ],
+  "id": "dndsu-291",
+  "alternative": false,
+  "descriptionMarkdown": "Конус 60 футов. Спасбросок Ловкости, затем случайные цветные лучи определяют воздействие на каждую цель: 10к6 урона одним из пяти типов, окаменение, слепота или межплановое изгнание; иногда действуют два луча. Особые лучи требуют последующих спасбросков.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

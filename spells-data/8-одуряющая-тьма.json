@@ -1,0 +1,29 @@
+{
+  "nameRu": "Одуряющая тьма",
+  "nameEn": "Maddening darkness",
+  "level": 8,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/506-maddening-darkness/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С, М (капля смолы, смешанная с каплей ртути)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-506",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера магической тьмы радиусом 60 футов скрывает обзор, включая тёмное зрение; слабая магия света не рассеивает её. Начало хода внутри требует спасброска Мудрости против 8к8 психического урона, успех — половина.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

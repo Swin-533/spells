@@ -1,0 +1,26 @@
+{
+  "nameRu": "Сигнал тревоги",
+  "nameEn": "Alarm",
+  "level": 1,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/313-alarm/",
+  "ritual": true,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Следопыт"
+  ],
+  "castingTime": "1 минута",
+  "range": "30 футов",
+  "components": "В, С, М (колокольчик и серебряная проволочка)",
+  "duration": "8 часов",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-313",
+  "alternative": false,
+  "descriptionMarkdown": "Защитите дверь, окно или участок размером до куба 20 футов. При вторжении существа не меньше Крошечного вы получаете мысленный сигнал либо раздаётся слышимый звон. Можно заранее исключить определённых существ.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

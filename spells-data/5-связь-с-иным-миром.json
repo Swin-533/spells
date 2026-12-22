@@ -1,0 +1,29 @@
+{
+  "nameRu": "Связь с иным миром",
+  "nameEn": "Contact other plane",
+  "level": 5,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/309-contact-other-plane/",
+  "ritual": true,
+  "classes": [
+    "Волшебник",
+    "Колдун"
+  ],
+  "castingTime": "1 минута",
+  "range": "На себя",
+  "components": "В",
+  "duration": "1 минута",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "int"
+  ],
+  "id": "dndsu-309",
+  "alternative": false,
+  "descriptionMarkdown": "Свяжитесь с потусторонним разумом и задайте до пяти вопросов. Для контакта требуется спасбросок Интеллекта Сл 15; при провале вы получаете 6к6 психического урона и временно теряете нормальную способность действовать и говорить.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

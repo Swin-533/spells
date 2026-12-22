@@ -1,0 +1,25 @@
+{
+  "nameRu": "Общение с природой",
+  "nameEn": "Commune with nature",
+  "level": 5,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/199-commune-with-nature/",
+  "ritual": true,
+  "classes": [
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 минута",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-199",
+  "alternative": false,
+  "descriptionMarkdown": "Получите до трёх сведений о территории: местность, вода, растения, животные, народы, необычные существа, межплановое влияние или строения. Радиус до 3 миль снаружи, 300 футов в природных подземельях.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

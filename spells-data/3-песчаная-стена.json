@@ -1,0 +1,24 @@
+{
+  "nameRu": "Песчаная стена",
+  "nameEn": "Wall of sand",
+  "level": 3,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/399-wall-of-sand/",
+  "ritual": false,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "90 футов",
+  "components": "В, С, М (горсть песка)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-399",
+  "alternative": false,
+  "descriptionMarkdown": "Стена песка до 30 футов длиной и 10 высотой заслоняет обзор. Внутри существа ослеплены; каждый фут перемещения требует ещё двух футов скорости.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

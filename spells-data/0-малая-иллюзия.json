@@ -1,0 +1,27 @@
+{
+  "nameRu": "Малая иллюзия",
+  "nameEn": "Minor illusion",
+  "level": 0,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/154-minor-illusion/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "С, М (кусок овечьей шерсти)",
+  "duration": "1 минута",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-154",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте звук или неподвижное изображение предмета в кубе 5 футов. Физическое взаимодействие выявляет иллюзию; действием её можно распознать проверкой Расследования против Сл заклинания.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

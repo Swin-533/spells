@@ -1,0 +1,26 @@
+{
+  "nameRu": "Слияние с камнем",
+  "nameEn": "Meld into stone",
+  "level": 3,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/318-meld-into-stone/",
+  "ritual": true,
+  "classes": [
+    "Друид",
+    "Жрец",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "8 часов",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-318",
+  "alternative": false,
+  "descriptionMarkdown": "Войдите вместе со снаряжением в достаточный объём камня. Не видите снаружи, но можете слышать и накладывать заклинания на себя. Разрушение либо существенное изменение камня выталкивает вас и причиняет урон.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

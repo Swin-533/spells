@@ -1,0 +1,30 @@
+{
+  "nameRu": "Извержение земли",
+  "nameEn": "Erupting earth",
+  "level": 3,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/384-erupting-earth/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С, М (кусочек обсидиана)",
+  "duration": "Мгновенная",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-384",
+  "alternative": false,
+  "descriptionMarkdown": "Куб 20 футов: земля взрывается, требуется спасбросок Ловкости против 3к12 дробящего урона. Успех — половина; поверхность остаётся труднопроходимой, пока её не расчистят. +1к12 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

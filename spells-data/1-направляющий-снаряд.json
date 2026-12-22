@@ -1,0 +1,26 @@
+{
+  "nameRu": "Направляющий снаряд",
+  "nameEn": "Guiding bolt",
+  "level": 1,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/178-guiding-bolt/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "1 раунд",
+  "damage": [
+    "radiant"
+  ],
+  "saves": [],
+  "id": "dndsu-178",
+  "alternative": false,
+  "descriptionMarkdown": "Дальнобойная атака наносит 4к6 урона излучением. Следующая атака по цели до конца вашего следующего хода получает преимущество. +1к6 урона за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

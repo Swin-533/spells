@@ -1,0 +1,31 @@
+{
+  "nameRu": "Волна грома",
+  "nameEn": "Thunderwave",
+  "level": 1,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/25-thunderwave/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (15-футовый куб)",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "thunder"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-25",
+  "alternative": false,
+  "descriptionMarkdown": "Куб 15 футов от вас: спасбросок Телосложения против 2к8 урона звуком. При провале цель также отталкивается на 10 футов, при успехе только половина урона. Сдвигает свободные предметы; гром слышен за 300 футов. +1к8 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

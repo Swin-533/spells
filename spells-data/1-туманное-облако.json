@@ -1,0 +1,27 @@
+{
+  "nameRu": "Туманное облако",
+  "nameEn": "Fog cloud",
+  "level": 1,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/351-fog-cloud/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Следопыт",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-351",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера тумана радиусом 20 футов создаёт сильно заслонённую область. Сильный или умеренно сильный ветер рассеивает туман. Радиус увеличивается на 20 футов за каждый следующий уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

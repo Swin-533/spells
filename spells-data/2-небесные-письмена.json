@@ -1,0 +1,27 @@
+{
+  "nameRu": "Небесные письмена",
+  "nameEn": "Skywrite",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/391-skywrite/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Изобретатель"
+  ],
+  "castingTime": "1 действие",
+  "range": "В пределах видимости",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-391",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте до десяти слов из облаков в видимой области неба. Слова исчезнут при окончании концентрации или сильном ветре.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

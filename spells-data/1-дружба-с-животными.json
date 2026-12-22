@@ -1,0 +1,28 @@
+{
+  "nameRu": "Дружба с животными",
+  "nameEn": "Animal friendship",
+  "level": 1,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/72-animal-friendship/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (кусочек пищи)",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-72",
+  "alternative": false,
+  "descriptionMarkdown": "Зверь с Интеллектом ниже 4 совершает спасбросок Мудрости. При провале он очарован вами на длительность, пока вы или союзник не причините ему вред. За каждый дополнительный уровень ячейки можно выбрать ещё одного зверя.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

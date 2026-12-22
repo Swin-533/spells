@@ -1,0 +1,24 @@
+{
+  "nameRu": "Планарный союзник",
+  "nameEn": "Planar ally",
+  "level": 6,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/232-planar-ally/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "10 минут",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-232",
+  "alternative": false,
+  "descriptionMarkdown": "Просите известную потустороннюю силу прислать небожителя, элементаля или исчадие. Существо независимо и может согласиться выполнить задачу за оговорённую плату. Оно возвращается домой по завершении договорённости либо при смерти.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

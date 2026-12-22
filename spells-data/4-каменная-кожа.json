@@ -1,0 +1,28 @@
+{
+  "nameRu": "Каменная кожа",
+  "nameEn": "Stoneskin",
+  "level": 4,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/129-stoneskin/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Изобретатель",
+    "Следопыт",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (бриллиантовая пыль, стоящая как минимум 100 зм, расходуемая заклинанием)",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-129",
+  "alternative": false,
+  "descriptionMarkdown": "Касание согласного существа даёт сопротивление немагическому дробящему, колющему и рубящему урону.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

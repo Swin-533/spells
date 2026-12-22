@@ -1,0 +1,24 @@
+{
+  "nameRu": "Преграда жизни",
+  "nameEn": "Antilife shell",
+  "level": 5,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/262-antilife-shell/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (10-футовый радиус)",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-262",
+  "alternative": false,
+  "descriptionMarkdown": "Вокруг вас движется барьер радиусом 10 футов, через который не могут физически пройти живые существа, кроме нежити и конструктов. Атаки оружием с досягаемостью и заклинания могут проходить. Если принудительно приблизить барьер к существу, эффект заканчивается.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

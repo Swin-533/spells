@@ -1,0 +1,24 @@
+{
+  "nameRu": "Искусство друидов",
+  "nameEn": "Druidcraft",
+  "level": 0,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/123-druidcraft/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-123",
+  "alternative": false,
+  "descriptionMarkdown": "Предскажите ближайшую погоду, мгновенно заставьте растение распуститься, создайте маленький безвредный природный эффект либо зажгите или погасите небольшой огонь.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

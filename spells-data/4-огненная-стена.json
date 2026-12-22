@@ -1,0 +1,30 @@
+{
+  "nameRu": "Огненная стена",
+  "nameEn": "Wall of fire",
+  "level": 4,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/202-wall-of-fire/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С, М (небольшой кусочек фосфора)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-202",
+  "alternative": false,
+  "descriptionMarkdown": "Огненная стена или кольцо. При появлении — спасбросок Ловкости против 5к8 урона огнём, успех — половина. Одна сторона стены обжигает на расстоянии 10 футов; вход и окончание хода в опасной зоне наносят урон. +1к8 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

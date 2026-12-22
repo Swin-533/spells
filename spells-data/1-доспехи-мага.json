@@ -1,0 +1,25 @@
+{
+  "nameRu": "Доспехи мага",
+  "nameEn": "Mage armor",
+  "level": 1,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/60-mage-armor/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (кусочек выделанной кожи)",
+  "duration": "8 часов",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-60",
+  "alternative": false,
+  "descriptionMarkdown": "Согласное существо без доспеха получает базовый КД 13 + модификатор Ловкости. Заклинание заканчивается, если цель надевает доспех или вы прекращаете эффект действием.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

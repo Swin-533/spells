@@ -1,0 +1,29 @@
+{
+  "nameRu": "Замедленный огненный шар",
+  "nameEn": "Delayed blast fireball",
+  "level": 7,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/87-delayed-blast-fireball/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С, М (крошечный шарик из гуано летучей мыши и серы)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-87",
+  "alternative": false,
+  "descriptionMarkdown": "Огненная бусина взрывается в сфере 20 футов при окончании концентрации. Спасбросок Ловкости против 12к6 урона огнём, успех — половина. Каждую завершённую вашу очередь без взрыва урон растёт на 1к6; бусину можно попытаться бросить. +1к6 к базовому урону за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

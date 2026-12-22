@@ -1,0 +1,27 @@
+{
+  "nameRu": "Защитный ветер",
+  "nameEn": "Warding wind",
+  "level": 2,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/381-warding-wind/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-381",
+  "alternative": false,
+  "descriptionMarkdown": "Ветер радиусом 10 футов движется с вами. Внутри гасит малые огни, рассеивает газ, заглушает слух, делает местность труднопроходимой для других и даёт помеху дальнобойным атакам оружием через область.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

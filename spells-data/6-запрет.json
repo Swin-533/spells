@@ -1,0 +1,27 @@
+{
+  "nameRu": "Запрет",
+  "nameEn": "Forbiddance",
+  "level": 6,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/89-forbiddance/",
+  "ritual": true,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "10 минут",
+  "range": "Касание",
+  "components": "В, С, М (немного святой воды, редкие благовония и толчёный рубин, стоящий как минимум 1000 зм)",
+  "duration": "1 день",
+  "damage": [
+    "radiant",
+    "necrotic"
+  ],
+  "saves": [],
+  "id": "dndsu-89",
+  "alternative": false,
+  "descriptionMarkdown": "Защитите площадь до 40 000 квадратных футов от телепортации и межпланового проникновения. Выбранные типы существ при входе или начале хода получают 5к10 урона излучением либо некротической энергией, если не знают установленного пароля. Повторение в течение 30 дней закрепляет эффект.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,27 @@
+{
+  "nameRu": "Усиление навыка",
+  "nameEn": "Skill empowerment",
+  "level": 5,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/494-skill-empowerment/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-494",
+  "alternative": false,
+  "descriptionMarkdown": "Согласная цель удваивает бонус мастерства к проверкам выбранного навыка, которым уже владеет. Эффект не суммируется с другими удвоениями бонуса мастерства.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

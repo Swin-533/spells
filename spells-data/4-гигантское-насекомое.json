@@ -1,0 +1,24 @@
+{
+  "nameRu": "Гигантское насекомое",
+  "nameEn": "Giant insect",
+  "level": 4,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/43-giant-insect/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-43",
+  "alternative": false,
+  "descriptionMarkdown": "Превратите находящихся в пределах дистанции обычных насекомых в гигантских: до 10 сороконожек [Giant Centipede], трёх пауков [Giant Spider], пяти ос [Giant Wasp] или одного скорпиона [Giant Scorpion]. Они выполняют команды и возвращаются в обычную форму после окончания или при 0 хитов.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

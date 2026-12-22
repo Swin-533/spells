@@ -1,0 +1,31 @@
+{
+  "nameRu": "Обнаружение магии",
+  "nameEn": "Detect magic",
+  "level": 1,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/195-detect-magic/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Жрец",
+    "Изобретатель",
+    "Паладин",
+    "Следопыт",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-195",
+  "alternative": false,
+  "descriptionMarkdown": "Ощущайте магию в пределах 30 футов. Действием замечайте ауру видимого магического объекта или существа и школу магии, если она есть. Толстые преграды и свинец мешают обнаружению.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,28 @@
+{
+  "nameRu": "Мгновенное появление",
+  "nameEn": "Instant Summons",
+  "level": 6,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/68-drawmijs-instant-summons/",
+  "ritual": true,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 минута",
+  "range": "Касание",
+  "components": "В, С, М (сапфир стоимостью 1000 зм)",
+  "duration": "Пока не рассеяно",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-68",
+  "alternative": false,
+  "descriptionMarkdown": "Свяжите сапфир и предмет установленного размера и веса. Раздавив камень и назвав предмет, вы можете призвать его с любого расстояния. Если предмет удерживает другое существо, вместо этого узнаете, кто и примерно где держит его.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Дромиджево появление",
+    "Drawmij's instant summons"
+  ]
+}

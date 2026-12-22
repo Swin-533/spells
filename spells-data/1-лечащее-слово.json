@@ -1,0 +1,26 @@
+{
+  "nameRu": "Лечащее слово",
+  "nameEn": "Healing word",
+  "level": 1,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/144-healing-word/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Друид",
+    "Жрец"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "60 футов",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-144",
+  "alternative": false,
+  "descriptionMarkdown": "Видимая цель в пределах дистанции восстанавливает 1к4 + модификатор заклинательной характеристики хитов. Не действует на конструктов и нежить. +1к4 за дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

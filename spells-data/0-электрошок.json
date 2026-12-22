@@ -1,0 +1,28 @@
+{
+  "nameRu": "Электрошок",
+  "nameEn": "Shocking grasp",
+  "level": 0,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/66-shocking-grasp/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "lightning"
+  ],
+  "saves": [],
+  "id": "dndsu-66",
+  "alternative": false,
+  "descriptionMarkdown": "Рукопашная атака заклинанием, с преимуществом против цели в металлическом доспехе. При попадании — 1к8 урона электричеством и запрет реакций до начала следующего хода цели. Урон увеличивается на 1к8 на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

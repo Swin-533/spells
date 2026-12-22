@@ -1,0 +1,33 @@
+{
+  "nameRu": "Ледяной шар",
+  "nameEn": "Freezing Sphere",
+  "level": 6,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/215-otilukes-freezing-sphere/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "300 футов",
+  "components": "В, С, М (маленький хрустальный шар)",
+  "duration": "Мгновенная",
+  "damage": [
+    "cold"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-215",
+  "alternative": false,
+  "descriptionMarkdown": "Взрыв сферы холода радиусом 60 футов: спасбросок Телосложения против 10к6 урона холодом, успех — половина. Замораживает воду и может захватить находящихся в ней существ. Вместо немедленного взрыва можно создать небольшую сферу для последующего броска. +1к6 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Отилюков ледяной шар",
+    "Otiluke's Freezing Sphere"
+  ]
+}

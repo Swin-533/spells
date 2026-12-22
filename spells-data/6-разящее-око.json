@@ -1,0 +1,29 @@
+{
+  "nameRu": "Разящее око",
+  "nameEn": "Eyebite",
+  "level": 6,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/297-eyebite/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-297",
+  "alternative": false,
+  "descriptionMarkdown": "Пока сохраняете концентрацию, действием выбирайте существо для спасброска Мудрости. При провале выберите сон, панику либо болезнь с помехой к атакам и проверкам. Существа, преуспевшие в спасброске, повторно не выбираются.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

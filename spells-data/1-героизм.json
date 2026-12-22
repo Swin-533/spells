@@ -1,0 +1,25 @@
+{
+  "nameRu": "Героизм",
+  "nameEn": "Heroism",
+  "level": 1,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/42-heroism/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-42",
+  "alternative": false,
+  "descriptionMarkdown": "Согласная цель иммунна к испугу и в начале каждого своего хода получает временные хиты в размере вашего модификатора заклинательной характеристики. При окончании эти хиты исчезают. +1 цель за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": true
+}

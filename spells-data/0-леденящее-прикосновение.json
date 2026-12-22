@@ -1,0 +1,28 @@
+{
+  "nameRu": "Леденящее прикосновение",
+  "nameEn": "Chill touch",
+  "level": 0,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/140-chill-touch/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "1 раунд",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [],
+  "id": "dndsu-140",
+  "alternative": false,
+  "descriptionMarkdown": "Дальнобойная атака заклинанием: 1к8 некротического урона. До начала вашего следующего хода цель не может восстанавливать хиты. Нежить до конца вашего следующего хода атакует вас с помехой. Урон растёт на 1к8 на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

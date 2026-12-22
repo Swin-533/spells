@@ -1,0 +1,30 @@
+{
+  "nameRu": "Пылевой вихрь",
+  "nameEn": "Dust devil",
+  "level": 2,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/406-dust-devil/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С, М (щепотка пыли)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-406",
+  "alternative": false,
+  "descriptionMarkdown": "В кубе 5 футов призывается вихрь. Существо, закончившее ход в 5 футах от него, делает спасбросок Силы против 1к8 дробящего урона и отталкивания на 10 футов. Бонусным действием вихрь перемещается на 30 футов; поднимает пыль. +1к8 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

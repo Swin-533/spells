@@ -1,0 +1,26 @@
+{
+  "nameRu": "Таинственный мираж",
+  "nameEn": "Mirage arcane",
+  "level": 7,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/343-mirage-arcane/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид"
+  ],
+  "castingTime": "10 минут",
+  "range": "В пределах видимости",
+  "components": "В, С",
+  "duration": "10 дней",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-343",
+  "alternative": false,
+  "descriptionMarkdown": "Измените вид и осязаемые свойства ландшафта на территории до квадратной мили, включая звуки, запах и температуру. Можно изменить местность и сооружения, но не добавлять существ. Истинное зрение показывает настоящую местность, не устраняя физические эффекты иллюзии.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,27 @@
+{
+  "nameRu": "Пляшущие огоньки",
+  "nameEn": "Dancing lights",
+  "level": 0,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/234-dancing-lights/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С, М (кусочек фосфора, гнилушка или светлячок)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-234",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте четыре подвижных источника тусклого света по 10 футов либо соедините их в светящуюся фигуру. Бонусным действием перемещайте их на 60 футов; расстояние между огоньками не должно превышать 20 футов.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

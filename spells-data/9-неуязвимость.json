@@ -1,0 +1,24 @@
+{
+  "nameRu": "Неуязвимость",
+  "nameEn": "Invulnerability",
+  "level": 9,
+  "school": "Ограждение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/508-invulnerability/",
+  "ritual": false,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (небольшой кусочек адамантина стоящий не менее 500 зм, расходуемый заклинанием)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-508",
+  "alternative": false,
+  "descriptionMarkdown": "Пока сохраняется концентрация, вы иммунны ко всем видам урона.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

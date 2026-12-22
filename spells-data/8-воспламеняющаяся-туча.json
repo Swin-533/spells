@@ -1,0 +1,30 @@
+{
+  "nameRu": "Воспламеняющаяся туча",
+  "nameEn": "Incendiary cloud",
+  "level": 8,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/34-incendiary-cloud/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-34",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера раскалённого облака радиусом 20 футов сильно заслоняет область. Появление, вход или конец хода — спасбросок Ловкости против 10к8 урона огнём, успех — половина. Облако движется от вас на 10 футов за ход; сильный ветер рассеивает его.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

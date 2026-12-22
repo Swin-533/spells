@@ -1,0 +1,30 @@
+{
+  "nameRu": "Громовой шаг",
+  "nameEn": "Thunder step",
+  "level": 3,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/471-thunder-step/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "90 футов",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [
+    "thunder"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-471",
+  "alternative": false,
+  "descriptionMarkdown": "Телепортируйтесь в видимое свободное место, взяв согласного спутника рядом. В пределах 10 футов от исходной точки раздаётся взрыв: спасбросок Телосложения против 3к10 урона звуком, успех — половина. +1к10 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

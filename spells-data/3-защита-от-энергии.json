@@ -1,0 +1,29 @@
+{
+  "nameRu": "Защита от энергии",
+  "nameEn": "Protection from energy",
+  "level": 3,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/106-protection-from-energy/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Жрец",
+    "Изобретатель",
+    "Следопыт",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-106",
+  "alternative": false,
+  "descriptionMarkdown": "Согласное существо получает сопротивление выбранному виду урона: кислота, холод, огонь, электричество или звук.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

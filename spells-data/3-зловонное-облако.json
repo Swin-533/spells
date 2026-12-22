@@ -1,0 +1,28 @@
+{
+  "nameRu": "Зловонное облако",
+  "nameEn": "Stinking cloud",
+  "level": 3,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/113-stinking-cloud/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "90 футов",
+  "components": "В, С, М (тухлое яйцо или несколько гнилых листьев капусты)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-113",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера 20 футов сильно заслонена ядовитым газом. Существо, начинающее ход внутри, при провале спасброска Телосложения тратит действие на рвотные позывы. Иммунитет к яду и отсутствие дыхания защищают. Ветер рассеивает газ.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

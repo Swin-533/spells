@@ -1,0 +1,31 @@
+{
+  "nameRu": "Покров духа",
+  "nameEn": "Spirit shroud",
+  "level": 3,
+  "school": "Некромантия",
+  "source": "TCE",
+  "sourceUrl": "https://5e14.dnd.su/spells/3051-spirit-shroud/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Жрец",
+    "Колдун",
+    "Паладин"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "cold",
+    "radiant",
+    "necrotic"
+  ],
+  "saves": [],
+  "id": "dndsu-3051",
+  "alternative": false,
+  "descriptionMarkdown": "До окончания заклинания попадания вашими атаками по целям в пределах 10 футов наносят дополнительно 1к8 урона холодом, излучением или некротической энергией. Цели временно не лечатся; скорость выбранных рядом врагов снижается на 10 футов. Высокие ячейки увеличивают урон.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

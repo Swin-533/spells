@@ -1,0 +1,25 @@
+{
+  "nameRu": "Пляска смерти",
+  "nameEn": "Danse macabre",
+  "level": 5,
+  "school": "Некромантия",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/487-danse-macabre/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-487",
+  "alternative": false,
+  "descriptionMarkdown": "Поднимите до пяти Маленьких или Средних трупов как скелетов [Skeleton] либо зомби [Zombie]. Они получают бонус к атакам и урону от вашей заклинательной характеристики и выполняют мысленные команды бонусным действием. По окончании снова становятся трупами. +2 тела за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

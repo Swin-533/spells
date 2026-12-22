@@ -1,0 +1,25 @@
+{
+  "nameRu": "Благословение",
+  "nameEn": "Bless",
+  "level": 1,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/9-bless/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (капля святой воды)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-9",
+  "alternative": false,
+  "descriptionMarkdown": "До трёх выбранных существ прибавляют 1к4 к броскам атак и спасбросков. За каждый следующий уровень ячейки добавляется одна цель.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

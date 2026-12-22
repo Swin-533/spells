@@ -1,0 +1,26 @@
+{
+  "nameRu": "Опознание",
+  "nameEn": "Identify",
+  "level": 1,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/210-identify/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель"
+  ],
+  "castingTime": "1 минута",
+  "range": "Касание",
+  "components": "В, С, М (жемчужина, стоящая как минимум 100 зм, и перо совы)",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-210",
+  "alternative": false,
+  "descriptionMarkdown": "Определите свойства магического предмета, использование, настройку, заряды и действующие на него заклинания. При касании существа узнаёте, какие заклинания сейчас влияют на него.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

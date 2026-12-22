@@ -1,0 +1,28 @@
+{
+  "nameRu": "Защита от яда",
+  "nameEn": "Protection from poison",
+  "level": 2,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/108-protection-from-poison/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Жрец",
+    "Изобретатель",
+    "Паладин",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-108",
+  "alternative": false,
+  "descriptionMarkdown": "Нейтрализуйте один действующий яд в существе. На длительность цель получает сопротивление урону ядом и преимущество на спасброски против отравления.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

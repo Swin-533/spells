@@ -1,0 +1,28 @@
+{
+  "nameRu": "Тёмное зрение",
+  "nameEn": "Darkvision",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/368-darkvision/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Изобретатель",
+    "Следопыт",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (щепотка сушеной морковки или агат)",
+  "duration": "8 часов",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-368",
+  "alternative": false,
+  "descriptionMarkdown": "Касание даёт цели тёмное зрение в пределах 60 футов на длительность.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

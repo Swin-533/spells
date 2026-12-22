@@ -1,0 +1,26 @@
+{
+  "nameRu": "Высшая невидимость",
+  "nameEn": "Greater invisibility",
+  "level": 4,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/38-greater-invisibility/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-38",
+  "alternative": false,
+  "descriptionMarkdown": "Согласное существо и его снаряжение становятся невидимыми на всю длительность концентрации, в том числе во время атак и наложения заклинаний.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

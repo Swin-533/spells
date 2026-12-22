@@ -1,0 +1,24 @@
+{
+  "nameRu": "Общение",
+  "nameEn": "Commune",
+  "level": 5,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/198-commune/",
+  "ritual": true,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 минута",
+  "range": "На себя",
+  "components": "В, С, М (благовоние и флакон святой или нечестивой воды)",
+  "duration": "1 минута",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-198",
+  "alternative": false,
+  "descriptionMarkdown": "Задайте божеству или его посланнику до трёх вопросов, допускающих ответ «да» или «нет». Ответы могут быть краткими либо неопределёнными, если источник не знает ответа. Повторные ритуалы до отдыха рискуют остаться без ответа.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

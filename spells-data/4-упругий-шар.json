@@ -1,0 +1,31 @@
+{
+  "nameRu": "Упругий шар",
+  "nameEn": "Resilient Sphere",
+  "level": 4,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/216-otilukes-resilient-sphere/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (полусферический кусочек чистого кристалла и такая же по размерам полусфера из гуммиарабика)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-216",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера окружает Большое или меньшее существо либо предмет. Несогласная цель сопротивляется спасброском Ловкости. Вещество, энергия и эффекты заклинаний через сферу не проходят; находящийся внутри может катить её. Распад [Disintegrate] уничтожает сферу.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Отилюков упругий шар",
+    "Otiluke's resilient sphere"
+  ]
+}

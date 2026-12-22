@@ -1,0 +1,26 @@
+{
+  "nameRu": "Поиск ловушек",
+  "nameEn": "Find traps",
+  "level": 2,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/243-find-traps/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Жрец",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-243",
+  "alternative": false,
+  "descriptionMarkdown": "Ощущаете наличие ловушек в пределах дистанции и линии обзора, понимая общую природу угрозы. Местоположение каждой ловушки заклинание не указывает.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

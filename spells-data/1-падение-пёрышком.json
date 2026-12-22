@@ -1,0 +1,27 @@
+{
+  "nameRu": "Падение пёрышком",
+  "nameEn": "Feather fall",
+  "level": 1,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/223-feather-fall/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 реакция, совершаемая вами, когда вы или существо в пределах 60 футов от вас падаете",
+  "range": "60 футов",
+  "components": "В, М (небольшое перо или кусочек пуха)",
+  "duration": "1 минута",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-223",
+  "alternative": false,
+  "descriptionMarkdown": "До пяти падающих существ снижают скорость падения до 60 футов за раунд. При приземлении до окончания заклинания не получают урон от падения и могут приземлиться на ноги.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

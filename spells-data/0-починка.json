@@ -1,0 +1,29 @@
+{
+  "nameRu": "Починка",
+  "nameEn": "Mending",
+  "level": 0,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/258-mending/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Жрец",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 минута",
+  "range": "Касание",
+  "components": "В, С, М (два магнетита)",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-258",
+  "alternative": false,
+  "descriptionMarkdown": "Соедините части сломанного предмета или устраните один разрыв размером до 1 фута. Может физически восстановить магический предмет или конструкт; утраченные магические свойства не возвращаются.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

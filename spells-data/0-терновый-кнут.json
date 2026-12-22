@@ -1,0 +1,27 @@
+{
+  "nameRu": "Терновый кнут",
+  "nameEn": "Thorn whip",
+  "level": 0,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/348-thorn-whip/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Изобретатель"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (стебель растения с шипами)",
+  "duration": "Мгновенная",
+  "damage": [
+    "piercing"
+  ],
+  "saves": [],
+  "id": "dndsu-348",
+  "alternative": false,
+  "descriptionMarkdown": "Рукопашная атака заклинанием с увеличенной досягаемостью: 1к6 колющего урона. Большую или меньшую цель можно подтянуть на 10 футов. На уровнях 5, 11 и 17 добавляется по 1к6.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

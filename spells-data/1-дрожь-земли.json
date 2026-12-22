@@ -1,0 +1,31 @@
+{
+  "nameRu": "Дрожь земли",
+  "nameEn": "Earth tremor",
+  "level": 1,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/379-earth-tremor/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "10 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-379",
+  "alternative": false,
+  "descriptionMarkdown": "Другие существа в пределах 10 футов делают спасбросок Ловкости. Провал — 1к6 дробящего урона и падение ничком. Рыхлая земля или камень становятся труднопроходимой местностью. +1к6 за дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

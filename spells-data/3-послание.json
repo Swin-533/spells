@@ -1,0 +1,26 @@
+{
+  "nameRu": "Послание",
+  "nameEn": "Sending",
+  "level": 3,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/256-sending/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "Неограниченная",
+  "components": "В, С, М (кусок тонкой медной проволоки)",
+  "duration": "1 раунд",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-256",
+  "alternative": false,
+  "descriptionMarkdown": "Передайте знакомому существу до 25 слов мысленно, получив возможность немедленного ответа. Действует на любой дистанции; между планами существует 5% вероятность неудачи.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

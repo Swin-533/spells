@@ -1,0 +1,32 @@
+{
+  "nameRu": "Руки тьмы",
+  "nameEn": "Arms of Darkness",
+  "level": 1,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/305-arms-of-hadar/",
+  "ritual": false,
+  "classes": [
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (10-футовый радиус)",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-305",
+  "alternative": false,
+  "descriptionMarkdown": "Существа в пределах 10 футов совершают спасбросок Силы против 2к6 некротического урона. При успехе половина; при провале также теряют реакции до своего следующего хода. +1к6 за дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Руки Хадара",
+    "Arms of Hadar"
+  ]
+}

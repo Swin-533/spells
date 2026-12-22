@@ -1,0 +1,28 @@
+{
+  "nameRu": "Скольжение",
+  "nameEn": "Grease",
+  "level": 1,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/315-grease/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С, М (кусок масла или свиного сала)",
+  "duration": "1 минута",
+  "damage": [],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-315",
+  "alternative": false,
+  "descriptionMarkdown": "На квадрате 10 футов появляется скользкая поверхность, считающаяся труднопроходимой. Спасбросок Ловкости при появлении, входе или окончании хода на ней, иначе падение ничком.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

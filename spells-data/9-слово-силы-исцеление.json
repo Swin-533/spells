@@ -1,0 +1,25 @@
+{
+  "nameRu": "Слово силы: исцеление",
+  "nameEn": "Power word heal",
+  "level": 9,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/320-power-word-heal/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-320",
+  "alternative": false,
+  "descriptionMarkdown": "Восстанавливает все хиты цели и прекращает её очарование, испуг, паралич и ошеломление. Цель, лежащая ничком, может реакцией встать. На нежить и конструктов не действует.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

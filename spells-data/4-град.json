@@ -1,0 +1,31 @@
+{
+  "nameRu": "Град",
+  "nameEn": "Ice Storm",
+  "level": 4,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/49-ice-storm/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "300 футов",
+  "components": "В, С, М (щепотка пыли и несколько капель воды)",
+  "duration": "Мгновенная",
+  "damage": [
+    "bludgeoning",
+    "cold"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-49",
+  "alternative": false,
+  "descriptionMarkdown": "Цилиндр 20 футов радиусом, 40 высотой. Спасбросок Ловкости против 2к8 дробящего и 4к6 урона холодом, успех — половина; местность труднопроходимая до конца следующего хода. +1к8 дробящего за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

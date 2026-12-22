@@ -1,0 +1,29 @@
+{
+  "nameRu": "Порыв ветра",
+  "nameEn": "Gust of wind",
+  "level": 2,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/255-gust-of-wind/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Следопыт",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (60-футовая линия)",
+  "components": "В, С, М (семя гороха)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-255",
+  "alternative": false,
+  "descriptionMarkdown": "Линия ветра 60 × 10 футов. Существа в ней в начале хода делают спасбросок Силы или отталкиваются на 15 футов. Движение против ветра затруднено. Бонусным действием меняйте направление; ветер рассеивает газы и тушит открытый огонь.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

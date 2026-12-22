@@ -1,0 +1,26 @@
+{
+  "nameRu": "Поиск животных или растений",
+  "nameEn": "Locate animals or plants",
+  "level": 2,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/242-locate-animals-or-plants/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (кусочек меха ищейки)",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-242",
+  "alternative": false,
+  "descriptionMarkdown": "Узнайте направление и расстояние до ближайшего зверя или растения указанного вида в пределах 5 миль, если такой существует.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

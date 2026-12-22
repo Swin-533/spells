@@ -1,0 +1,33 @@
+{
+  "nameRu": "Пекло",
+  "nameEn": "Scorcher",
+  "level": 2,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/397-aganazzars-scorcher/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (чешуйка красного дракона)",
+  "duration": "Мгновенная",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-397",
+  "alternative": false,
+  "descriptionMarkdown": "Линия огня 30 × 5 футов. Спасбросок Ловкости против 3к8 урона огнём, при успехе половина. +1к8 за дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Пекло Аганаззара",
+    "Aganazzar's scorcher"
+  ]
+}

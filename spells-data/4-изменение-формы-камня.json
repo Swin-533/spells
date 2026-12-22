@@ -1,0 +1,27 @@
+{
+  "nameRu": "Изменение формы камня",
+  "nameEn": "Stone shape",
+  "level": 4,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/121-stone-shape/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Жрец",
+    "Изобретатель"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (мягкая глина, из которой делается грубая копия желаемого каменного предмета)",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-121",
+  "alternative": false,
+  "descriptionMarkdown": "Преобразуйте каменный предмет Среднего размера или меньше либо участок камня до 5 футов в другую форму. Можно создать проход, изменить замок или дверь, но не сложный механизм.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

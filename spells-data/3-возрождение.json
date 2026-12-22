@@ -1,0 +1,28 @@
+{
+  "nameRu": "Возрождение",
+  "nameEn": "Revivify",
+  "level": 3,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/24-revivify/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Жрец",
+    "Изобретатель",
+    "Паладин",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (бриллианты, стоящие в сумме 300 зм, расходуемые заклинанием)",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-24",
+  "alternative": false,
+  "descriptionMarkdown": "Верните к жизни существо, умершее в пределах последней минуты, с 1 хитом. Не возвращает умерших от старости и не восстанавливает отсутствующие части тела.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

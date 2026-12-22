@@ -1,0 +1,30 @@
+{
+  "nameRu": "Проклятие",
+  "nameEn": "Bestow curse",
+  "level": 3,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/285-bestow-curse/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-285",
+  "alternative": false,
+  "descriptionMarkdown": "Касанием наложите проклятие при провале спасброска Мудрости. Выберите помеху к характеристике, помеху к атакам против вас, риск потери действия либо дополнительный 1к8 некротического урона от ваших атак и заклинаний. Высокие ячейки увеличивают длительность и могут убрать концентрацию.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,27 @@
+{
+  "nameRu": "Притворная смерть",
+  "nameEn": "Feign death",
+  "level": 3,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/280-feign-death/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (щепотка кладбищенской земли)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-280",
+  "alternative": false,
+  "descriptionMarkdown": "Согласное существо выглядит мёртвым и становится недееспособным, ослеплённым, со скоростью 0. Оно получает сопротивление всему урону, кроме психического, а действующие яды и болезни приостанавливаются до конца эффекта.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

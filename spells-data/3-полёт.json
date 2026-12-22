@@ -1,0 +1,27 @@
+{
+  "nameRu": "Полёт",
+  "nameEn": "Fly",
+  "level": 3,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/249-fly/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (перо из крыла любой птицы)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-249",
+  "alternative": false,
+  "descriptionMarkdown": "Согласное существо получает скорость полёта 60 футов. При окончании в воздухе падает, если его ничего не удерживает. +1 цель за дополнительный уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

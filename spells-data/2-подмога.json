@@ -1,0 +1,28 @@
+{
+  "nameRu": "Подмога",
+  "nameEn": "Aid",
+  "level": 2,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/236-aid/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Жрец",
+    "Изобретатель",
+    "Паладин",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (полоска белой ткани)",
+  "duration": "8 часов",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-236",
+  "alternative": false,
+  "descriptionMarkdown": "До трёх существ увеличивают максимум и текущие хиты на 5 на длительность заклинания. +5 к каждому значению за уровень ячейки выше второго.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

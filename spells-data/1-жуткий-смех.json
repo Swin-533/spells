@@ -1,0 +1,31 @@
+{
+  "nameRu": "Жуткий смех",
+  "nameEn": "Hideous Laughter",
+  "level": 1,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/79-tashas-hideous-laughter/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (маленькие пирожные и перо, которым нужно махать в воздухе)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-79",
+  "alternative": false,
+  "descriptionMarkdown": "Цель с Интеллектом не ниже 5 делает спасбросок Мудрости. Провал — падает ничком, недееспособна и не может встать. Повторяет спасбросок в конце хода и при каждом получении урона, при уроне с преимуществом.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Жуткий смех Таши",
+    "Tasha's hideous laughter"
+  ]
+}

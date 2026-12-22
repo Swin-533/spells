@@ -1,0 +1,33 @@
+{
+  "nameRu": "Трансформация",
+  "nameEn": "Transformation",
+  "level": 6,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/500-tensers-transformation/",
+  "ritual": false,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (несколько волосков быка)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [
+    "force"
+  ],
+  "saves": [
+    "con",
+    "str"
+  ],
+  "id": "dndsu-500",
+  "alternative": false,
+  "descriptionMarkdown": "Получите 50 временных хитов, преимущество к атакам простым и воинским оружием, дополнительные 2к12 урона силовым полем при попадании, владения оружием, доспехами и спасбросками Силы и Телосложения, две атаки. Колдовать нельзя; при окончании спасбросок Телосложения против истощения.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": true,
+  "aliases": [
+    "Трансформация Тензера",
+    "Tenser's transformation"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "nameRu": "Катапульта",
+  "nameEn": "Catapult",
+  "level": 1,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/386-catapult/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "С",
+  "duration": "Мгновенная",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-386",
+  "alternative": false,
+  "descriptionMarkdown": "Предмет весом 1–5 фунтов летит по линии до 90 футов. Первое столкновение с существом требует спасброска Ловкости; при попадании предмет и цель получают 3к8 дробящего урона. За уровень ячейки выше первого +5 фунтов и +1к8.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

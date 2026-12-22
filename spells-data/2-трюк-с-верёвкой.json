@@ -1,0 +1,25 @@
+{
+  "nameRu": "Трюк с верёвкой",
+  "nameEn": "Rope trick",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/350-rope-trick/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (экстракт зерна и петля из пергамента)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-350",
+  "alternative": false,
+  "descriptionMarkdown": "Поднимите верёвку длиной до 60 футов к входу в скрытое внепространственное убежище на восемь существ. Верёвку можно затянуть внутрь. Атаки и заклинания через вход не проходят; при окончании всё содержимое выпадает наружу.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

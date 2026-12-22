@@ -1,0 +1,26 @@
+{
+  "nameRu": "Демиплан",
+  "nameEn": "Demiplane",
+  "level": 8,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/55-demiplane/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "С",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-55",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте дверь в пустой демиплан с помещением 30 × 30 × 30 футов либо откройте доступ к известному вам такому демиплану. После окончания дверь исчезает, а содержимое остаётся там.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

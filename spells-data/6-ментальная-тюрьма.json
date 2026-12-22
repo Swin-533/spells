@@ -1,0 +1,30 @@
+{
+  "nameRu": "Ментальная тюрьма",
+  "nameEn": "Mental prison",
+  "level": 6,
+  "school": "Иллюзия",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/496-mental-prison/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "int"
+  ],
+  "id": "dndsu-496",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Интеллекта против 5к10 психического урона. На провале иллюзия опасного заточения опутывает цель и блокирует восприятие наружного мира; попытка выйти за границу или провести через неё часть тела наносит ещё 10к10 психического урона и прекращает заклинание.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,28 @@
+{
+  "nameRu": "Слово силы: боль",
+  "nameEn": "Power word pain",
+  "level": 7,
+  "school": "Очарование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/502-power-word-pain/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-502",
+  "alternative": false,
+  "descriptionMarkdown": "Цель с 100 хитами или меньше испытывает подавляющую боль, если не иммунна к очарованию. Скорость не превышает 10 футов, большинство проверок, атак и спасбросков с помехой; для наложения заклинаний требуется спасбросок Телосложения. В конце каждого хода цель может прекратить эффект спасброском Телосложения.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

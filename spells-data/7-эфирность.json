@@ -1,0 +1,28 @@
+{
+  "nameRu": "Эфирность",
+  "nameEn": "Etherealness",
+  "level": 7,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/64-etherealness/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Жрец",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Вплоть до 8 часов",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-64",
+  "alternative": false,
+  "descriptionMarkdown": "Перейдите на Пограничный Эфирный план, перемещайтесь в том числе через предметы, воспринимая исходный план ограниченно. При возвращении в занятом пространстве вас выталкивает с уроном силовым полем. Высокие ячейки позволяют выбрать дополнительных согласных существ.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

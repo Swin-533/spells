@@ -1,0 +1,27 @@
+{
+  "nameRu": "Мираж",
+  "nameEn": "Hallucinatory terrain",
+  "level": 4,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/167-hallucinatory-terrain/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Колдун"
+  ],
+  "castingTime": "10 минут",
+  "range": "300 футов",
+  "components": "В, С, М (камень, ветка, и кусочек зеленого растения)",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-167",
+  "alternative": false,
+  "descriptionMarkdown": "Зрительно, на слух и запах преобразите естественную местность в кубе 150 футов. Тактильные свойства остаются прежними; внимательное исследование проверкой Расследования позволяет понять, что это иллюзия.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

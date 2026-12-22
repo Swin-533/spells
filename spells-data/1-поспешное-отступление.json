@@ -1,0 +1,27 @@
+{
+  "nameRu": "Поспешное отступление",
+  "nameEn": "Expeditious retreat",
+  "level": 1,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/257-expeditious-retreat/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-257",
+  "alternative": false,
+  "descriptionMarkdown": "Сразу совершите Рывок бонусным действием; на протяжении концентрации можете повторять его бонусным действием на каждом своём ходу.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

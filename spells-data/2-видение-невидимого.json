@@ -1,0 +1,27 @@
+{
+  "nameRu": "Видение невидимого",
+  "nameEn": "See invisibility",
+  "level": 2,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/20-see-invisibility/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (щепотка талька и толченого серебра)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-20",
+  "alternative": false,
+  "descriptionMarkdown": "Видите невидимых существ и предметы как видимые, а Эфирный план — в виде призрачных образов.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

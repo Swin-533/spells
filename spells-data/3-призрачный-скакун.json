@@ -1,0 +1,24 @@
+{
+  "nameRu": "Призрачный скакун",
+  "nameEn": "Phantom steed",
+  "level": 3,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/279-phantom-steed/",
+  "ritual": true,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 минута",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-279",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте призрачное скаковое существо, использующее характеристики верховой лошади [Riding Horse] со скоростью 100 футов. Оно исчезает после окончания заклинания или получения урона, предоставляя время для спешивания.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

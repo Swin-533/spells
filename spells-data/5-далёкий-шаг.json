@@ -1,0 +1,26 @@
+{
+  "nameRu": "Далёкий шаг",
+  "nameEn": "Far step",
+  "level": 5,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/484-far-step/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "На себя",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-484",
+  "alternative": false,
+  "descriptionMarkdown": "Телепортируйтесь на видимое свободное место в пределах 60 футов. На протяжении концентрации можете повторять телепортацию бонусным действием.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

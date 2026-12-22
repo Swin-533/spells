@@ -1,0 +1,28 @@
+{
+  "nameRu": "Фокусы",
+  "nameEn": "Prestidigitation",
+  "level": 0,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/91-prestidigitation/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "10 футов",
+  "components": "В, С",
+  "duration": "Вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-91",
+  "alternative": false,
+  "descriptionMarkdown": "Небольшие магические фокусы: краткий сенсорный эффект, розжиг или тушение малого огня, чистка либо загрязнение предмета, изменение температуры или вкуса, метка либо временная безделушка. Длительные эффекты ограничены тремя одновременно.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

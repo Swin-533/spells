@@ -1,0 +1,25 @@
+{
+  "nameRu": "Сокрытие разума",
+  "nameEn": "Mind blank",
+  "level": 8,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/328-mind-blank/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-328",
+  "alternative": false,
+  "descriptionMarkdown": "Согласная цель иммунна к психическому урону, очарованию и эффектам чтения мыслей, обнаружения эмоций и магии прорицания, направленной на получение информации о ней. Защита действует даже против особо могущественной магии.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

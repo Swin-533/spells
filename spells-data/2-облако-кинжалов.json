@@ -1,0 +1,29 @@
+{
+  "nameRu": "Облако кинжалов",
+  "nameEn": "Cloud of daggers",
+  "level": 2,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/190-cloud-of-daggers/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С, М (осколок стекла)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "slashing"
+  ],
+  "saves": [],
+  "id": "dndsu-190",
+  "alternative": false,
+  "descriptionMarkdown": "Куб 5 футов заполняется вращающимися лезвиями. Вход впервые за ход или начало хода в области наносит 4к4 рубящего урона. +2к4 за каждый уровень ячейки выше второго.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,25 @@
+{
+  "nameRu": "Полное исцеление",
+  "nameEn": "Heal",
+  "level": 6,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/250-heal/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-250",
+  "alternative": false,
+  "descriptionMarkdown": "Видимое существо восстанавливает 70 хитов, прекращаются ослепление, глухота и болезни. Не действует на нежить и конструктов. +10 хитов за каждый уровень ячейки выше шестого.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

@@ -1,0 +1,25 @@
+{
+  "nameRu": "Множественное лечащее слово",
+  "nameEn": "Mass healing word",
+  "level": 3,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/170-mass-healing-word/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Жрец"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "60 футов",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-170",
+  "alternative": false,
+  "descriptionMarkdown": "До шести видимых существ восстанавливают по 1к4 + модификатор заклинательной характеристики хитов. Не действует на нежить и конструктов. +1к4 за уровень ячейки.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

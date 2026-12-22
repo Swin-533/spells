@@ -1,0 +1,33 @@
+{
+  "nameRu": "Дыхание дракона",
+  "nameEn": "Dragon's breath",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/467-dragons-breath/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "Касание",
+  "components": "В, С, М (острый перец)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "fire",
+    "cold",
+    "lightning",
+    "poison",
+    "acid"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-467",
+  "alternative": false,
+  "descriptionMarkdown": "Согласная цель может действием выдыхать конус 15 футов выбранного типа — кислоты, холода, огня, электричества или яда. Спасбросок Ловкости против 3к6 урона, успех — половина. +1к6 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

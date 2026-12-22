@@ -1,0 +1,28 @@
+{
+  "nameRu": "Адское возмездие",
+  "nameEn": "Hellish rebuke",
+  "level": 1,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/1-hellish-rebuke/",
+  "ritual": false,
+  "classes": [
+    "Колдун"
+  ],
+  "castingTime": "1 реакция, совершаемая вами, когда вы получаете урон от существа, находящегося в пределах 60 футов от вас и видимого вами",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-1",
+  "alternative": false,
+  "descriptionMarkdown": "Реакцией ответьте существу, которое повредило вас. Оно делает спасбросок Ловкости против 2к10 урона огнём; успех уменьшает урон вдвое. +1к10 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

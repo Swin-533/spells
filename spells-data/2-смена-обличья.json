@@ -1,0 +1,26 @@
+{
+  "nameRu": "Смена обличья",
+  "nameEn": "Alter self",
+  "level": 2,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/323-alter-self/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-323",
+  "alternative": false,
+  "descriptionMarkdown": "Выберите приспособление к воде, изменение внешности или естественное оружие. Водная форма даёт дыхание под водой и скорость плавания. Оружие наносит 1к6 урона и получает +1 к атаке и урону. Можно сменить эффект действием.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

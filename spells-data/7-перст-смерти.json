@@ -1,0 +1,30 @@
+{
+  "nameRu": "Перст смерти",
+  "nameEn": "Finger of death",
+  "level": 7,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/229-finger-of-death/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-229",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Телосложения против 7к8 + 30 некротического урона, успех — половина. Убитый этим заклинанием гуманоид в следующий ход поднимается зомби [Zombie], подчинённым вам постоянно.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

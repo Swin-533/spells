@@ -1,0 +1,26 @@
+{
+  "nameRu": "Храм богов",
+  "nameEn": "Temple of the gods",
+  "level": 7,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/503-temple-of-the-gods/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 час",
+  "range": "120 футов",
+  "components": "В, С, М (святой символ стоимостью не менее 5 зм)",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [
+    "cha"
+  ],
+  "id": "dndsu-503",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте магический храм до куба 120 футов с выбранным обликом и защитой. Он может ограничивать проникновение определённых существ и магическое наблюдение, а исцеление внутри усиливается. Ежедневное повторение на одном месте в течение года делает храм постоянным.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

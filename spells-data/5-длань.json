@@ -1,0 +1,33 @@
+{
+  "nameRu": "Длань",
+  "nameEn": "Arcane Hand",
+  "level": 5,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/57-bigbys-hand/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С, М (яичная скорлупа и перчатка из змеиной кожи)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "bludgeoning",
+    "force"
+  ],
+  "saves": [],
+  "id": "dndsu-57",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте огромную магическую руку. Бонусным действием перемещайте её до 60 футов и выбирайте удар (4к8 силовым полем), отталкивание, захват с дробящим уроном или преграждение пути. Рука имеет собственные характеристики и ограниченный запас хитов. Высокие ячейки увеличивают урон.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Длань Бигби",
+    "Bigby's Hand"
+  ]
+}

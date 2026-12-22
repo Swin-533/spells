@@ -1,0 +1,24 @@
+{
+  "nameRu": "Телепатия",
+  "nameEn": "Telepathy",
+  "level": 8,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/345-telepathy/",
+  "ritual": false,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "Без ограничений",
+  "components": "В, С, М (два переплетённых серебряных кольца)",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-345",
+  "alternative": false,
+  "descriptionMarkdown": "Установите мысленную связь с известным согласным существом на том же плане. Вы можете свободно обмениваться словами, образами, звуками и другими сенсорными впечатлениями на любом расстоянии, даже без общего языка.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

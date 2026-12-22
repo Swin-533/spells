@@ -1,0 +1,28 @@
+{
+  "nameRu": "Обнаружение мыслей",
+  "nameEn": "Detect thoughts",
+  "level": 2,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/196-detect-thoughts/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (медная монетка)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-196",
+  "alternative": false,
+  "descriptionMarkdown": "Считывайте поверхностные мысли существа. Действием можно проникнуть глубже; цель сопротивляется спасброском Мудрости и при этом узнаёт о попытке. Также можно находить мыслящих существ поблизости; стены и ограниченный интеллект мешают.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

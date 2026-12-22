@@ -1,0 +1,28 @@
+{
+  "nameRu": "Цунами",
+  "nameEn": "Tsunami",
+  "level": 8,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/84-tsunami/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 минута",
+  "range": "В пределах видимости",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 6 раундов",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-84",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте огромную движущуюся водяную стену. При появлении существа в ней делают спасбросок Силы против 6к10 дробящего урона. Стена продвигается, уносит существ и причиняет уменьшающийся по раундам урон; вырваться можно, двигаясь против течения.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

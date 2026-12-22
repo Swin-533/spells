@@ -1,0 +1,28 @@
+{
+  "nameRu": "Языки",
+  "nameEn": "Tongues",
+  "level": 3,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/61-tongues/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Жрец",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, М (маленькая глиняная модель зиккурата)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-61",
+  "alternative": false,
+  "descriptionMarkdown": "Цель понимает любой услышанный язык. Любое существо, знающее хотя бы один язык, понимает произнесённые целью слова.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

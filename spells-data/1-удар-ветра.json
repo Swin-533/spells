@@ -1,0 +1,30 @@
+{
+  "nameRu": "Удар ветра",
+  "nameEn": "Wind Strike",
+  "level": 1,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/466-zephyr-strike/",
+  "ritual": false,
+  "classes": [
+    "Следопыт"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "На себя",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "force"
+  ],
+  "saves": [],
+  "id": "dndsu-466",
+  "alternative": false,
+  "descriptionMarkdown": "Ваше перемещение не провоцирует атаки. Один раз за заклинание можете получить преимущество на атаку оружием; попадание дополнительно наносит 1к8 урона силовым полем, а скорость до конца этого хода увеличивается на 30 футов.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Удар Зефира",
+    "Zephyr strike"
+  ]
+}

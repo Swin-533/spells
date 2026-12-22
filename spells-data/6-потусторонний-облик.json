@@ -1,0 +1,30 @@
+{
+  "nameRu": "Потусторонний облик",
+  "nameEn": "Otherworldly Guise",
+  "level": 6,
+  "school": "Преобразование",
+  "source": "TCE",
+  "sourceUrl": "https://5e14.dnd.su/spells/3052-tashas-otherworldly-guise/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "На себя",
+  "components": "В, С, М (предмет с выгравированным символом Внешних планов стоимостью не менее 500 зм)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-3052",
+  "alternative": false,
+  "descriptionMarkdown": "Выберите силу Верхних или Нижних планов: получите соответствующие иммунитеты к урону и состоянию, полёт 40 футов, +2 КД, магические атаки оружием с заклинательной характеристикой и две атаки действием Атака, если большее число недоступно.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Потусторонний облик Таши",
+    "Tasha's Otherworldly Guise"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "nameRu": "Верный пёс",
+  "nameEn": "Faithful Hound",
+  "level": 4,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/17-mordenkainens-faithful-hound/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (крошечный серебряный свисток, кусочек кости и нитка)",
+  "duration": "8 часов",
+  "damage": [
+    "piercing"
+  ],
+  "saves": [],
+  "id": "dndsu-17",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте невидимого сторожевого пса, который лает на приближающихся чужаков. В начале каждого вашего хода он пытается укусить находящегося в 5 футах врага, используя ваш бонус атаки заклинанием и нанося 4к8 колющего урона. Исчезает при удалении вас более чем на 100 футов.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Верный пёс Морденкайнена",
+    "Mordenkainen's Faithful Hound"
+  ]
+}

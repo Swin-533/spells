@@ -1,0 +1,27 @@
+{
+  "nameRu": "Палящий луч",
+  "nameEn": "Scorching ray",
+  "level": 2,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/225-scorching-ray/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "fire"
+  ],
+  "saves": [],
+  "id": "dndsu-225",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте три луча. Для каждого совершите отдельную дальнобойную атаку по любой цели; попадание причиняет 2к6 урона огнём. +1 луч за уровень ячейки выше второго.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

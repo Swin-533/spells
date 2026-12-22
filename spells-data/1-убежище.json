@@ -1,0 +1,27 @@
+{
+  "nameRu": "Убежище",
+  "nameEn": "Sanctuary",
+  "level": 1,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/354-sanctuary/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Изобретатель"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "30 футов",
+  "components": "В, С, М (маленькое серебряное зеркало)",
+  "duration": "1 минута",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-354",
+  "alternative": false,
+  "descriptionMarkdown": "Защищённую цель трудно атаковать: желающий выбрать её целью атаки или вредящего заклинания должен преуспеть в спасброске Мудрости или сменить цель. Эффекты по площади обходят защиту; вредящие действия защищённого прекращают заклинание.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

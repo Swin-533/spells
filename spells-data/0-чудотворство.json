@@ -1,0 +1,24 @@
+{
+  "nameRu": "Чудотворство",
+  "nameEn": "Thaumaturgy",
+  "level": 0,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/80-thaumaturgy/",
+  "ritual": false,
+  "classes": [
+    "Жрец"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В",
+  "duration": "Вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-80",
+  "alternative": false,
+  "descriptionMarkdown": "Создайте малое сверхъестественное явление: усилите голос, измените пламя, вызовите дрожь земли, звук, распахивание двери или перемену цвета глаз. До трёх длительных эффектов одновременно.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

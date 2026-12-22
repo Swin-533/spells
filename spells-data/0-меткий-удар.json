@@ -19,5 +19,13 @@
   "duration": "Концентрация, вплоть до 1 раунда",
   "descriptionMarkdown": "Вы наполняете оружие магией прорицания и указываете им на одно видимое существо. Когда до начала вашего следующего хода вы в следующий раз совершите рукопашную атаку этим оружием по этой цели, добавьте 1к4 к броску атаки.\n\n**На более высоких уровнях.** Бонус к броску атаки увеличивается на 5-м уровне до 1к6, на 11-м — до 1к8, на 17-м — до 1к10.",
   "originalText": "True Strike ALT\nDivination Cantrip\nClasses: Bard, Magus, Psion, Warlock, Wizard\nCasting Time: 1 bonus action\nRange: Self\nComponents: S, M (a melee weapon worth at least 1 sp)\nDuration: Concentration, up to 1 round\nYou infuse your weapon with divination magic and point it\nat one creature you can see. The next time you make a melee\nattack with this weapon against that target before the start of\nyour next turn, you add 1d4 to your attack roll.\nAt Higher Levels. This spell's attack roll bonus increases\nwhen you reach 5th (1d6), 11th (1d8), and 17th level (1d10).",
-  "source": "Laserllama"
+  "source": "Laserllama",
+  "originBooks": [
+    "PHB 2014"
+  ],
+  "aliases": [
+    "True strike"
+  ],
+  "healing": false,
+  "tempHits": false
 }

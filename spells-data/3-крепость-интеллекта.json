@@ -1,0 +1,30 @@
+{
+  "nameRu": "Крепость интеллекта",
+  "nameEn": "Intellect Fortress",
+  "level": 3,
+  "school": "Ограждение",
+  "source": "TCE",
+  "sourceUrl": "https://5e14.dnd.su/spells/3049-intellect-fortress/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 1 часа",
+  "damage": [],
+  "saves": [
+    "int"
+  ],
+  "id": "dndsu-3049",
+  "alternative": false,
+  "descriptionMarkdown": "Согласная цель получает сопротивление психическому урону и преимущество на спасброски Интеллекта, Мудрости и Харизмы. +1 цель за уровень ячейки выше третьего.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

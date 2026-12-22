@@ -1,0 +1,30 @@
+{
+  "nameRu": "Погребальный звон",
+  "nameEn": "Toll the dead",
+  "level": 0,
+  "school": "Некромантия",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/457-toll-the-dead/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Жрец",
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "necrotic"
+  ],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-457",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Мудрости против 1к8 некротического урона; если цель уже потеряла хиты, вместо этого 1к12. Число костей растёт на уровнях 5, 11 и 17.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

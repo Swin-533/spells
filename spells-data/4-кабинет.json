@@ -1,0 +1,29 @@
+{
+  "nameRu": "Кабинет",
+  "nameEn": "Private Sanctum",
+  "level": 4,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/128-mordenkainens-private-sanctum/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель"
+  ],
+  "castingTime": "10 минут",
+  "range": "120 футов",
+  "components": "В, С, М (тонкий свинцовый лист, кусок матового стекла, шарик из ваты или ткани и толченый хризолит)",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-128",
+  "alternative": false,
+  "descriptionMarkdown": "Защитите область до куба 100 футов, выбирая ограничения на звук, видимость, прорицание, сенсоры, телепортацию и межплановое перемещение. Ежедневное повторение в том же месте в течение года делает защиту постоянной. Высокие ячейки увеличивают размеры.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Кабинет Морденкайнена",
+    "Mordenkainen's private sanctum"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "nameRu": "Огненный щит",
+  "nameEn": "Fire shield",
+  "level": 4,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/206-fire-shield/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (кусочек фосфора или светлячок)",
+  "duration": "10 минут",
+  "damage": [
+    "fire",
+    "cold"
+  ],
+  "saves": [],
+  "id": "dndsu-206",
+  "alternative": false,
+  "descriptionMarkdown": "Окутает вас тёплым или холодным пламенем, дающим сопротивление соответственно холоду или огню. Существо в пределах 5 футов, попавшее по вам рукопашной атакой, получает 2к8 урона огнём или холодом соответственно.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

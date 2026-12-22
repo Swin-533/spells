@@ -1,0 +1,25 @@
+{
+  "nameRu": "Обнаружение зла и добра",
+  "nameEn": "Detect evil and good",
+  "level": 1,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/194-detect-evil-and-good/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-194",
+  "alternative": false,
+  "descriptionMarkdown": "В радиусе 30 футов ощущайте присутствие и местоположение аберраций, небожителей, элементалей, фей, исчадий и нежити, а также освящённых или осквернённых мест. Определённые препятствия блокируют обнаружение.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

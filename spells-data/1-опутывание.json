@@ -1,0 +1,27 @@
+{
+  "nameRu": "Опутывание",
+  "nameEn": "Entangle",
+  "level": 1,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/211-entangle/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "90 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-211",
+  "alternative": false,
+  "descriptionMarkdown": "На квадрате 20 футов вырастают путы, создающие труднопроходимую местность. Существа внутри при появлении совершают спасбросок Силы или становятся опутанными. Они могут действием освободиться проверкой Силы.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

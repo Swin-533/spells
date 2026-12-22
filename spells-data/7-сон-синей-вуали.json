@@ -1,0 +1,27 @@
+{
+  "nameRu": "Сон синей вуали",
+  "nameEn": "Dream of the Blue Veil",
+  "level": 7,
+  "school": "Вызов",
+  "source": "TCE",
+  "sourceUrl": "https://5e14.dnd.su/spells/3054-dream-of-the-blue-veil/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "10 минут",
+  "range": "20 футов",
+  "components": "В, С, М (магический предмет или согласное существо из мира назначения)",
+  "duration": "6 часов",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-3054",
+  "alternative": false,
+  "descriptionMarkdown": "Вы и до восьми согласных существ засыпаете, видя другой мир Материального плана, связанный с принадлежащим ему существом или магическим предметом. При полной длительности концентрации прибываете туда физически. Урон и прерывание сна могут оборвать путешествие.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

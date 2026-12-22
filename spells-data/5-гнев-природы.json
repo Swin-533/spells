@@ -1,0 +1,31 @@
+{
+  "nameRu": "Гнев природы",
+  "nameEn": "Wrath of nature",
+  "level": 5,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/483-wrath-of-nature/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "bludgeoning",
+    "slashing"
+  ],
+  "saves": [
+    "dex",
+    "str"
+  ],
+  "id": "dndsu-483",
+  "alternative": false,
+  "descriptionMarkdown": "Природная область до куба 60 футов оживает: трава затрудняет движение врагов, деревья могут наносить рубящий урон, корни — опутывать, а камни бонусным действием летят в цели, нанося дробящий урон и сбивая с ног.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

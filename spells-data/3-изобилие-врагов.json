@@ -1,0 +1,29 @@
+{
+  "nameRu": "Изобилие врагов",
+  "nameEn": "Enemies abound",
+  "level": 3,
+  "school": "Очарование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/473-enemies-abound/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "int"
+  ],
+  "id": "dndsu-473",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Интеллекта: цель перестаёт отличать союзников от врагов, случайно выбирает доступные цели и может провоцированными атаками ударить союзника. Получая урон, повторяет спасбросок. Иммунитет к испугу защищает от эффекта.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

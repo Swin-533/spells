@@ -1,0 +1,30 @@
+{
+  "nameRu": "Конус холода",
+  "nameEn": "Cone of cold",
+  "level": 5,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/133-cone-of-cold/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (60-футовый конус)",
+  "components": "В, С, М (небольшой кристаллический или стеклянный конус)",
+  "duration": "Мгновенная",
+  "damage": [
+    "cold"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-133",
+  "alternative": false,
+  "descriptionMarkdown": "Конус 60 футов: спасбросок Телосложения против 8к8 урона холодом, успех — половина. Убитая этим заклинанием цель становится замороженной. +1к8 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

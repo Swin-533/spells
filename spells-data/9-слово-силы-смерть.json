@@ -1,0 +1,27 @@
+{
+  "nameRu": "Слово силы: смерть",
+  "nameEn": "Power word kill",
+  "level": 9,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/322-power-word-kill/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-322",
+  "alternative": false,
+  "descriptionMarkdown": "Цель с текущими хитами не более 100 мгновенно умирает. Если хитов больше, заклинание не оказывает воздействия.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

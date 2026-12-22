@@ -1,0 +1,27 @@
+{
+  "nameRu": "Снятие проклятия",
+  "nameEn": "Remove curse",
+  "level": 3,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/326-remove-curse/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Жрец",
+    "Колдун",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-326",
+  "alternative": false,
+  "descriptionMarkdown": "Прекращает действующие на существо или предмет проклятия. У проклятого магического предмета сама магия остаётся, но разрывается настройка владельца, позволяя снять или выбросить предмет.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

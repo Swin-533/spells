@@ -1,0 +1,28 @@
+{
+  "nameRu": "Ложная аура",
+  "nameEn": "Magic Aura",
+  "level": 2,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/188-nystuls-magic-aura/",
+  "ritual": false,
+  "classes": [
+    "Волшебник"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (небольшой лоскут шелка)",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-188",
+  "alternative": false,
+  "descriptionMarkdown": "Меняет обнаруживаемую магическую ауру предмета или тип существа для эффектов обнаружения. Повторное накладывание в течение 30 дней может закрепить выбранный эффект до рассеивания.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false,
+  "aliases": [
+    "Нистулова ложная аура",
+    "Nystul's magic aura"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "nameRu": "Аура жизни",
+  "nameEn": "Aura of life",
+  "level": 4,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/4-aura-of-life/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (30-футовый радиус)",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-4",
+  "alternative": false,
+  "descriptionMarkdown": "В вашей ауре 30 футов не враждебные вам существа сопротивляются некротическому урону, их максимум хитов защищён от снижения. В начале своего хода живое существо с 0 хитов внутри восстанавливает 1 хит.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

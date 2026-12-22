@@ -1,0 +1,26 @@
+{
+  "nameRu": "Водоворот",
+  "nameEn": "Maelstrom",
+  "level": 5,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/375-maelstrom/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С, М (лист дерева или бумаги, свёрнутый в трубочку)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "str"
+  ],
+  "id": "dndsu-375",
+  "alternative": false,
+  "descriptionMarkdown": "На земле появляется водоворот радиусом 30 футов и глубиной 5 футов. Местность труднопроходимая; начало хода внутри требует спасброска Силы против 6к6 дробящего урона и подтягивания на 10 футов к центру.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

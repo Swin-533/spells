@@ -1,0 +1,28 @@
+{
+  "nameRu": "Раскидывание",
+  "nameEn": "Scatter",
+  "level": 6,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/497-scatter/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-497",
+  "alternative": false,
+  "descriptionMarkdown": "До пяти видимых существ телепортируются на выбранные свободные места в пределах 120 футов, которые вы видите. Несогласные цели могут избежать телепортации спасброском Мудрости.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

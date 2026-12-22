@@ -1,0 +1,28 @@
+{
+  "nameRu": "Волшебный камень",
+  "nameEn": "Magic stone",
+  "level": 0,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/378-magic-stone/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Изобретатель",
+    "Колдун"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "Касание",
+  "components": "В, С",
+  "duration": "1 минута",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [],
+  "id": "dndsu-378",
+  "alternative": false,
+  "descriptionMarkdown": "Зачаруйте до трёх камешков. При броске рукой или пращой каждый даёт дальнобойную атаку заклинанием с вашим модификатором заклинательной характеристики и наносит 1к6 + этот модификатор дробящего урона. Эффект камня заканчивается после атаки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

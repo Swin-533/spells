@@ -1,0 +1,29 @@
+{
+  "nameRu": "Едкий шар",
+  "nameEn": "Vitriolic sphere",
+  "level": 4,
+  "school": "Воплощение",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/380-vitriolic-sphere/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "150 футов",
+  "components": "В, С, М (капля желчи гигантского слизня)",
+  "duration": "Мгновенная",
+  "damage": [
+    "acid"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-380",
+  "alternative": false,
+  "descriptionMarkdown": "Сфера 20 футов: спасбросок Ловкости против 10к4 урона кислотой и ещё 5к4 в конце следующего хода. При успехе половина начального урона, без последующего. +2к4 начального урона за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,27 @@
+{
+  "nameRu": "Маскировка",
+  "nameEn": "Disguise self",
+  "level": 1,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/157-disguise-self/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-157",
+  "alternative": false,
+  "descriptionMarkdown": "Измените вид своего тела, одежды и снаряжения иллюзией, включая рост на 1 фут в любую сторону. Форма тела сохраняется; прикосновение может выдать обман, а проверка Расследования — распознать его.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

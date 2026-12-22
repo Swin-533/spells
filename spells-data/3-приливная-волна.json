@@ -1,0 +1,30 @@
+{
+  "nameRu": "Приливная волна",
+  "nameEn": "Tidal wave",
+  "level": 3,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/403-tidal-wave/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С, М (капля воды)",
+  "duration": "Мгновенная",
+  "damage": [
+    "bludgeoning"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-403",
+  "alternative": false,
+  "descriptionMarkdown": "Волна в области до 30 × 10 × 10 футов: спасбросок Ловкости против 4к8 дробящего урона и падения ничком. При успехе половина без падения. Вода гасит открытый огонь в области и рядом с ней.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

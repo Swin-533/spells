@@ -1,0 +1,26 @@
+{
+  "nameRu": "Невидимое письмо",
+  "nameEn": "Illusory script",
+  "level": 1,
+  "school": "Иллюзия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/182-illusory-script/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Колдун"
+  ],
+  "castingTime": "1 минута",
+  "range": "Касание",
+  "components": "С, М (свинцовые чернила, стоящие как минимум 10 зм, расходуемые заклинанием)",
+  "duration": "10 дней",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-182",
+  "alternative": false,
+  "descriptionMarkdown": "Запишите послание: указанным читателям открывается настоящий текст, другим — бессмыслица либо ложный текст. Истинное зрение распознаёт иллюзию; при рассеивании исчезают обе версии.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

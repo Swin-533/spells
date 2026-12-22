@@ -1,0 +1,25 @@
+{
+  "nameRu": "Щит веры",
+  "nameEn": "Shield of faith",
+  "level": 1,
+  "school": "Ограждение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/69-shield-of-faith/",
+  "ritual": false,
+  "classes": [
+    "Жрец",
+    "Паладин"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "60 футов",
+  "components": "В, С, М (небольшой пергамент со святыми письменами)",
+  "duration": "Концентрация, вплоть до 10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-69",
+  "alternative": false,
+  "descriptionMarkdown": "Выбранное существо получает +2 к КД, пока сохраняется концентрация.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

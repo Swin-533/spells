@@ -1,0 +1,30 @@
+{
+  "nameRu": "Очарование чудовища",
+  "nameEn": "Charm monster",
+  "level": 4,
+  "school": "Очарование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/479-charm-monster/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Волшебник",
+    "Друид",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-479",
+  "alternative": false,
+  "descriptionMarkdown": "Видимое существо делает спасбросок Мудрости, с преимуществом, если сражается с вами или союзниками. При провале очаровано и дружелюбно до окончания или причинения ему вреда; затем знает об очаровании. +1 цель за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

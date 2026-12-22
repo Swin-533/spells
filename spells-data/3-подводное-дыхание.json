@@ -1,0 +1,28 @@
+{
+  "nameRu": "Подводное дыхание",
+  "nameEn": "Water breathing",
+  "level": 3,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/235-water-breathing/",
+  "ritual": true,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Изобретатель",
+    "Следопыт",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "30 футов",
+  "components": "В, С, М (камыш или соломинка)",
+  "duration": "24 часа",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-235",
+  "alternative": false,
+  "descriptionMarkdown": "До десяти согласных существ получают способность дышать под водой, сохраняя обычное дыхание.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

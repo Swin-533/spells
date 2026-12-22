@@ -1,0 +1,26 @@
+{
+  "nameRu": "Псевдожизнь",
+  "nameEn": "False life",
+  "level": 1,
+  "school": "Некромантия",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/287-false-life/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Изобретатель",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С, М (небольшое количество алкоголя или дистиллированного спирта)",
+  "duration": "1 час",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-287",
+  "alternative": false,
+  "descriptionMarkdown": "Получите 1к4 + 4 временных хита. При использовании ячейки выше первого уровня дополнительно 5 временных хитов за каждый уровень.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": true
+}

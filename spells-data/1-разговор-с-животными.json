@@ -1,0 +1,26 @@
+{
+  "nameRu": "Разговор с животными",
+  "nameEn": "Speak with animals",
+  "level": 1,
+  "school": "Прорицание",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/292-speak-with-animals/",
+  "ritual": true,
+  "classes": [
+    "Бард",
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя",
+  "components": "В, С",
+  "duration": "10 минут",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-292",
+  "alternative": false,
+  "descriptionMarkdown": "Позволяет понимать речь зверей и общаться с ними. Знания и готовность помочь ограничены интеллектом конкретного зверя и обстоятельствами.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

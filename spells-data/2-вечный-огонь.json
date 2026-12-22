@@ -1,0 +1,27 @@
+{
+  "nameRu": "Вечный огонь",
+  "nameEn": "Continual flame",
+  "level": 2,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/18-continual-flame/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Жрец",
+    "Изобретатель"
+  ],
+  "castingTime": "1 действие",
+  "range": "Касание",
+  "components": "В, С, М (порошок рубина на 50 зм, расходуемый заклинанием)",
+  "duration": "Пока не рассеяно",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-18",
+  "alternative": false,
+  "descriptionMarkdown": "На выбранном предмете создаётся постоянное пламя яркостью как факел, без тепла и расхода кислорода. Его можно закрыть, но нельзя потушить обычными средствами.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

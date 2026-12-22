@@ -1,0 +1,29 @@
+{
+  "nameRu": "Страж природы",
+  "nameEn": "Guardian of nature",
+  "level": 4,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/482-guardian-of-nature/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "На себя",
+  "components": "В",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [
+    "force"
+  ],
+  "saves": [
+    "con"
+  ],
+  "id": "dndsu-482",
+  "alternative": false,
+  "descriptionMarkdown": "Выберите звериный облик (скорость +10, тёмное зрение, преимущество к атакам Силой, дополнительный 1к6 силового урона) либо облик великого дерева (10 временных хитов, преимущество к спасброскам Телосложения и атакам Ловкостью или Мудростью, замедление врагов поблизости).",
+  "originalText": "",
+  "healing": false,
+  "tempHits": true
+}

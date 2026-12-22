@@ -1,0 +1,29 @@
+{
+  "nameRu": "Преобразование камня",
+  "nameEn": "Transmute rock",
+  "level": 5,
+  "school": "Преобразование",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/402-transmute-rock/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Изобретатель"
+  ],
+  "castingTime": "1 действие",
+  "range": "120 футов",
+  "components": "В, С, М (глина и вода)",
+  "duration": "Пока не рассеяно",
+  "damage": [],
+  "saves": [
+    "dex",
+    "str"
+  ],
+  "id": "dndsu-402",
+  "alternative": false,
+  "descriptionMarkdown": "Превращает немагический камень в грязь или грязь в камень в кубе до 40 футов. Грязь затрудняет перемещение и может захватывать цели при провале спасброска Силы; падающая грязь наносит 4к8 дробящего урона. Затвердевание может опутать погружённых существ.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

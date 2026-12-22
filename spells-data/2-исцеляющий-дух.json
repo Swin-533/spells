@@ -1,0 +1,25 @@
+{
+  "nameRu": "Исцеляющий дух",
+  "nameEn": "Healing spirit",
+  "level": 2,
+  "school": "Вызов",
+  "source": "XGE",
+  "sourceUrl": "https://5e14.dnd.su/spells/468-healing-spirit/",
+  "ritual": false,
+  "classes": [
+    "Друид",
+    "Следопыт"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-468",
+  "alternative": false,
+  "descriptionMarkdown": "Призовите целительный дух в кубе 5 футов. Вход или начало хода выбранного вами существа в его пространстве позволяет ему восстановить 1к6 хитов. По исправленным правилам число исцелений ограничено 1 + модификатором заклинательной характеристики (минимум 2). +1к6 за уровень ячейки.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

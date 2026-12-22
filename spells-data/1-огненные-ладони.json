@@ -1,0 +1,29 @@
+{
+  "nameRu": "Огненные ладони",
+  "nameEn": "Burning hands",
+  "level": 1,
+  "school": "Воплощение",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/203-burning-hands/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "На себя (15-футовый конус)",
+  "components": "В, С",
+  "duration": "Мгновенная",
+  "damage": [
+    "fire"
+  ],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-203",
+  "alternative": false,
+  "descriptionMarkdown": "Конус 15 футов: спасбросок Ловкости против 3к6 урона огнём, при успехе половина. Незакреплённые горючие предметы загораются. +1к6 за уровень ячейки выше первого.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

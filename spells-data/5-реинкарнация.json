@@ -1,0 +1,24 @@
+{
+  "nameRu": "Реинкарнация",
+  "nameEn": "Reincarnate",
+  "level": 5,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/365-reincarnate/",
+  "ritual": false,
+  "classes": [
+    "Друид"
+  ],
+  "castingTime": "1 час",
+  "range": "Касание",
+  "components": "В, С, М (редкие масла и мази, стоящие как минимум 1 000 зм, расходуемые заклинанием)",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-365",
+  "alternative": false,
+  "descriptionMarkdown": "Из останков умершего гуманоида, умершего не более 10 дней назад, создаётся новое тело. Свободная и согласная душа возвращается в него. Новый вид определяется броском по таблице или выбором Мастера; часть прежних расовых черт заменяется.",
+  "originalText": "",
+  "healing": true,
+  "tempHits": false
+}

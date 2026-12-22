@@ -1,0 +1,28 @@
+{
+  "nameRu": "Диссонирующий шёпот",
+  "nameEn": "Dissonant whispers",
+  "level": 1,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/56-dissonant-whispers/",
+  "ritual": false,
+  "classes": [
+    "Бард"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [
+    "psychic"
+  ],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-56",
+  "alternative": false,
+  "descriptionMarkdown": "Спасбросок Мудрости против 3к6 психического урона. При провале цель, если способна, реакцией отступает от вас на свою скорость; при успехе половина урона. Глухая цель автоматически преуспевает. +1к6 за уровень ячейки.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

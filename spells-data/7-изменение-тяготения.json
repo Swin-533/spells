@@ -1,0 +1,28 @@
+{
+  "nameRu": "Изменение тяготения",
+  "nameEn": "Reverse gravity",
+  "level": 7,
+  "school": "Преобразование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/120-reverse-gravity/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Друид",
+    "Чародей"
+  ],
+  "castingTime": "1 действие",
+  "range": "100 футов",
+  "components": "В, С, М (магнетит и железные опилки)",
+  "duration": "Концентрация, вплоть до 1 минуты",
+  "damage": [],
+  "saves": [
+    "dex"
+  ],
+  "id": "dndsu-120",
+  "alternative": false,
+  "descriptionMarkdown": "В цилиндре радиусом 50 футов и высотой 100 футов гравитация направляется вверх. Незакреплённые существа и предметы падают к верхней границе; существа у опоры могут удержаться спасброском Ловкости. При прекращении заклинания всё падает обратно.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

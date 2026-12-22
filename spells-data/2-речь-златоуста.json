@@ -1,0 +1,27 @@
+{
+  "nameRu": "Речь златоуста",
+  "nameEn": "Enthrall",
+  "level": 2,
+  "school": "Очарование",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/303-enthrall/",
+  "ritual": false,
+  "classes": [
+    "Бард",
+    "Колдун"
+  ],
+  "castingTime": "1 действие",
+  "range": "60 футов",
+  "components": "В, С",
+  "duration": "1 минута",
+  "damage": [],
+  "saves": [
+    "wis"
+  ],
+  "id": "dndsu-303",
+  "alternative": false,
+  "descriptionMarkdown": "Слушатели по вашему выбору делают спасбросок Мудрости; провал даёт помеху на Восприятие для обнаружения других существ до окончания заклинания. Эффект прекращается, если перестать говорить или стать недееспособным.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}

@@ -1,0 +1,26 @@
+{
+  "nameRu": "Туманный шаг",
+  "nameEn": "Misty step",
+  "level": 2,
+  "school": "Вызов",
+  "source": "PHB 2014",
+  "sourceUrl": "https://5e14.dnd.su/spells/352-misty-step/",
+  "ritual": false,
+  "classes": [
+    "Волшебник",
+    "Колдун",
+    "Чародей"
+  ],
+  "castingTime": "1 бонусное действие",
+  "range": "На себя",
+  "components": "В",
+  "duration": "Мгновенная",
+  "damage": [],
+  "saves": [],
+  "id": "dndsu-352",
+  "alternative": false,
+  "descriptionMarkdown": "Телепортируйтесь на свободное видимое место в пределах 30 футов.",
+  "originalText": "",
+  "healing": false,
+  "tempHits": false
+}
