@@ -529,7 +529,7 @@
         <button type="button" class="chip" data-flag="alternative">Альтернативные</button>
       </div>
       <div class="filter-group"><span class="filter-label">Книга:</span><span id="sourceChips" class="filter-group" style="margin:0"></span></div>
-      <div class="filter-group"><span class="filter-label">Лечение:</span><button type="button" class="chip" data-flag="healing">Лечащие</button></div>
+      <div class="filter-group"><span class="filter-label">Лечение:</span><button type="button" class="chip" data-flag="healing">Лечение</button><button type="button" class="chip" data-flag="tempHits">Временные хиты</button></div>
       <div class="filter-group"><span class="filter-label">Дистанция:</span><span id="rangeChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Время:</span><span id="castingChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Длительность:</span><span id="durationChips" class="filter-group" style="margin:0"></span></div>
@@ -737,7 +737,8 @@ function normalizeSpell(raw) {
     components: String(raw.components || ''),
     duration,
     concentration: /концентрац|concentration/i.test(duration),
-    healing: /(лечен|восстанов|хит-поинт|хиты|временн(?:ые|ых) хиты|временные хиты|temporary hit points|hit points|heal)/i.test(String(raw.descriptionMarkdown || '')),
+    healing: /(лечен|восстанов|heal)/i.test(String(raw.descriptionMarkdown || '')),
+    tempHits: /(временн(?:ые|ых) хиты|временные хиты|temporary hit points)/i.test(String(raw.descriptionMarkdown || '')),
     damage: tags.damage,
     saves: tags.saves,
     descriptionMarkdown: String(raw.descriptionMarkdown || ''),
@@ -980,7 +981,7 @@ function emptyState() {
     query: '', deep: false,
     levels: new Set(), schools: new Set(), classes: new Set(),
     damages: new Set(), saves: new Set(),
-    favorites: false, ritual: false, concentration: false, alternative: false, healing: false,
+    favorites: false, ritual: false, concentration: false, alternative: false, healing: false, tempHits: false,
     sources: new Set(), laserAlt: false, laserNew: false,
     ranges: new Set(), castings: new Set(), durations: new Set(), components: new Set()
   };
@@ -1002,7 +1003,7 @@ function activeFilterCount() {
   return state.levels.size + state.schools.size + state.classes.size +
     state.damages.size + state.saves.size + state.sources.size + state.ranges.size + state.castings.size + state.durations.size + state.components.size + (state.favorites ? 1 : 0) +
     (state.ritual ? 1 : 0) + (state.concentration ? 1 : 0) + (state.alternative ? 1 : 0) +
-    (state.laserAlt ? 1 : 0) + (state.laserNew ? 1 : 0) + (state.healing ? 1 : 0);
+    (state.laserAlt ? 1 : 0) + (state.laserNew ? 1 : 0) + (state.healing ? 1 : 0) + (state.tempHits ? 1 : 0);
     
 }
 
@@ -1163,6 +1164,7 @@ function filterSpells() {
     if (state.concentration && !spell.concentration) return false;
     if (state.alternative && !spell.alternative) return false;
     if (state.healing && !spell.healing) return false;
+    if (state.tempHits && !spell.tempHits) return false;
     if (state.laserAlt && !(spell.source === 'Laserllama' && spell.alternative)) return false;
     if (state.laserNew && !(spell.source === 'Laserllama' && !spell.alternative)) return false;
     if (tokens.length === 0) return true;
