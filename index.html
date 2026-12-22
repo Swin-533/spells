@@ -135,6 +135,9 @@
   details.filters > summary::before { content: "▸ "; }
   details.filters[open] > summary::before { content: "▾ "; }
   .filter-group { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-top: 0.65rem; }
+  details.filters > .filter-group { flex-wrap: nowrap; align-items: flex-start; }
+  details.filters > .filter-group > .filter-label { flex: 0 0 6.5rem; padding-top: .3rem; }
+  details.filters > .filter-group > .filter-group { flex: 1 1 auto; min-width: 0; margin-top: 0; }
   .filter-label {
     font-size: 0.82rem;
     font-weight: 600;
@@ -734,7 +737,7 @@ function normalizeSpell(raw) {
     components: String(raw.components || ''),
     duration,
     concentration: /концентрац|concentration/i.test(duration),
-    healing: /(лечен|восстанов|хит-поинт|хиты|hit points|heal)/i.test(String(raw.descriptionMarkdown || '')),
+    healing: /(лечен|восстанов|хит-поинт|хиты|временн(?:ые|ых) хиты|временные хиты|temporary hit points|hit points|heal)/i.test(String(raw.descriptionMarkdown || '')),
     damage: tags.damage,
     saves: tags.saves,
     descriptionMarkdown: String(raw.descriptionMarkdown || ''),
@@ -1023,6 +1026,8 @@ function makeChip(container, label, value, set) {
   container.appendChild(chip);
 }
 
+function rangeValue(v) { return /^на себя(?:\s*\(|\s|$)/i.test(v) ? 'На себя' : v; }
+function castingValue(v) { if (/реакц/i.test(v)) return 'Реакция'; if (/бонусн/i.test(v)) return 'Бонусное действие'; if (/действ/i.test(v)) return 'Действие'; if (/1\s*атак/i.test(v)) return '1 атака'; if (/попадан/i.test(v)) return 'При попадании'; return v; }
 function buildFilters() {
   const levelBox = document.getElementById('levelChips');
   const schoolBox = document.getElementById('schoolChips');
@@ -1045,8 +1050,13 @@ function buildFilters() {
   ['PHB 2014', 'Котёл Таши со всякой всячиной', 'Руководство Занатара обо всём'].forEach(source => makeChip(sourceBox, source, source, state.sources));
   const laser = document.createElement('details'); laser.className = 'laser-source-menu'; laser.innerHTML = '<summary class="chip">Laserllama</summary><div class="filter-group"><button type="button" class="chip" data-laser="all">Все</button><button type="button" class="chip" data-laser="alt">Только ALT</button><button type="button" class="chip" data-laser="new">Только новые</button></div>';
   laser.querySelectorAll('[data-laser]').forEach(b => b.addEventListener('click', () => { state.sources.delete('Laserllama'); state.laserAlt = b.dataset.laser === 'alt'; state.laserNew = b.dataset.laser === 'new'; if (b.dataset.laser !== 'all') state.sources.add('Laserllama'); else { state.laserAlt = false; state.laserNew = false; state.sources.add('Laserllama'); } syncFilterUi(); render(); })); sourceBox.appendChild(laser);
-  const unique = (field) => [...new Set(SPELLS.map(s => s[field]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));
-  unique('range').forEach(v => makeChip(rangeBox, v, v, state.ranges)); unique('castingTime').forEach(v => makeChip(castingBox, v, v, state.castings)); unique('duration').forEach(v => makeChip(durationBox, v, v, state.durations));
+  const rangeSort = v => { const m = v.match(/(\d+)\s*фут/i); return m ? Number(m[1]) : (/касан|на себя/i.test(v) ? 0 : 100000); };
+  const ranges = [...new Set(SPELLS.map(s => rangeValue(s.range)).filter(Boolean))].sort((a,b) => rangeSort(a)-rangeSort(b) || a.localeCompare(b,'ru'));
+  ranges.forEach(v => makeChip(rangeBox, v, v, state.ranges));
+  const castingSort = v => ({'Действие':1,'Бонусное действие':2,'Реакция':3,'1 атака':4,'При попадании':5}[v] || 100 + v.length);
+  const castings = [...new Set(SPELLS.map(s => castingValue(s.castingTime)).filter(Boolean))].sort((a,b) => castingSort(a)-castingSort(b) || a.localeCompare(b,'ru'));
+  castings.forEach(v => makeChip(castingBox, v, v, state.castings));
+  const durations = [...new Set(SPELLS.map(s => s.duration).filter(Boolean))].sort((a,b) => a.localeCompare(b,'ru')); durations.forEach(v => makeChip(durationBox, v, v, state.durations));
   ['В','С','М'].forEach(v => makeChip(componentBox, v, v, state.components));
 }
 
@@ -1142,8 +1152,8 @@ function filterSpells() {
     if (state.damages.size && !spell.damage.some(t => state.damages.has(t))) return false;
     if (state.saves.size && !spell.saves.some(t => state.saves.has(t))) return false;
     if (state.sources.size && !state.sources.has(spell.source)) return false;
-    if (state.ranges.size && !state.ranges.has(spell.range)) return false;
-    if (state.castings.size && !state.castings.has(spell.castingTime)) return false;
+    if (state.ranges.size && !state.ranges.has(rangeValue(spell.range))) return false;
+    if (state.castings.size && !state.castings.has(castingValue(spell.castingTime))) return false;
     if (state.durations.size && !state.durations.has(spell.duration)) return false;
     if (state.components.size && ![...state.components].every(c => spell.components.includes(c))) return false;
     if (state.favorites && !isFav(spell)) return false;
