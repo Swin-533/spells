@@ -1031,7 +1031,7 @@ function buildFilters() {
   classes.forEach(name => makeChip(classBox, name, name, state.classes));
   DAMAGE_TYPES.forEach(type => makeChip(damageBox, type.label, type.id, state.damages));
   SAVE_TYPES.forEach(type => makeChip(saveBox, type.label, type.id, state.saves));
-  [...new Set(SPELLS.map(s => s.source).filter(Boolean))].sort().forEach(source => makeChip(sourceBox, source, source, state.sources));
+  ['PHB 2014', 'Котёл Таши со всякой всячиной', 'Руководство Занатара обо всём', 'Laserllama'].forEach(source => makeChip(sourceBox, source, source, state.sources));
 }
 
 function syncFilterUi() {
