@@ -1028,6 +1028,8 @@ function makeChip(container, label, value, set) {
 
 function rangeValue(v) { return /^на себя(?:\s*\(|\s|$)/i.test(v) ? 'На себя' : v; }
 function castingValue(v) { if (/реакц/i.test(v)) return 'Реакция'; if (/бонусн/i.test(v)) return 'Бонусное действие'; if (/действ/i.test(v)) return 'Действие'; if (/1\s*атак/i.test(v)) return '1 атака'; if (/попадан/i.test(v)) return 'При попадании'; return v; }
+function durationValue(v) { return String(v).replace(/^концентрация\s*,?\s*/i, '').replace(/,?\s*концентрация$/i, '').trim(); }
+function durationSort(v) { const s=String(v).toLowerCase(); const m=s.match(/(\d+)\s*(раунд|минут|час|дн|сут|год)/); if(!m)return 999999; const n=Number(m[1]); const u=m[2]; return n*({раунд:1,минут:10,час:600,дн:14400,сут:14400,год:525600}[u]||1); }
 function buildFilters() {
   const levelBox = document.getElementById('levelChips');
   const schoolBox = document.getElementById('schoolChips');
@@ -1056,7 +1058,7 @@ function buildFilters() {
   const castingSort = v => ({'Действие':1,'Бонусное действие':2,'Реакция':3,'1 атака':4,'При попадании':5}[v] || 100 + v.length);
   const castings = [...new Set(SPELLS.map(s => castingValue(s.castingTime)).filter(Boolean))].sort((a,b) => castingSort(a)-castingSort(b) || a.localeCompare(b,'ru'));
   castings.forEach(v => makeChip(castingBox, v, v, state.castings));
-  const durations = [...new Set(SPELLS.map(s => s.duration).filter(Boolean))].sort((a,b) => a.localeCompare(b,'ru')); durations.forEach(v => makeChip(durationBox, v, v, state.durations));
+  const durations = [...new Set(SPELLS.map(s => durationValue(s.duration)).filter(Boolean))].sort((a,b) => durationSort(a)-durationSort(b) || a.localeCompare(b,'ru')); durations.forEach(v => makeChip(durationBox, v, v, state.durations));
   ['В','С','М'].forEach(v => makeChip(componentBox, v, v, state.components));
 }
 
@@ -1154,7 +1156,7 @@ function filterSpells() {
     if (state.sources.size && !state.sources.has(spell.source)) return false;
     if (state.ranges.size && !state.ranges.has(rangeValue(spell.range))) return false;
     if (state.castings.size && !state.castings.has(castingValue(spell.castingTime))) return false;
-    if (state.durations.size && !state.durations.has(spell.duration)) return false;
+    if (state.durations.size && !state.durations.has(durationValue(spell.duration))) return false;
     if (state.components.size && ![...state.components].every(c => spell.components.includes(c))) return false;
     if (state.favorites && !isFav(spell)) return false;
     if (state.ritual && !spell.ritual) return false;
