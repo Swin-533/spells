@@ -1663,6 +1663,7 @@
     "sourceUrl": "https://5e14.dnd.su/spells/462-cause-fear/",
     "ritual": false,
     "classes": [
+      "Бард",
       "Волшебник",
       "Колдун",
       "Сосуд",
@@ -1859,7 +1860,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/379-earth-tremor/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Друид",
       "Магус",
@@ -1891,7 +1891,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/72-animal-friendship/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Друид",
       "Следопыт",
       "Шаман"
@@ -2331,7 +2330,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/182-illusory-script/",
     "ritual": true,
     "classes": [
-      "Бард",
       "Волшебник",
       "Колдун"
     ],
@@ -2357,7 +2355,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/184-unseen-servant/",
     "ritual": true,
     "classes": [
-      "Бард",
       "Волшебник",
       "Колдун",
       "Магус",
@@ -3048,7 +3045,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/292-speak-with-animals/",
     "ritual": true,
     "classes": [
-      "Бард",
       "Друид",
       "Следопыт"
     ],
@@ -4165,7 +4161,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/381-warding-wind/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Друид",
       "Чародей",
@@ -4619,7 +4614,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/190-cloud-of-daggers/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Колдун",
       "Магус",
@@ -4986,9 +4980,7 @@
     "source": "PHB 2014",
     "sourceUrl": "https://5e14.dnd.su/spells/242-locate-animals-or-plants/",
     "ritual": true,
-    "classes": [
-      "Бард"
-    ],
+    "classes": [],
     "castingTime": "1 действие",
     "range": "На себя",
     "components": "В, С, М (кусочек меха ищейки)",
@@ -5154,7 +5146,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/259-animal-messenger/",
     "ritual": true,
     "classes": [
-      "Бард",
       "Друид",
       "Следопыт"
     ],
@@ -5385,7 +5376,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/298-heat-metal/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Друид",
       "Изобретатель",
       "Шаман"
@@ -5416,7 +5406,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/303-enthrall/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Колдун",
       "Сосуд"
     ],
@@ -6192,7 +6181,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/472-catnap/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Чародей"
     ],
     "castingTime": "1 действие",
@@ -6359,7 +6347,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/113-stinking-cloud/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Чародей",
       "Шаман"
@@ -6478,7 +6465,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/3049-intellect-fortress/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Изобретатель",
       "Колдун",
@@ -6957,7 +6943,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/219-glyph-of-warding/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Жрец",
       "Изобретатель"
@@ -7454,7 +7439,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/280-feign-death/",
     "ritual": true,
     "classes": [
-      "Бард",
       "Волшебник",
       "Друид",
       "Жрец",
@@ -7607,7 +7591,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/294-speak-with-plants/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Друид",
       "Следопыт"
     ],
@@ -7668,7 +7651,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/304-plant-growth/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Друид",
       "Следопыт",
       "Шаман"
@@ -7873,6 +7855,7 @@
     "sourceUrl": "https://5e14.dnd.su/spells/100-haste/",
     "ritual": false,
     "classes": [
+      "Бард",
       "Волшебник",
       "Изобретатель",
       "Магус",
@@ -8413,6 +8396,7 @@
     "sourceUrl": "https://5e14.dnd.su/spells/116-banishment/",
     "ritual": false,
     "classes": [
+      "Бард",
       "Волшебник",
       "Жрец",
       "Колдун",
@@ -9757,7 +9741,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/137-teleportation-circle/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Колдун",
       "Магус",
@@ -9785,7 +9768,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/160-rarys-telepathic-bond/",
     "ritual": true,
     "classes": [
-      "Бард",
       "Волшебник",
       "Магус"
     ],
@@ -9842,7 +9824,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/176-scrying/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Друид",
       "Жрец",
@@ -10076,7 +10057,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/208-raise-dead/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Жрец",
       "Паладин"
     ],
@@ -10102,7 +10082,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/231-planar-binding/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Друид",
       "Жрец",
@@ -10340,7 +10319,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/282-awaken/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Друид",
       "Изобретатель",
       "Следопыт",
@@ -10646,7 +10624,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/491-synaptic-static/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Колдун",
       "Чародей"
@@ -11058,7 +11035,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/82-programmed-illusion/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник"
     ],
     "castingTime": "1 действие",
@@ -11110,7 +11086,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/126-true-seeing/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Жрец",
       "Колдун",
@@ -11336,7 +11311,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/169-mass-suggestion/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Колдун",
       "Чародей"
@@ -11389,7 +11363,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/230-heroes-feast/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Друид",
       "Жрец"
     ],
@@ -11468,7 +11441,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/245-find-the-path/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Жрец"
     ],
     "castingTime": "1 минута",
@@ -11674,7 +11646,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/297-eyebite/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Колдун",
       "Чародей"
@@ -11915,7 +11886,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/341-guards-and-wards/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник"
     ],
     "castingTime": "10 минут",
@@ -12046,7 +12016,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/16-mordenkainens-magnificent-mansion/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник"
     ],
     "castingTime": "1 минута",
@@ -12075,7 +12044,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/33-resurrection/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Жрец"
     ],
     "castingTime": "1 час",
@@ -12129,7 +12097,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/114-symbol/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Друид",
       "Жрец"
@@ -12332,7 +12299,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/283-project-image/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник"
     ],
     "castingTime": "1 действие",
@@ -12357,7 +12323,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/291-prismatic-spray/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Чародей"
     ],
@@ -12393,7 +12358,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/302-regenerate/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Друид",
       "Жрец"
     ],
@@ -12503,7 +12467,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/3054-dream-of-the-blue-veil/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Колдун"
     ],
     "castingTime": "10 минут",
@@ -12528,7 +12491,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/343-mirage-arcane/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Друид"
     ],
@@ -12554,7 +12516,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/367-teleport/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Чародей"
     ],
@@ -12665,7 +12626,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/64-etherealness/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Жрец",
       "Колдун",
@@ -12966,7 +12926,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/179-glibness/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Колдун"
     ],
     "castingTime": "1 действие",
@@ -13072,7 +13031,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/317-feeblemind/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Друид",
       "Колдун"
@@ -13103,7 +13061,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/321-power-word-stun/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Колдун",
       "Чародей"
@@ -13132,7 +13089,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/328-mind-blank/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник"
     ],
     "castingTime": "1 действие",
@@ -13513,7 +13469,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/507-mass-polymorph/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Чародей"
     ],
     "castingTime": "1 действие",
@@ -13592,7 +13547,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/264-foresight/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Друид",
       "Колдун"
@@ -13619,7 +13573,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/509-psychic-scream/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Колдун",
       "Чародей"
@@ -13650,7 +13603,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/290-prismatic-wall/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник"
     ],
     "castingTime": "1 действие",
@@ -13685,7 +13637,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/320-power-word-heal/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Жрец"
     ],
     "castingTime": "1 действие",
@@ -13710,7 +13661,6 @@
     "sourceUrl": "https://5e14.dnd.su/spells/322-power-word-kill/",
     "ritual": false,
     "classes": [
-      "Бард",
       "Волшебник",
       "Колдун",
       "Чародей"

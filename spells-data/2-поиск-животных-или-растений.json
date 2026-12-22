@@ -6,9 +6,7 @@
   "source": "PHB 2014",
   "sourceUrl": "https://5e14.dnd.su/spells/242-locate-animals-or-plants/",
   "ritual": true,
-  "classes": [
-    "Бард"
-  ],
+  "classes": [],
   "castingTime": "1 действие",
   "range": "На себя",
   "components": "В, С, М (кусочек меха ищейки)",
