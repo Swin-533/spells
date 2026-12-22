@@ -6,9 +6,7 @@
   "source": "TCE",
   "sourceUrl": "https://5e14.dnd.su/spells/3048-blade-of-disaster/",
   "ritual": false,
-  "classes": [
-    "Колдун"
-  ],
+  "classes": [],
   "castingTime": "1 бонусное действие",
   "range": "60 футов",
   "components": "В, С",

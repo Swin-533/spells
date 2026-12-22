@@ -25,5 +25,8 @@
     "Forcecage"
   ],
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Колдун — Мистический арканум (7-й круг)"
+  ]
 }

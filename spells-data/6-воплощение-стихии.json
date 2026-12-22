@@ -29,5 +29,8 @@
     "Investiture of flame"
   ],
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Колдун — Мистический арканум (6-й круг)"
+  ]
 }

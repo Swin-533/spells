@@ -749,6 +749,7 @@ function normalizeSpell(raw) {
     aliases: Array.isArray(raw.aliases) ? raw.aliases.map(String) : [],
     sourceUrl: /^https:\/\/(?:5e14\.)?dnd\.su\/spells\/[^\s]+$/i.test(raw.sourceUrl || '') ? raw.sourceUrl : '',
     classes: Array.isArray(raw.classes) ? raw.classes.map(String) : [],
+    specialAccess: Array.isArray(raw.specialAccess) ? raw.specialAccess.map(String) : [],
     castingTime: String(raw.castingTime || ''),
     range: String(raw.range || ''),
     components: String(raw.components || ''),
@@ -989,7 +990,7 @@ function getSearchIndex(spell) {
   if (!idx) {
     idx = {
       names: words([spell.nameRu, spell.nameEn, ...spell.aliases].join(' ')),
-      extra: words(spell.descriptionMarkdown + ' ' + spell.components + ' ' + spell.classes.join(' ') + ' ' + spell.school)
+      extra: words(spell.descriptionMarkdown + ' ' + spell.components + ' ' + spell.classes.join(' ') + ' ' + spell.specialAccess.join(' ') + ' ' + spell.school)
     };
     searchCache.set(spell, idx);
   }
@@ -1287,6 +1288,7 @@ function spellCardHtml(spell, { back = false } = {}) {
         ${statHtml('Длительность', spell.duration)}
         ${statHtml('Компоненты', spell.components, true)}
         ${statHtml('Классы', spell.classes.join(', '), true)}
+        ${statHtml('Особый доступ', spell.specialAccess.join('; '), true)}
       </dl>
       <div class="spell-body">${renderMarkdown(spell.descriptionMarkdown)}</div>
       ${spell.originBooks.length ? `<div class="spell-meta">Исходные книги: ${escapeHtml(spell.originBooks.join(', '))}</div>` : ''}
@@ -1417,6 +1419,7 @@ function spellToMarkdown(spell) {
     line('Компоненты', spell.components),
     line('Длительность', spell.duration),
     line('Классы', spell.classes.join(', ')),
+    line('Особый доступ', spell.specialAccess.join('; ')),
     line('Источник', spell.source),
     '',
     spell.descriptionMarkdown.trim(),
@@ -1432,7 +1435,7 @@ function spellToHtml(spell) {
   return `<p><b>${escapeHtml(spell.nameRu)}</b>${spell.nameEn ? ` <i>[${escapeHtml(spell.nameEn)}]</i>` : ''}<br>` +
     `<i>${levelLabel(spell.level)}${spell.school ? ', ' + escapeHtml(spell.school) : ''}${spell.ritual ? ' (ритуал)' : ''}</i></p>` +
     `<p>${line('Время накладывания', spell.castingTime)}${line('Дистанция', spell.range)}${line('Компоненты', spell.components)}` +
-    `${line('Длительность', spell.duration)}${line('Классы', spell.classes.join(', '))}${line('Источник', spell.source)}</p>` + body +
+    `${line('Длительность', spell.duration)}${line('Классы', spell.classes.join(', '))}${line('Особый доступ', spell.specialAccess.join('; '))}${line('Источник', spell.source)}</p>` + body +
     (spell.sourceUrl ? `<p><a href="${escapeHtml(spell.sourceUrl)}">Описание на dnd.su (2014)</a></p>` : '');
 }
 

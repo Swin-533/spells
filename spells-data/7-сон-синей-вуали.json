@@ -6,9 +6,7 @@
   "source": "TCE",
   "sourceUrl": "https://5e14.dnd.su/spells/3054-dream-of-the-blue-veil/",
   "ritual": false,
-  "classes": [
-    "Колдун"
-  ],
+  "classes": [],
   "castingTime": "10 минут",
   "range": "20 футов",
   "components": "В, С, М (магический предмет или согласное существо из мира назначения)",

@@ -24,5 +24,8 @@
     "True polymorph"
   ],
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Колдун — Мистический арканум (9-й круг)"
+  ]
 }

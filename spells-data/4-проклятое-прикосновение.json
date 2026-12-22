@@ -12,7 +12,8 @@
     "Жрец",
     "Колдун",
     "Магус",
-    "Чародей"
+    "Чародей",
+    "Шаман"
   ],
   "castingTime": "1 действие",
   "range": "Касание",
@@ -28,5 +29,8 @@
     "Flesh to stone"
   ],
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Шаман — Древний дух Смерти (6-й круг)"
+  ]
 }
