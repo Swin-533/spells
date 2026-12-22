@@ -745,13 +745,20 @@ function normalizeSpell(raw) {
 }
 
 async function loadSpells() {
-  const manifestResponse = await fetch('spells-manifest.json', { cache: 'no-cache' });
-  if (!manifestResponse.ok) throw new Error(`HTTP ${manifestResponse.status}`);
-  const files = await manifestResponse.json();
-  const responses = await Promise.all(files.map(file => fetch(file, { cache: 'no-cache' })));
-  const failed = responses.find(response => !response.ok);
-  if (failed) throw new Error(`HTTP ${failed.status}`);
-  const data = await Promise.all(responses.map(response => response.json()));
+  let data;
+  try {
+    const manifestResponse = await fetch('spells-manifest.json', { cache: 'no-cache' });
+    if (!manifestResponse.ok) throw new Error(`HTTP ${manifestResponse.status}`);
+    const files = await manifestResponse.json();
+    const responses = await Promise.all(files.map(file => fetch(encodeURI(file), { cache: 'no-cache' })));
+    const failed = responses.find(response => !response.ok);
+    if (failed) throw new Error(`HTTP ${failed.status}`);
+    data = await Promise.all(responses.map(response => response.json()));
+  } catch (splitError) {
+    const aggregate = await fetch('spells.json', { cache: 'no-cache' });
+    if (!aggregate.ok) throw splitError;
+    data = await aggregate.json();
+  }
   SPELLS = data.filter(item => item && item.nameRu).map(normalizeSpell);
 }
 
