@@ -1028,7 +1028,7 @@ function makeChip(container, label, value, set) {
 
 function rangeValue(v) { return /^на себя(?:\s*\(|\s|$)/i.test(v) ? 'На себя' : v; }
 function castingValue(v) { if (/реакц/i.test(v)) return 'Реакция'; if (/бонусн/i.test(v)) return 'Бонусное действие'; if (/действ/i.test(v)) return 'Действие'; if (/1\s*атак/i.test(v)) return '1 атака'; if (/попадан/i.test(v)) return 'При попадании'; return v; }
-function durationValue(v) { return String(v).replace(/^концентрация\s*,?\s*/i, '').replace(/,?\s*концентрация$/i, '').trim(); }
+function durationValue(v) { return String(v).replace(/^концентрация\s*,?\s*/i, '').replace(/,?\s*концентрация$/i, '').replace(/^до\s+/i, '').trim(); }
 function durationSort(v) { const s=String(v).toLowerCase(); const m=s.match(/(\d+)\s*(раунд|минут|час|дн|сут|год)/); if(!m)return 999999; const n=Number(m[1]); const u=m[2]; return n*({раунд:1,минут:10,час:600,дн:14400,сут:14400,год:525600}[u]||1); }
 function buildFilters() {
   const levelBox = document.getElementById('levelChips');
