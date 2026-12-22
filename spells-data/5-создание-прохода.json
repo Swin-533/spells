@@ -7,7 +7,9 @@
   "sourceUrl": "https://5e14.dnd.su/spells/327-passwall/",
   "ritual": false,
   "classes": [
-    "Волшебник"
+    "Волшебник",
+    "Изобретатель",
+    "Магус"
   ],
   "castingTime": "1 действие",
   "range": "30 футов",

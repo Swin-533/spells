@@ -7,7 +7,8 @@
   "ritual": true,
   "alternative": true,
   "classes": [
-    "Волшебник"
+    "Волшебник",
+    "Шаман"
   ],
   "castingTime": "1 час",
   "range": "10 футов",

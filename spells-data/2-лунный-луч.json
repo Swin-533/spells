@@ -7,7 +7,8 @@
   "sourceUrl": "https://5e14.dnd.su/spells/146-moonbeam/",
   "ritual": false,
   "classes": [
-    "Друид"
+    "Друид",
+    "Шаман"
   ],
   "castingTime": "1 действие",
   "range": "120 футов",

@@ -6,9 +6,7 @@
   "source": "XGE",
   "sourceUrl": "https://5e14.dnd.su/spells/387-bones-of-the-earth/",
   "ritual": false,
-  "classes": [
-    "Друид"
-  ],
+  "classes": [],
   "castingTime": "1 действие",
   "range": "120 футов",
   "components": "В, С",

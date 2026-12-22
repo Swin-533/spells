@@ -7,9 +7,7 @@
   "sourceUrl": "https://5e14.dnd.su/spells/242-locate-animals-or-plants/",
   "ritual": true,
   "classes": [
-    "Бард",
-    "Друид",
-    "Следопыт"
+    "Бард"
   ],
   "castingTime": "1 действие",
   "range": "На себя",

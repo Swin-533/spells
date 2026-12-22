@@ -7,9 +7,9 @@
   "sourceUrl": "https://5e14.dnd.su/spells/457-toll-the-dead/",
   "ritual": false,
   "classes": [
-    "Волшебник",
     "Жрец",
-    "Колдун"
+    "Колдун",
+    "Шаман"
   ],
   "castingTime": "1 действие",
   "range": "60 футов",

@@ -7,7 +7,8 @@
   "sourceUrl": "https://5e14.dnd.su/spells/310-hallow/",
   "ritual": false,
   "classes": [
-    "Жрец"
+    "Жрец",
+    "Колдун"
   ],
   "castingTime": "24 часа",
   "range": "Касание",

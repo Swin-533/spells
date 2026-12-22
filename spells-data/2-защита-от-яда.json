@@ -7,11 +7,10 @@
   "sourceUrl": "https://5e14.dnd.su/spells/108-protection-from-poison/",
   "ritual": false,
   "classes": [
-    "Друид",
     "Жрец",
-    "Изобретатель",
     "Паладин",
-    "Следопыт"
+    "Следопыт",
+    "Шаман"
   ],
   "castingTime": "1 действие",
   "range": "Касание",

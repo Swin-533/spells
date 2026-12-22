@@ -6,9 +6,7 @@
   "source": "PHB 2014",
   "sourceUrl": "https://5e14.dnd.su/spells/336-produce-flame/",
   "ritual": false,
-  "classes": [
-    "Друид"
-  ],
+  "classes": [],
   "castingTime": "1 действие",
   "range": "На себя",
   "components": "В, С",

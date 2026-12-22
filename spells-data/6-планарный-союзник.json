@@ -6,9 +6,7 @@
   "source": "PHB 2014",
   "sourceUrl": "https://5e14.dnd.su/spells/232-planar-ally/",
   "ritual": false,
-  "classes": [
-    "Жрец"
-  ],
+  "classes": [],
   "castingTime": "10 минут",
   "range": "60 футов",
   "components": "В, С",

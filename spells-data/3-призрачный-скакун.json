@@ -7,7 +7,8 @@
   "sourceUrl": "https://5e14.dnd.su/spells/279-phantom-steed/",
   "ritual": true,
   "classes": [
-    "Волшебник"
+    "Волшебник",
+    "Шаман"
   ],
   "castingTime": "1 минута",
   "range": "30 футов",

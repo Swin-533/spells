@@ -7,7 +7,10 @@
   "sourceUrl": "https://5e14.dnd.su/spells/399-wall-of-sand/",
   "ritual": false,
   "classes": [
-    "Волшебник"
+    "Волшебник",
+    "Магус",
+    "Чародей",
+    "Шаман"
   ],
   "castingTime": "1 действие",
   "range": "90 футов",

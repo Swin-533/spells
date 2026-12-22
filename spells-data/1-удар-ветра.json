@@ -7,6 +7,7 @@
   "sourceUrl": "https://5e14.dnd.su/spells/466-zephyr-strike/",
   "ritual": false,
   "classes": [
+    "Магус",
     "Следопыт"
   ],
   "castingTime": "1 бонусное действие",

@@ -529,6 +529,7 @@
           <button type="button" class="chip" data-laser="all">Все</button>
           <button type="button" class="chip" data-laser="alt">Только ALT</button>
           <button type="button" class="chip" data-laser="new">Только новые</button>
+          <button type="button" class="chip" data-laser="without">Без</button>
         </span>
       </div>
       <div class="filter-group"><span class="filter-label">Уровень:</span><span id="levelChips" class="filter-group" style="margin:0"></span></div>
@@ -1226,7 +1227,8 @@ function filterSpells() {
     if (state.saves.size && !spell.saves.some(t => state.saves.has(t))) return false;
     if (state.sources.size && !state.sources.has(spell.source) &&
         !spell.originBooks.some(book => state.sources.has(book))) return false;
-    if (state.laserMode && spell.source !== 'Laserllama') return false;
+    if (state.laserMode === 'without' && spell.source === 'Laserllama') return false;
+    if (state.laserMode && state.laserMode !== 'without' && spell.source !== 'Laserllama') return false;
     if (state.laserMode === 'alt' && !spell.alternative) return false;
     if (state.laserMode === 'new' && spell.alternative) return false;
     if (state.ranges.size && !state.ranges.has(rangeValue(spell.range))) return false;

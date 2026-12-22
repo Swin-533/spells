@@ -7,7 +7,11 @@
   "sourceUrl": "https://5e14.dnd.su/spells/177-inflict-wounds/",
   "ritual": false,
   "classes": [
-    "Жрец"
+    "Волшебник",
+    "Жрец",
+    "Колдун",
+    "Сосуд",
+    "Шаман"
   ],
   "castingTime": "1 действие",
   "range": "Касание",

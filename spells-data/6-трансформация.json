@@ -6,9 +6,7 @@
   "source": "XGE",
   "sourceUrl": "https://5e14.dnd.su/spells/500-tensers-transformation/",
   "ritual": false,
-  "classes": [
-    "Волшебник"
-  ],
+  "classes": [],
   "castingTime": "1 действие",
   "range": "На себя",
   "components": "В, С, М (несколько волосков быка)",

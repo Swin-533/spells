@@ -7,7 +7,8 @@
   "sourceUrl": "https://5e14.dnd.su/spells/272-call-lightning/",
   "ritual": false,
   "classes": [
-    "Друид"
+    "Друид",
+    "Чародей"
   ],
   "castingTime": "1 действие",
   "range": "120 футов",

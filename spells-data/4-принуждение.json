@@ -7,7 +7,8 @@
   "sourceUrl": "https://5e14.dnd.su/spells/278-compulsion/",
   "ritual": false,
   "classes": [
-    "Бард"
+    "Бард",
+    "Колдун"
   ],
   "castingTime": "1 действие",
   "range": "30 футов",

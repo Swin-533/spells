@@ -7,10 +7,9 @@
   "sourceUrl": "https://5e14.dnd.su/spells/3051-spirit-shroud/",
   "ritual": false,
   "classes": [
-    "Волшебник",
-    "Жрец",
     "Колдун",
-    "Паладин"
+    "Паладин",
+    "Сосуд"
   ],
   "castingTime": "1 бонусное действие",
   "range": "На себя",

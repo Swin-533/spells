@@ -7,7 +7,8 @@
   "sourceUrl": "https://5e14.dnd.su/spells/478-shadow-of-moil/",
   "ritual": false,
   "classes": [
-    "Колдун"
+    "Колдун",
+    "Сосуд"
   ],
   "castingTime": "1 действие",
   "range": "На себя",

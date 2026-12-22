@@ -6,10 +6,7 @@
   "source": "PHB 2014",
   "sourceUrl": "https://5e14.dnd.su/spells/48-flame-blade/",
   "ritual": false,
-  "classes": [
-    "Друид",
-    "Чародей"
-  ],
+  "classes": [],
   "castingTime": "1 бонусное действие",
   "range": "На себя",
   "components": "В, С, М (лист сумаха)",

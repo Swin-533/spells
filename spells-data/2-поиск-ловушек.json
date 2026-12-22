@@ -6,11 +6,7 @@
   "source": "PHB 2014",
   "sourceUrl": "https://5e14.dnd.su/spells/243-find-traps/",
   "ritual": false,
-  "classes": [
-    "Друид",
-    "Жрец",
-    "Следопыт"
-  ],
+  "classes": [],
   "castingTime": "1 действие",
   "range": "120 футов",
   "components": "В, С",

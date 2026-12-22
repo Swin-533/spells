@@ -7,8 +7,7 @@
   "ritual": false,
   "alternative": false,
   "classes": [
-    "Магус",
-    "Паладин"
+    "Магус"
   ],
   "castingTime": "1 атака",
   "range": "Касание",

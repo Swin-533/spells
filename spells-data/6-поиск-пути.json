@@ -8,7 +8,6 @@
   "ritual": false,
   "classes": [
     "Бард",
-    "Друид",
     "Жрец"
   ],
   "castingTime": "1 минута",

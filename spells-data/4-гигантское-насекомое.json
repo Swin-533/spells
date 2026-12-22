@@ -7,7 +7,9 @@
   "sourceUrl": "https://5e14.dnd.su/spells/43-giant-insect/",
   "ritual": false,
   "classes": [
-    "Друид"
+    "Друид",
+    "Колдун",
+    "Шаман"
   ],
   "castingTime": "1 действие",
   "range": "30 футов",

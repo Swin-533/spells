@@ -7,7 +7,9 @@
   "sourceUrl": "https://5e14.dnd.su/spells/159-melfs-acid-arrow/",
   "ritual": false,
   "classes": [
-    "Волшебник"
+    "Волшебник",
+    "Магус",
+    "Чародей"
   ],
   "castingTime": "1 действие",
   "range": "90 футов",

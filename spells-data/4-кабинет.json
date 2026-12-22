@@ -7,8 +7,7 @@
   "sourceUrl": "https://5e14.dnd.su/spells/128-mordenkainens-private-sanctum/",
   "ritual": false,
   "classes": [
-    "Волшебник",
-    "Изобретатель"
+    "Волшебник"
   ],
   "castingTime": "10 минут",
   "range": "120 футов",

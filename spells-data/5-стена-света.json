@@ -7,8 +7,11 @@
   "sourceUrl": "https://5e14.dnd.su/spells/492-wall-of-light/",
   "ritual": false,
   "classes": [
-    "Волшебник",
+    "Жрец",
+    "Изобретатель",
     "Колдун",
+    "Магус",
+    "Сосуд",
     "Чародей"
   ],
   "castingTime": "1 действие",

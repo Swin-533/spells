@@ -7,7 +7,9 @@
   "sourceUrl": "https://5e14.dnd.su/spells/59-armor-of-agathys/",
   "ritual": false,
   "classes": [
-    "Колдун"
+    "Колдун",
+    "Магус",
+    "Сосуд"
   ],
   "castingTime": "1 действие",
   "range": "На себя",

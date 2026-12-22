@@ -7,7 +7,9 @@
   "sourceUrl": "https://5e14.dnd.su/spells/188-nystuls-magic-aura/",
   "ritual": false,
   "classes": [
-    "Волшебник"
+    "Волшебник",
+    "Магус",
+    "Сосуд"
   ],
   "castingTime": "1 действие",
   "range": "Касание",

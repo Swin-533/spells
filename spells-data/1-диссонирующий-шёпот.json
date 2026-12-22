@@ -7,7 +7,10 @@
   "sourceUrl": "https://5e14.dnd.su/spells/56-dissonant-whispers/",
   "ritual": false,
   "classes": [
-    "Бард"
+    "Бард",
+    "Колдун",
+    "Сосуд",
+    "Шаман"
   ],
   "castingTime": "1 действие",
   "range": "60 футов",
