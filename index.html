@@ -515,6 +515,7 @@
       <input type="checkbox" id="deepSearch"> Искать также в описании и компонентах
     </label>
 
+    <button type="button" class="chip" id="favChip" data-flag="favorites">Избранное</button>
     <details class="filters" id="filtersBox">
       <summary id="filtersSummary">Фильтры</summary>
       <div class="filter-group"><span class="filter-label">Уровень:</span><span id="levelChips" class="filter-group" style="margin:0"></span></div>
@@ -522,13 +523,9 @@
       <div class="filter-group"><span class="filter-label">Классы:</span><span id="classChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Тип урона:</span><span id="damageChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Спасбросок:</span><span id="saveChips" class="filter-group" style="margin:0"></span></div>
-      <div class="filter-group">
-        <span class="filter-label">Особенности:</span>
-        <button type="button" class="chip" data-flag="favorites" id="favChip">Только избранное</button>
-        <button type="button" class="chip" data-flag="ritual">Ритуал</button>
-        <button type="button" class="chip" data-flag="concentration">Концентрация</button>
-        <button type="button" class="chip" data-flag="alternative">Альтернативные</button>
-      </div>
+      <div class="filter-group"><span class="filter-label">Ритуал:</span><button type="button" class="chip" data-bool="ritual" data-value="true">Да</button><button type="button" class="chip" data-bool="ritual" data-value="false">Нет</button></div>
+      <div class="filter-group"><span class="filter-label">Концентрация:</span><button type="button" class="chip" data-bool="concentration" data-value="true">Да</button><button type="button" class="chip" data-bool="concentration" data-value="false">Нет</button></div>
+      <div class="filter-group"><span class="filter-label">Альтернативные:</span><button type="button" class="chip" data-flag="alternative">Да</button></div>
       <div class="filter-group"><span class="filter-label">Книга:</span><span id="sourceChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Лечение:</span><button type="button" class="chip" data-flag="healing">Лечение</button><button type="button" class="chip" data-flag="tempHits">Временные хиты</button></div>
       <div class="filter-group"><span class="filter-label">Дистанция:</span><span id="rangeChips" class="filter-group" style="margin:0"></span></div>
@@ -1317,6 +1314,7 @@ document.querySelectorAll('.chip[data-view]').forEach(chip => {
     render();
   });
 });
+document.querySelectorAll('.chip[data-bool]').forEach(chip => chip.addEventListener('click', () => { const key=chip.dataset.bool, value=chip.dataset.value === 'true'; state[key]=value; document.querySelectorAll(`.chip[data-bool="${key}"]`).forEach(c=>c.classList.toggle('active', c.dataset.value === String(value))); updateFiltersSummary(); render(); }));
 const toggleFiltersBtn = document.getElementById('toggleFiltersBtn');
 toggleFiltersBtn.addEventListener('click', () => { const hidden = document.getElementById('filtersBox').hidden = !document.getElementById('filtersBox').hidden; toggleFiltersBtn.textContent = hidden ? 'Показать фильтры' : 'Скрыть фильтры'; });
 
