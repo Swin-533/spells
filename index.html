@@ -123,22 +123,11 @@
     color: var(--text-muted);
     cursor: pointer;
   }
-  details.filters > summary {
-    cursor: pointer;
-    font-weight: 600;
-    font-size: 0.9rem;
-    color: var(--accent);
-    list-style: none;
-    padding: 0.15rem 0;
-  }
-  details.filters > summary::-webkit-details-marker { display: none; }
-  details.filters > summary::before { content: "▸ "; }
-  details.filters[open] > summary::before { content: "▾ "; }
   .filter-group { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-top: 0.65rem; }
-  details.filters > .filter-group { flex-wrap: nowrap; align-items: flex-start; }
-  details.filters > .filter-group > .filter-label { flex: 0 0 6.5rem; padding-top: .3rem; }
+  .filters > .filter-group { flex-wrap: nowrap; align-items: flex-start; }
+  .filters > .filter-group > .filter-label { flex: 0 0 6.5rem; padding-top: .3rem; }
   .quick-books { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; margin:.6rem 0 .2rem; }
-  details.filters > .filter-group > .filter-group { flex: 1 1 auto; min-width: 0; margin-top: 0; }
+  .filters > .filter-group > .filter-group { flex: 1 1 auto; min-width: 0; margin-top: 0; }
   .filter-label {
     font-size: 0.82rem;
     font-weight: 600;
@@ -520,8 +509,7 @@
     </label>
 
     <button type="button" class="chip" id="favChip" data-flag="favorites">Избранное</button>
-    <details class="filters" id="filtersBox">
-      <summary id="filtersSummary">Фильтры</summary>
+    <div class="filters" id="filtersBox">
       <div class="filter-group"><span class="filter-label">Книга:</span><span id="sourceChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group">
         <span class="filter-label">Laserllama:</span>
@@ -544,13 +532,13 @@
       <div class="filter-group"><span class="filter-label">Время:</span><span id="castingChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Длительность:</span><span id="durationChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Компоненты:</span><span id="componentChips" class="filter-group" style="margin:0"></span></div>
-    </details>
+    </div>
 
     <div class="controls-actions">
       <span class="filter-label" style="min-width:auto;align-self:center">Вид:</span>
       <button type="button" class="chip active" data-view="cards">Карточки</button>
       <button type="button" class="chip" data-view="list">Список</button>
-      <button type="button" class="btn" id="toggleFiltersBtn">Скрыть фильтры</button>
+      <button type="button" class="btn" id="toggleFiltersBtn" aria-controls="filtersBox" aria-expanded="true">Скрыть фильтры</button>
       <button type="button" class="btn" id="addSpellBtn" style="margin-left:auto">＋ Предложить заклинание</button>
     </div>
   </section>
@@ -1030,7 +1018,10 @@ function activeFilterCount() {
 
 function updateFiltersSummary() {
   const count = activeFilterCount();
-  document.getElementById('filtersSummary').textContent = count ? `Фильтры (${count})` : 'Фильтры';
+  const hidden = document.getElementById('filtersBox').hidden;
+  const button = document.getElementById('toggleFiltersBtn');
+  button.textContent = `${hidden ? 'Показать фильтры' : 'Скрыть фильтры'}${count ? ` (${count})` : ''}`;
+  button.setAttribute('aria-expanded', String(!hidden));
 }
 
 function makeChip(container, label, value, set) {
@@ -1405,7 +1396,7 @@ document.querySelectorAll('.chip[data-bool]').forEach(chip => chip.addEventListe
   render();
 }));
 const toggleFiltersBtn = document.getElementById('toggleFiltersBtn');
-toggleFiltersBtn.addEventListener('click', () => { const hidden = document.getElementById('filtersBox').hidden = !document.getElementById('filtersBox').hidden; toggleFiltersBtn.textContent = hidden ? 'Показать фильтры' : 'Скрыть фильтры'; });
+toggleFiltersBtn.addEventListener('click', () => { const filters = document.getElementById('filtersBox'); filters.hidden = !filters.hidden; updateFiltersSummary(); });
 
 // ---------- Копирование с оформлением ----------
 function spellToMarkdown(spell) {
@@ -1738,7 +1729,8 @@ window.addEventListener('resize', updateHeaderOffset);
 window.addEventListener('load', updateHeaderOffset);
 
 // На узком экране фильтры свёрнуты, на широком раскрыты
-document.getElementById('filtersBox').open = window.innerWidth > 700;
+document.getElementById('filtersBox').hidden = window.innerWidth <= 700;
+updateFiltersSummary();
 
 applyViewUi();
 cardsGrid.innerHTML = '<div class="empty-state">Загрузка заклинаний…</div>';
