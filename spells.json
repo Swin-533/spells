@@ -7558,7 +7558,7 @@
     "nameRu": "Разговор с мёртвыми",
     "nameEn": "Speak with Dead",
     "level": 3,
-    "school": "Некромантия",
+    "school": "Прорицание",
     "ritual": true,
     "alternative": true,
     "classes": [
@@ -13306,7 +13306,7 @@
     "nameRu": "Исполнение желаний",
     "nameEn": "Wish",
     "level": 9,
-    "school": "Вызов",
+    "school": null,
     "source": "PHB 2014",
     "sourceUrl": "https://5e14.dnd.su/spells/124-wish/",
     "ritual": false,
