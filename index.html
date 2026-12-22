@@ -137,6 +137,7 @@
   .filter-group { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-top: 0.65rem; }
   details.filters > .filter-group { flex-wrap: nowrap; align-items: flex-start; }
   details.filters > .filter-group > .filter-label { flex: 0 0 6.5rem; padding-top: .3rem; }
+  .quick-books { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; margin:.6rem 0 .2rem; }
   details.filters > .filter-group > .filter-group { flex: 1 1 auto; min-width: 0; margin-top: 0; }
   .filter-label {
     font-size: 0.82rem;
@@ -211,6 +212,8 @@
     align-items: start;
   }
   .spells-layout[data-view="list"] .cards-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem; align-items: start; }
+  .spells-layout[data-view="list"] { grid-template-columns: 1fr; }
+  .spells-layout[data-view="list"] .level-heading { grid-column: 1 / -1; }
   .spells-layout[data-view="cards"] .spell-detail { display: none; }
   .spell-detail {
     position: sticky;
@@ -514,6 +517,7 @@
     <label class="search-opt">
       <input type="checkbox" id="deepSearch"> Искать также в описании и компонентах
     </label>
+    <div class="quick-books"><span class="filter-label">Книга:</span><span id="quickSourceChips"></span></div>
 
     <button type="button" class="chip" id="favChip" data-flag="favorites">Избранное</button>
     <details class="filters" id="filtersBox">
@@ -1050,6 +1054,7 @@ function buildFilters() {
   DAMAGE_TYPES.forEach(type => makeChip(damageBox, type.label, type.id, state.damages));
   SAVE_TYPES.forEach(type => makeChip(saveBox, type.label, type.id, state.saves));
   ['PHB 2014', 'Котёл Таши со всякой всячиной', 'Руководство Занатара обо всём'].forEach(source => makeChip(sourceBox, source, source, state.sources));
+  const quickBox = document.getElementById('quickSourceChips'); quickBox.innerHTML=''; ['PHB 2014', 'Котёл Таши со всякой всячиной', 'Руководство Занатара обо всём', 'Laserllama'].forEach(source => makeChip(quickBox, source, source, state.sources));
   const laser = document.createElement('details'); laser.className = 'laser-source-menu'; laser.innerHTML = '<summary class="chip">Laserllama</summary><div class="filter-group"><button type="button" class="chip" data-laser="all">Все</button><button type="button" class="chip" data-laser="alt">Только ALT</button><button type="button" class="chip" data-laser="new">Только новые</button></div>';
   laser.querySelectorAll('[data-laser]').forEach(b => b.addEventListener('click', () => { state.sources.delete('Laserllama'); state.laserAlt = b.dataset.laser === 'alt'; state.laserNew = b.dataset.laser === 'new'; if (b.dataset.laser !== 'all') state.sources.add('Laserllama'); else { state.laserAlt = false; state.laserNew = false; state.sources.add('Laserllama'); } syncFilterUi(); render(); })); sourceBox.appendChild(laser);
   const rangeSort = v => { const m = v.match(/(\d+)\s*фут/i); return m ? Number(m[1]) : (/касан|на себя/i.test(v) ? 0 : 100000); };
