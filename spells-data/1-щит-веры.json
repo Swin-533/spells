@@ -18,7 +18,7 @@
   "saves": [],
   "id": "dndsu-69",
   "alternative": false,
-  "descriptionMarkdown": "Выбранное существо получает +2 к КД, пока сохраняется концентрация.",
+  "descriptionMarkdown": "Выберите одно существо в пределах дистанции. Окружающее его мерцающее поле даёт +2 к КД до окончания заклинания.",
   "originalText": "",
   "healing": false,
   "tempHits": false

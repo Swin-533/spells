@@ -261,6 +261,7 @@
 
   /* Карточка заклинания */
   .spell-card {
+    min-width: 0;
     background: var(--surface);
     border: 1px solid var(--border);
     border-left: 4px solid var(--accent);
@@ -311,7 +312,7 @@
   .spell-stats .wide { grid-column: 1 / -1; }
   .spell-stats dt { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); }
   .spell-stats dd { overflow-wrap: anywhere; }
-  .spell-body { font-size: 0.93rem; }
+  .spell-body { min-width: 0; font-size: 0.93rem; }
   .spell-body p { margin-bottom: 0.6rem; }
   .spell-body p:last-child { margin-bottom: 0; }
   .spell-body ul, .spell-body ol { padding-left: 1.3rem; margin-bottom: 0.6rem; }
@@ -1285,13 +1286,12 @@ function spellCardHtml(spell, { back = false } = {}) {
         ${statHtml('Компоненты', spell.components, true)}
         ${statHtml('Классы', spell.classes.join(', '), true)}
       </dl>
-      ${spell.sourceUrl ? '<div class="spell-meta">Краткое описание правил</div>' : ''}
       <div class="spell-body">${renderMarkdown(spell.descriptionMarkdown)}</div>
       ${spell.originBooks.length ? `<div class="spell-meta">Исходные книги: ${escapeHtml(spell.originBooks.join(', '))}</div>` : ''}
-      ${spell.sourceUrl ? `<a class="spell-source-link" href="${escapeHtml(spell.sourceUrl)}" target="_blank" rel="noopener noreferrer">Полное описание на dnd.su (2014) ↗</a>` : ''}
       <!-- Показ оригинала на английском -->
       ${spell.originalText ? `<details class="spell-original"><summary>Оригинал на английском</summary><div class="spell-original-text spell-body">${renderOriginal(spell.originalText)}</div></details>` : ''}
       <!-- Конец блока показа оригинала на английском -->
+      ${spell.sourceUrl ? `<a class="spell-source-link" href="${escapeHtml(spell.sourceUrl)}" target="_blank" rel="noopener noreferrer">Описание на dnd.su (2014) ↗</a>` : ''}
       <div class="spell-actions">
         <button type="button" class="btn" data-copy-spell="${index}">Скопировать</button>
         <button type="button" class="btn" data-request-delete="${index}">Предложить удаление</button>
@@ -1431,7 +1431,7 @@ function spellToHtml(spell) {
     `<i>${levelLabel(spell.level)}${spell.school ? ', ' + escapeHtml(spell.school) : ''}${spell.ritual ? ' (ритуал)' : ''}</i></p>` +
     `<p>${line('Время накладывания', spell.castingTime)}${line('Дистанция', spell.range)}${line('Компоненты', spell.components)}` +
     `${line('Длительность', spell.duration)}${line('Классы', spell.classes.join(', '))}${line('Источник', spell.source)}</p>` + body +
-    (spell.sourceUrl ? `<p><a href="${escapeHtml(spell.sourceUrl)}">Полное описание на dnd.su</a></p>` : '');
+    (spell.sourceUrl ? `<p><a href="${escapeHtml(spell.sourceUrl)}">Описание на dnd.su (2014)</a></p>` : '');
 }
 
 async function copyText(text) {
