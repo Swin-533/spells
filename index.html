@@ -526,10 +526,11 @@
         <button type="button" class="chip" data-flag="alternative">Альтернативные</button>
       </div>
       <div class="filter-group"><span class="filter-label">Книга:</span><span id="sourceChips" class="filter-group" style="margin:0"></span></div>
-      <div class="filter-group"><span class="filter-label">Laserllama:</span>
-        <button type="button" class="chip" data-flag="laserAlt">ALT-заклинания</button>
-        <button type="button" class="chip" data-flag="laserNew">Новые заклинания</button>
-      </div>
+      <div class="filter-group"><span class="filter-label">Лечение:</span><button type="button" class="chip" data-flag="healing">Лечащие</button></div>
+      <div class="filter-group"><span class="filter-label">Дистанция:</span><span id="rangeChips" class="filter-group" style="margin:0"></span></div>
+      <div class="filter-group"><span class="filter-label">Время:</span><span id="castingChips" class="filter-group" style="margin:0"></span></div>
+      <div class="filter-group"><span class="filter-label">Длительность:</span><span id="durationChips" class="filter-group" style="margin:0"></span></div>
+      <div class="filter-group"><span class="filter-label">Компоненты:</span><span id="componentChips" class="filter-group" style="margin:0"></span></div>
     </details>
 
     <div class="controls-actions">
@@ -733,6 +734,7 @@ function normalizeSpell(raw) {
     components: String(raw.components || ''),
     duration,
     concentration: /концентрац|concentration/i.test(duration),
+    healing: /(лечен|восстанов|хит-поинт|хиты|hit points|heal)/i.test(String(raw.descriptionMarkdown || '')),
     damage: tags.damage,
     saves: tags.saves,
     descriptionMarkdown: String(raw.descriptionMarkdown || ''),
@@ -968,8 +970,9 @@ function emptyState() {
     query: '', deep: false,
     levels: new Set(), schools: new Set(), classes: new Set(),
     damages: new Set(), saves: new Set(),
-    favorites: false, ritual: false, concentration: false, alternative: false,
-    sources: new Set(), laserAlt: false, laserNew: false
+    favorites: false, ritual: false, concentration: false, alternative: false, healing: false,
+    sources: new Set(), laserAlt: false, laserNew: false,
+    ranges: new Set(), castings: new Set(), durations: new Set(), components: new Set()
   };
 }
 let state = emptyState();
@@ -987,9 +990,9 @@ const deepSearch = document.getElementById('deepSearch');
 
 function activeFilterCount() {
   return state.levels.size + state.schools.size + state.classes.size +
-    state.damages.size + state.saves.size + state.sources.size + (state.favorites ? 1 : 0) +
+    state.damages.size + state.saves.size + state.sources.size + state.ranges.size + state.castings.size + state.durations.size + state.components.size + (state.favorites ? 1 : 0) +
     (state.ritual ? 1 : 0) + (state.concentration ? 1 : 0) + (state.alternative ? 1 : 0) +
-    (state.laserAlt ? 1 : 0) + (state.laserNew ? 1 : 0);
+    (state.laserAlt ? 1 : 0) + (state.laserNew ? 1 : 0) + (state.healing ? 1 : 0);
     
 }
 
@@ -1020,7 +1023,8 @@ function buildFilters() {
   const damageBox = document.getElementById('damageChips');
   const saveBox = document.getElementById('saveChips');
   const sourceBox = document.getElementById('sourceChips');
-  levelBox.innerHTML = schoolBox.innerHTML = classBox.innerHTML = damageBox.innerHTML = saveBox.innerHTML = sourceBox.innerHTML = '';
+  const rangeBox = document.getElementById('rangeChips'), castingBox = document.getElementById('castingChips'), durationBox = document.getElementById('durationChips'), componentBox = document.getElementById('componentChips');
+  levelBox.innerHTML = schoolBox.innerHTML = classBox.innerHTML = damageBox.innerHTML = saveBox.innerHTML = sourceBox.innerHTML = rangeBox.innerHTML = castingBox.innerHTML = durationBox.innerHTML = componentBox.innerHTML = '';
 
   for (let level = 0; level <= 9; level++) {
     makeChip(levelBox, level === 0 ? 'Заговор' : String(level), level, state.levels);
@@ -1031,7 +1035,12 @@ function buildFilters() {
   classes.forEach(name => makeChip(classBox, name, name, state.classes));
   DAMAGE_TYPES.forEach(type => makeChip(damageBox, type.label, type.id, state.damages));
   SAVE_TYPES.forEach(type => makeChip(saveBox, type.label, type.id, state.saves));
-  ['PHB 2014', 'Котёл Таши со всякой всячиной', 'Руководство Занатара обо всём', 'Laserllama'].forEach(source => makeChip(sourceBox, source, source, state.sources));
+  ['PHB 2014', 'Котёл Таши со всякой всячиной', 'Руководство Занатара обо всём'].forEach(source => makeChip(sourceBox, source, source, state.sources));
+  const laser = document.createElement('details'); laser.className = 'laser-source-menu'; laser.innerHTML = '<summary class="chip">Laserllama</summary><div class="filter-group"><button type="button" class="chip" data-laser="all">Все</button><button type="button" class="chip" data-laser="alt">Только ALT</button><button type="button" class="chip" data-laser="new">Только новые</button></div>';
+  laser.querySelectorAll('[data-laser]').forEach(b => b.addEventListener('click', () => { state.sources.delete('Laserllama'); state.laserAlt = b.dataset.laser === 'alt'; state.laserNew = b.dataset.laser === 'new'; if (b.dataset.laser !== 'all') state.sources.add('Laserllama'); else { state.laserAlt = false; state.laserNew = false; state.sources.add('Laserllama'); } syncFilterUi(); render(); })); sourceBox.appendChild(laser);
+  const unique = (field) => [...new Set(SPELLS.map(s => s[field]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'));
+  unique('range').forEach(v => makeChip(rangeBox, v, v, state.ranges)); unique('castingTime').forEach(v => makeChip(castingBox, v, v, state.castings)); unique('duration').forEach(v => makeChip(durationBox, v, v, state.durations));
+  ['В','С','М'].forEach(v => makeChip(componentBox, v, v, state.components));
 }
 
 function syncFilterUi() {
@@ -1041,6 +1050,10 @@ function syncFilterUi() {
   document.querySelectorAll('#damageChips .chip').forEach(c => c.classList.toggle('active', state.damages.has(c.dataset.value)));
   document.querySelectorAll('#saveChips .chip').forEach(c => c.classList.toggle('active', state.saves.has(c.dataset.value)));
   document.querySelectorAll('#sourceChips .chip').forEach(c => c.classList.toggle('active', state.sources.has(c.dataset.value)));
+  document.querySelectorAll('#rangeChips .chip').forEach(c => c.classList.toggle('active', state.ranges.has(c.dataset.value)));
+  document.querySelectorAll('#castingChips .chip').forEach(c => c.classList.toggle('active', state.castings.has(c.dataset.value)));
+  document.querySelectorAll('#durationChips .chip').forEach(c => c.classList.toggle('active', state.durations.has(c.dataset.value)));
+  document.querySelectorAll('#componentChips .chip').forEach(c => c.classList.toggle('active', state.components.has(c.dataset.value)));
   document.querySelectorAll('.chip[data-flag]').forEach(c => c.classList.toggle('active', state[c.dataset.flag]));
   updateFiltersSummary();
 }
@@ -1122,10 +1135,15 @@ function filterSpells() {
     if (state.damages.size && !spell.damage.some(t => state.damages.has(t))) return false;
     if (state.saves.size && !spell.saves.some(t => state.saves.has(t))) return false;
     if (state.sources.size && !state.sources.has(spell.source)) return false;
+    if (state.ranges.size && !state.ranges.has(spell.range)) return false;
+    if (state.castings.size && !state.castings.has(spell.castingTime)) return false;
+    if (state.durations.size && !state.durations.has(spell.duration)) return false;
+    if (state.components.size && ![...state.components].every(c => spell.components.includes(c))) return false;
     if (state.favorites && !isFav(spell)) return false;
     if (state.ritual && !spell.ritual) return false;
     if (state.concentration && !spell.concentration) return false;
     if (state.alternative && !spell.alternative) return false;
+    if (state.healing && !spell.healing) return false;
     if (state.laserAlt && !(spell.source === 'Laserllama' && spell.alternative)) return false;
     if (state.laserNew && !(spell.source === 'Laserllama' && !spell.alternative)) return false;
     if (tokens.length === 0) return true;
