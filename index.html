@@ -1051,9 +1051,18 @@ function buildFilters() {
   classes.forEach(name => makeChip(classBox, name, name, state.classes));
   DAMAGE_TYPES.forEach(type => makeChip(damageBox, type.label, type.id, state.damages));
   SAVE_TYPES.forEach(type => makeChip(saveBox, type.label, type.id, state.saves));
-  [['PHB 2014','PHB 2014'], ['Таша','Котёл Таши со всякой всячиной'], ['Занатар','Руководство Занатара обо всём']].forEach(([label, source]) => makeChip(sourceBox, label, source, state.sources));
+  [['PHB 2014','PHB 2014'], ['TCE','Котёл Таши со всякой всячиной'], ['XGE','Руководство Занатара обо всём']].forEach(([label, source]) => makeChip(sourceBox, label, source, state.sources));
   const laser = document.createElement('details'); laser.className = 'laser-source-menu'; laser.innerHTML = '<summary class="chip">Laserllama</summary><div class="filter-group"><button type="button" class="chip" data-laser="all">Все</button><button type="button" class="chip" data-laser="alt">Только ALT</button><button type="button" class="chip" data-laser="new">Только новые</button></div>';
-  laser.querySelectorAll('[data-laser]').forEach(b => b.addEventListener('click', () => { state.sources.add('Laserllama'); state.laserAlt = b.dataset.laser === 'alt'; state.laserNew = b.dataset.laser === 'new'; syncFilterUi(); render(); })); sourceBox.appendChild(laser);
+  laser.querySelectorAll('[data-laser]').forEach(button => button.addEventListener('click', () => {
+    const alreadySelected = button.classList.contains('active');
+    if (alreadySelected) state.sources.delete('Laserllama');
+    else state.sources.add('Laserllama');
+    state.laserAlt = !alreadySelected && button.dataset.laser === 'alt';
+    state.laserNew = !alreadySelected && button.dataset.laser === 'new';
+    syncFilterUi();
+    render();
+  }));
+  sourceBox.appendChild(laser);
   const rangeSort = v => { const m = v.match(/(\d+)\s*фут/i); return m ? Number(m[1]) : (/касан|на себя/i.test(v) ? 0 : 100000); };
   const ranges = [...new Set(SPELLS.map(s => rangeValue(s.range)).filter(Boolean))].sort((a,b) => rangeSort(a)-rangeSort(b) || a.localeCompare(b,'ru'));
   ranges.forEach(v => makeChip(rangeBox, v, v, state.ranges));
@@ -1168,8 +1177,8 @@ function filterSpells() {
     if (state.alternative && !spell.alternative) return false;
     if (state.healing && !spell.healing) return false;
     if (state.tempHits && !spell.tempHits) return false;
-    if (state.laserAlt && !(spell.source === 'Laserllama' && spell.alternative)) return false;
-    if (state.laserNew && !(spell.source === 'Laserllama' && !spell.alternative)) return false;
+    if (spell.source === 'Laserllama' && state.laserAlt && !spell.alternative) return false;
+    if (spell.source === 'Laserllama' && state.laserNew && spell.alternative) return false;
     if (tokens.length === 0) return true;
 
     const idx = getSearchIndex(spell);
