@@ -32,6 +32,7 @@ HEADINGS = {
     'Длительность': 'duration',
     'Ритуал': 'ritual',
     'Альтернативное': 'alternative',
+    'Хоумбрю': 'homebrew',
     'Описание': 'desc',
     'Оригинал на английском': 'original',
 }
@@ -133,7 +134,18 @@ def main():
         'originalText': clean(data.get('original', '')),
     }
 
-    if spell['source'] not in {'PHB 2014', 'TCE', 'XGE', 'Laserllama'}:
+    homebrew = clean(data.get('homebrew', ''))
+    if homebrew not in {'', 'modified', 'new'}:
+        fail('неизвестный тип HB.')
+    if homebrew:
+        spell['homebrew'] = homebrew
+    if homebrew == 'new':
+        spell['source'] = 'Homebrew'
+        spell['alternative'] = False
+    if spell['source'] == 'Homebrew' and homebrew != 'new':
+        fail('для источника Homebrew выберите совершенно новое заклинание HB.')
+
+    if spell['source'] not in {'PHB 2014', 'TCE', 'XGE', 'Laserllama', 'Homebrew'}:
         fail(f'неизвестный источник: «{spell["source"]}»')
 
     if (len(name_ru) > 120 or len(spell['nameEn']) > 120 or len(description) > 20000
@@ -141,10 +153,20 @@ def main():
         fail('слишком длинное название или описание.')
 
     spells = json.loads(SPELLS_FILE.read_text(encoding='utf-8'))
-    if any(s['nameRu'].strip().lower() == name_ru.lower() for s in spells):
-        fail(f'заклинание «{name_ru}» уже есть в spells.json.')
-
-    spells.append(spell)
+    existing = next((s for s in spells if s['nameRu'].strip().lower() == name_ru.lower()), None)
+    if existing is not None:
+        if homebrew != 'modified':
+            fail(f'заклинание «{name_ru}» уже есть в spells.json.')
+        # Сохраняем идентификатор, источник, ALT и историю названий исходного заклинания.
+        for field in ('id', 'source', 'alternative'):
+            spell[field] = existing[field]
+        if existing.get('homebrew') == 'new':
+            spell['homebrew'] = 'new'
+        existing.update(spell)
+        for field in ('damage', 'saves', 'healing', 'tempHits'):
+            existing.pop(field, None)
+    else:
+        spells.append(spell)
     spells.sort(key=sort_key)
 
     SPELLS_FILE.write_text(

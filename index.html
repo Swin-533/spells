@@ -520,6 +520,15 @@
           <button type="button" class="chip" data-laser="without">Без</button>
         </span>
       </div>
+      <div class="filter-group">
+        <span class="filter-label">Хоумбрю:</span>
+        <span class="filter-group" style="margin:0" role="group" aria-label="Заклинания Homebrew">
+          <button type="button" class="chip" data-homebrew="all" aria-pressed="false">Все</button>
+          <button type="button" class="chip" data-homebrew="modified" aria-pressed="false">Изменённые</button>
+          <button type="button" class="chip" data-homebrew="new" aria-pressed="false">Совершенно новые</button>
+          <button type="button" class="chip" data-homebrew="without" aria-pressed="false">Без</button>
+        </span>
+      </div>
       <div class="filter-group"><span class="filter-label">Уровень:</span><span id="levelChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Школа:</span><span id="schoolChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Классы:</span><span id="classChips" class="filter-group" style="margin:0"></span></div>
@@ -560,7 +569,10 @@
         <select name="school" id="schoolSelect"></select>
       </label>
       <label class="field">Источник
-        <select name="source"><option>Laserllama</option><option>PHB 2014</option><option>TCE</option><option>XGE</option></select>
+        <select name="source"><option>Laserllama</option><option>PHB 2014</option><option>TCE</option><option>XGE</option><option>Homebrew</option></select>
+      </label>
+      <label class="field">Хоумбрю (HB)
+        <select name="homebrew"><option value="">Без HB</option><option value="modified">Изменённое</option><option value="new">Совершенно новое</option></select>
       </label>
       <label class="field">Время накладывания
         <input type="text" name="castingTime" list="castingTimeList" placeholder="1 действие">
@@ -732,7 +744,8 @@ function normalizeSpell(raw) {
     school: String(raw.school || ''),
     ritual: Boolean(raw.ritual),
     alternative: Boolean(raw.alternative),
-    source: String(raw.source || raw.book || 'Laserllama'),
+    homebrew: raw.homebrew === "modified" || raw.homebrew === "new" ? raw.homebrew : null,
+    source: String(raw.source || raw.book || (raw.homebrew === 'new' ? 'Homebrew' : 'Laserllama')),
     originBooks: Array.isArray(raw.originBooks) ? raw.originBooks.map(String) : [],
     aliases: Array.isArray(raw.aliases) ? raw.aliases.map(String) : [],
     sourceUrl: /^https:\/\/(?:5e14\.)?dnd\.su\/spells\/[^\s]+$/i.test(raw.sourceUrl || '') ? raw.sourceUrl : '',
@@ -991,7 +1004,7 @@ function emptyState() {
     levels: new Set(), schools: new Set(), classes: new Set(),
     damages: new Set(), saves: new Set(),
     favorites: false, ritual: null, concentration: null, healing: false, tempHits: false,
-    sources: new Set(), laserMode: null,
+    sources: new Set(), laserMode: null, homebrewMode: null,
     ranges: new Set(), castings: new Set(), durations: new Set(), components: new Set()
   };
 }
@@ -1012,7 +1025,7 @@ function activeFilterCount() {
   return state.levels.size + state.schools.size + state.classes.size +
     state.damages.size + state.saves.size + state.sources.size + state.ranges.size + state.castings.size + state.durations.size + state.components.size + (state.favorites ? 1 : 0) +
     (state.ritual !== null ? 1 : 0) + (state.concentration !== null ? 1 : 0) +
-    (state.healing ? 1 : 0) + (state.tempHits ? 1 : 0) + (state.laserMode ? 1 : 0);
+    (state.healing ? 1 : 0) + (state.tempHits ? 1 : 0) + (state.laserMode ? 1 : 0) + (state.homebrewMode ? 1 : 0);
     
 }
 
@@ -1123,6 +1136,11 @@ function syncFilterUi() {
     c.classList.toggle('active', active);
     c.setAttribute('aria-pressed', String(active));
   });
+  document.querySelectorAll('[data-homebrew]').forEach(c => {
+    const active = state.homebrewMode === c.dataset.homebrew;
+    c.classList.toggle('active', active);
+    c.setAttribute('aria-pressed', String(active));
+  });
   document.querySelectorAll('#rangeChips .chip').forEach(c => c.classList.toggle('active', state.ranges.has(c.dataset.value)));
   document.querySelectorAll('#castingChips .chip').forEach(c => c.classList.toggle('active', state.castings.has(c.dataset.value)));
   document.querySelectorAll('#durationChips .chip').forEach(c => c.classList.toggle('active', state.durations.has(c.dataset.value)));
@@ -1135,6 +1153,14 @@ function syncFilterUi() {
 document.querySelectorAll('[data-laser]').forEach(button => {
   button.addEventListener('click', () => {
     state.laserMode = state.laserMode === button.dataset.laser ? null : button.dataset.laser;
+    syncFilterUi();
+    render();
+  });
+});
+
+document.querySelectorAll('[data-homebrew]').forEach(button => {
+  button.addEventListener('click', () => {
+    state.homebrewMode = state.homebrewMode === button.dataset.homebrew ? null : button.dataset.homebrew;
     syncFilterUi();
     render();
   });
@@ -1223,6 +1249,10 @@ function filterSpells() {
     if (state.laserMode && state.laserMode !== 'without' && spell.source !== 'Laserllama') return false;
     if (state.laserMode === 'alt' && !spell.alternative) return false;
     if (state.laserMode === 'new' && spell.alternative) return false;
+    if (state.homebrewMode === 'without' && spell.homebrew) return false;
+    if (state.homebrewMode === 'all' && !spell.homebrew) return false;
+    if (state.homebrewMode === 'modified' && spell.homebrew !== 'modified') return false;
+    if (state.homebrewMode === 'new' && spell.homebrew !== 'new') return false;
     if (state.ranges.size && !state.ranges.has(rangeValue(spell.range))) return false;
     if (state.castings.size && !castingValues(spell.castingTime).some(value => state.castings.has(value))) return false;
     if (state.durations.size && !state.durations.has(durationValue(spell.duration))) return false;
@@ -1253,6 +1283,7 @@ function badgesHtml(spell) {
   if (spell.ritual) parts.push('<span class="badge" title="Ритуал">Р</span>');
   if (spell.concentration) parts.push('<span class="badge" title="Концентрация">К</span>');
   if (spell.alternative) parts.push('<span class="badge" title="Альтернативное заклинание">ALT</span>');
+  if (spell.homebrew) parts.push(`<span class="badge" title="${spell.homebrew === 'modified' ? 'Изменено автором сборника' : 'Новое авторское заклинание'}">HB</span>`);
   if (spell.source) parts.push(`<span class="badge source-badge" title="Источник">${escapeHtml(spell.source)}</span>`);
   return parts.length ? `<span class="badges">${parts.join('')}</span>` : '';
 }
@@ -1412,6 +1443,7 @@ function spellToMarkdown(spell) {
     line('Классы', spell.classes.join(', ')),
     line('Особый доступ', spell.specialAccess.join('; ')),
     line('Источник', spell.source),
+    line('HB', spell.homebrew === 'modified' ? 'Изменённое' : spell.homebrew === 'new' ? 'Совершенно новое' : ''),
     '',
     spell.descriptionMarkdown.trim(),
     spell.sourceUrl || null
@@ -1426,7 +1458,7 @@ function spellToHtml(spell) {
   return `<p><b>${escapeHtml(spell.nameRu)}</b>${spell.nameEn ? ` <i>[${escapeHtml(spell.nameEn)}]</i>` : ''}<br>` +
     `<i>${levelLabel(spell.level)}${spell.school ? ', ' + escapeHtml(spell.school) : ''}${spell.ritual ? ' (ритуал)' : ''}</i></p>` +
     `<p>${line('Время накладывания', spell.castingTime)}${line('Дистанция', spell.range)}${line('Компоненты', spell.components)}` +
-    `${line('Длительность', spell.duration)}${line('Классы', spell.classes.join(', '))}${line('Особый доступ', spell.specialAccess.join('; '))}${line('Источник', spell.source)}</p>` + body +
+    `${line('Длительность', spell.duration)}${line('Классы', spell.classes.join(', '))}${line('Особый доступ', spell.specialAccess.join('; '))}${line('Источник', spell.source)}${line('HB', spell.homebrew === 'modified' ? 'Изменённое' : spell.homebrew === 'new' ? 'Совершенно новое' : '')}</p>` + body +
     (spell.sourceUrl ? `<p><a href="${escapeHtml(spell.sourceUrl)}">Описание на dnd.su (2014)</a></p>` : '');
 }
 
@@ -1637,6 +1669,7 @@ function buildIssueBody(spell) {
     '### Длительность', spell.duration || '-', '',
     '### Ритуал', spell.ritual ? 'да' : 'нет', '',
     '### Альтернативное', spell.alternative ? 'да' : 'нет', '',
+    '### Хоумбрю', spell.homebrew || '-', '',
     '### Описание', spell.desc, '',
     '### Оригинал на английском', spell.original || '-'
   ].join('\n');
@@ -1658,7 +1691,8 @@ spellEditor.addEventListener('submit', event => {
     en: text('en'),
     level: parseInt(text('level'), 10) || 0,
     school: text('school'),
-    source: text('source'),
+    source: text('homebrew') === 'new' ? 'Homebrew' : text('source'),
+    homebrew: text('homebrew'),
     classes: [...new Set(classes)],
     castingTime: text('castingTime'),
     range: text('range'),
