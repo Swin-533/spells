@@ -681,9 +681,7 @@
     "range": "На себя",
     "components": "С, М (свободная рука)",
     "duration": "Мгновенная",
-    "descriptionMarkdown": "Ваши пальцы на мгновение превращаются в острые когти. Совершите рукопашную атаку заклинанием против одного существа в пределах 5 футов от вас. При попадании цель получает 1к12 рубящего урона.
-
-**На более высоких уровнях.** Урон заклинания увеличивается до 2к12 на 5-м уровне, до 3к12 на 11-м и до 4к12 на 17-м.",
+    "descriptionMarkdown": "Ваши пальцы на мгновение превращаются в острые когти. Совершите рукопашную атаку заклинанием против одного существа в пределах 5 футов от вас. При попадании цель получает 1к12 рубящего урона.\n\n**На более высоких уровнях.** Урон заклинания увеличивается до 2к12 на 5-м уровне, до 3к12 на 11-м и до 4к12 на 17-м.",
     "originalText": "Primal Savagery ALT\nTransmutation Cantrip\nClasses: Druid, Shaman\nCasting Time: 1 action\nRange: self\nComponents: S, M (an empty hand)\nDuration: Instantaneous\nYour fingers transform into sharp claws until the start of your\nnext turn. As part of the action used to cast this spell you can\nmake a melee spell attack with these claws. On hit, they deal\nslashing damage equal to 1d6 + your spellcasting modifier.\nAt Higher Levels. The number of attacks you make with\nthe claws as part of the action to cast this spell increases at\n5th level (two), 11th level (three), and 17th level (four).",
     "source": "Laserllama",
     "originBooks": [
@@ -693,7 +691,8 @@
       "Primal savagery"
     ],
     "healing": false,
-    "tempHits": false
+    "tempHits": false,
+    "homebrew": "modified"
   },
   {
     "nameRu": "Пляшущие огоньки",
@@ -13923,4 +13922,3 @@
     ]
   }
 ]
-
