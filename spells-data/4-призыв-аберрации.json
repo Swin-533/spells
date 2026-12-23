@@ -8,7 +8,8 @@
   "alternative": false,
   "classes": [
     "Волшебник",
-    "Колдун"
+    "Колдун",
+    "Псион"
   ],
   "castingTime": "1 действие",
   "range": "30 футов",
@@ -18,5 +19,8 @@
   "originalText": "Conjure Aberration\n4th-level Conjuration\nClasses: Warlock, Wizard\nCasting Time: 1 action\nRange: 30 feet\nComponents: V, S, M (a prisim worth at least 50 gold, bathed\nin the aberrant energies of the Far Realm).\nDuration: Concentration, 1 hour\nYou grasp the material component of this spell, tearing a rift\nin reality, causing an Aberration to appear in range. For the\nduration, the Aberration uses the rules below:\nStatistics. When you cast the spell, roll a d4 and consult\nthe table below. The Aberration corresponding to your result\nappears, using its stat block. Alternately, you can choose any\nresult lower than yours to appear in its place.\nCombat. The Aberration shares your initiative and acts on\nyour turn. You can give it verbal order (no action required). If\nthe Aberration does not receive any orders, or its orders are\ncompleted, it moves and defends itself with prejudice.\nSpellcasting. If it can cast spells, you can command it to\ndo so, but it uses your spell slots to fuel its spellcasting, even\nif it would normally be able to cast without spell slots.\nControl. If the spell ends because your concentration was\nbroken, the Aberration remains, but is no longer under your\ncontrol. For the duration of the spell, or until it is reduced to\n0 hit points, the Aberration acts according to its alignment.\nAt Higher Levels. When you cast this spell using a spell\nslot of 5th-level or higher, you gain a +1 bonus to your roll to\ndeterming the Aberration conjured for each slot above 4th.\nDie Roll Aberration Die Roll Aberration\n1 Flumph 4 Red Slaad\n2 Spectator 5 Blue Slaad\n3 Chull 6+ Mind Flayer",
   "source": "Laserllama",
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Псион — Пробуждение: Чужак [Outsider] (7-й уровень персонажа)"
+  ]
 }

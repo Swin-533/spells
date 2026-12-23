@@ -31,5 +31,8 @@
     "Jump"
   ],
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Псион — Пробуждение: Бессмертный [Immortal] (1-й уровень персонажа)"
+  ]
 }

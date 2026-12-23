@@ -7,7 +7,8 @@
   "sourceUrl": "https://5e14.dnd.su/spells/508-invulnerability/",
   "ritual": false,
   "classes": [
-    "Волшебник"
+    "Волшебник",
+    "Псион"
   ],
   "castingTime": "1 действие",
   "range": "На себя",
@@ -20,5 +21,8 @@
   "descriptionMarkdown": "Вы иммунны ко всему урону, пока заклинание активно.",
   "originalText": "",
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Псион — Внутренние врата [Interior Gate] (9-й круг)"
+  ]
 }

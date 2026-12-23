@@ -31,5 +31,8 @@
     "Dominate monster"
   ],
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Псион — Пробуждение: Эмпат [Empath] (7-й уровень персонажа)"
+  ]
 }

@@ -9,6 +9,7 @@
   "classes": [
     "Жрец",
     "Паладин",
+    "Псион",
     "Следопыт",
     "Сосуд"
   ],
@@ -26,5 +27,8 @@
     "Death ward"
   ],
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Псион — Пробуждение: Бессмертный [Immortal] (7-й уровень персонажа)"
+  ]
 }

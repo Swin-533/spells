@@ -26,5 +26,8 @@
     "Wall of force"
   ],
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Псион — Пробуждение: Просветлённый [Enlightened] (9-й уровень персонажа)"
+  ]
 }

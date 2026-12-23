@@ -8,6 +8,7 @@
   "alternative": true,
   "classes": [
     "Колдун",
+    "Псион",
     "Сосуд"
   ],
   "castingTime": "1 действие",
@@ -26,5 +27,8 @@
     "Hunger of Hadar"
   ],
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "specialAccess": [
+    "Псион — Пробуждение: Чужак [Outsider] (5-й уровень персонажа)"
+  ]
 }

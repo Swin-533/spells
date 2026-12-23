@@ -8,6 +8,7 @@
   "ritual": false,
   "classes": [
     "Колдун",
+    "Псион",
     "Сосуд"
   ],
   "castingTime": "1 действие",
@@ -29,5 +30,8 @@
   "aliases": [
     "Руки Хадара",
     "Arms of Hadar"
+  ],
+  "specialAccess": [
+    "Псион — Пробуждение: Чужак [Outsider] (1-й уровень персонажа)"
   ]
 }
