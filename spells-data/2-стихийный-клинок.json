@@ -5,7 +5,7 @@
   "level": 2,
   "school": "Вызов",
   "ritual": false,
-  "alternative": false,
+  "alternative": true,
   "classes": [
     "Друид",
     "Магус",
@@ -19,5 +19,12 @@
   "originalText": "Elemental Blade\n2nd-level Conjuration\nClasses: Druid, Magus, Sorcerer\nCasting Time: 1 bonus action\nRange: Self\nComponents: V, S, M (a charred wooden hilt)\nDuration: Concentration, up to 10 minutes\nYou evoke an elemental blade in a free hand, choosing one of\nthe following damage types: acid, cold, fire, lightning, poison,\nor thunder. The elemental blade appears as if it were made of\nthe chosen element, and lasts for the duration. If you let go of\nthe blade, it disappears, but you can evoke the blade again as\na bonus action without expending a spell slot.\nWhenever you would make a melee attack, you can make\na melee spell attack with the elemental blade against a target\nwithin your reach. On hit, it takes damage of the chosen type\nequal to 2d6 + your spellcasting modifier.\nWhile in your hand, the blade sheds bright light in a 10-foot\nradius and dim light an additional 10 feet beyond that.\nAt Higher Levels. When you cast this spell using a spell\nslot of 4th level or higher, the damage increases by 1d6 for\nevery two slot levels above 2nd.",
   "source": "Laserllama",
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "aliases": [
+    "Flame blade",
+    "Горящий клинок"
+  ],
+  "originBooks": [
+    "PHB 2014"
+  ]
 }

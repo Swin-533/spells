@@ -20,10 +20,13 @@
   "originalText": "Control Flame ALT\nTransmutation Cantrip\nClasses: Druid, Shaman, Sorcerer, Wizard\nCasting Time: 1 action\nRange: 60 feet\nComponents: V, S\nDuration: Instantaneous\nYou can manipulate fire and use it to assault your foes. When\nyou cast this spell choose one of the following effects:\nManipulate Fire. You choose nonmagical flame you can\nsee within range and that fits within a 5-foot cube and cause\nthe flame to grow to fill the cube, extinguish all flame within\nthe cube, change its color, or cause simple animated shapes\nto appear within the flames, such as creatures or locations.\nHurl Flame. You create a small ball of flickering flame in\nyour hand and hurl it at one target that you can see within\nrange, making a ranged spell attack against it. On hit, it takes\n1d8 fire damage. Flammable objects that aren't being worn\nor carried are ignited when hit by this spell attack.\nAt Higher Levels. The damage of this Cantrip increases by\n1d8 at 5th (2d8), 11th (3d8), and 17th level (4d8).",
   "source": "Laserllama",
   "originBooks": [
+    "PHB 2014",
     "XGE"
   ],
   "aliases": [
-    "Control flames"
+    "Control flames",
+    "Produce flame",
+    "Сотворение пламени"
   ],
   "healing": false,
   "tempHits": false
