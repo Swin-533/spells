@@ -1315,7 +1315,7 @@ function spellCardHtml(spell, { back = false } = {}) {
       <div class="spell-body">${renderMarkdown(spell.descriptionMarkdown)}</div>
       ${spell.originBooks.length ? `<div class="spell-meta">Исходные книги: ${escapeHtml(spell.originBooks.join(', '))}</div>` : ''}
       <!-- Показ оригинала на английском -->
-      ${spell.originalText ? `<details class="spell-original"><summary>Оригинал на английском</summary><div class="spell-original-text spell-body">${renderOriginal(spell.originalText)}</div></details>` : ''}
+      ${!spell.homebrew && spell.originalText ? `<details class="spell-original"><summary>Оригинал на английском</summary><div class="spell-original-text spell-body">${renderOriginal(spell.originalText)}</div></details>` : ''}
       <!-- Конец блока показа оригинала на английском -->
       ${spell.sourceUrl ? `<a class="spell-source-link" href="${escapeHtml(spell.sourceUrl)}" target="_blank" rel="noopener noreferrer">Описание на dnd.su (2014) ↗</a>` : ''}
       <div class="spell-actions">
