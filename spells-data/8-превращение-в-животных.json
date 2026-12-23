@@ -6,7 +6,9 @@
   "school": "Преобразование",
   "ritual": false,
   "alternative": true,
-  "classes": [],
+  "classes": [
+    "Друид"
+  ],
   "castingTime": "1 действие",
   "range": "30 футов",
   "components": "В, С",
