@@ -3,7 +3,7 @@
   "nameEn": "Aura of vitality",
   "level": 3,
   "school": "Ограждение",
-  "source": "PHB 2024",
+  "source": "PHB 2014",
   "sourceUrl": "https://5e14.dnd.su/spells/3-aura-of-vitality/",
   "ritual": false,
   "classes": [
@@ -22,5 +22,6 @@
   "descriptionMarkdown": "От вас исходит аура радиусом 30 футов, которая перемещается вместе с вами. При создании ауры и в начале каждого своего хода, пока действует заклинание, вы можете восстановить 2к6 хитов одному существу в ауре.",
   "originalText": "",
   "healing": true,
-  "tempHits": false
+  "tempHits": false,
+  "homebrew": "modified"
 }

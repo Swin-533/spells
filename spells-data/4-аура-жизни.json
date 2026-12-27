@@ -3,7 +3,7 @@
   "nameEn": "Aura of life",
   "level": 4,
   "school": "Ограждение",
-  "source": "PHB 2024",
+  "source": "PHB 2014",
   "sourceUrl": "https://5e14.dnd.su/spells/4-aura-of-life/",
   "ritual": false,
   "classes": [
@@ -21,5 +21,6 @@
   "descriptionMarkdown": "От вас исходит аура радиусом 30 футов, которая перемещается вместе с вами. Каждый ваш союзник в ауре, как и вы сами, получает сопротивление урону некротической энергией. Максимум хитов каждого из вас нельзя уменьшить, пока вы находитесь в ауре. Если союзник с 0 хитов начинает свой ход в ауре, он восстанавливает 1 хит.",
   "originalText": "",
   "healing": true,
-  "tempHits": false
+  "tempHits": false,
+  "homebrew": "modified"
 }

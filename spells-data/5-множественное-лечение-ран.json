@@ -3,7 +3,7 @@
   "nameEn": "Mass cure wounds",
   "level": 5,
   "school": "Ограждение",
-  "source": "PHB 2024",
+  "source": "PHB 2014",
   "sourceUrl": "https://5e14.dnd.su/spells/171-mass-cure-wounds/",
   "ritual": false,
   "classes": [
@@ -23,5 +23,6 @@
   "descriptionMarkdown": "Выберите точку, которую видите в пределах дистанции. От неё расходится волна исцеляющей энергии. Выберите до шести существ в сфере радиусом 30 футов с центром в этой точке. Каждая цель восстанавливает 5к8 хитов + ваш модификатор заклинательной характеристики.\n\n**На более высоких уровнях.** За каждый круг ячейки выше 5-го лечение увеличивается на 1к8.",
   "originalText": "",
   "healing": true,
-  "tempHits": false
+  "tempHits": false,
+  "homebrew": "modified"
 }

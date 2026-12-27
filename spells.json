@@ -1243,7 +1243,7 @@
     "nameEn": "Spare the dying",
     "level": 0,
     "school": "Некромантия",
-    "source": "PHB 2024",
+    "source": "PHB 2014",
     "sourceUrl": "https://5e14.dnd.su/spells/94-spare-the-dying/",
     "ritual": false,
     "classes": [
@@ -2140,7 +2140,7 @@
     "nameEn": "Healing word",
     "level": 1,
     "school": "Ограждение",
-    "source": "PHB 2024",
+    "source": "PHB 2014",
     "sourceUrl": "https://5e14.dnd.su/spells/144-healing-word/",
     "ritual": false,
     "classes": [
@@ -2167,7 +2167,7 @@
     "nameEn": "Cure wounds",
     "level": 1,
     "school": "Ограждение",
-    "source": "PHB 2024",
+    "source": "PHB 2014",
     "sourceUrl": "https://5e14.dnd.su/spells/145-cure-wounds/",
     "ritual": false,
     "classes": [
@@ -4514,7 +4514,7 @@
     "nameEn": "Prayer of healing",
     "level": 2,
     "school": "Ограждение",
-    "source": "PHB 2024",
+    "source": "PHB 2014",
     "sourceUrl": "https://5e14.dnd.su/spells/173-prayer-of-healing/",
     "ritual": false,
     "classes": [
@@ -5911,7 +5911,7 @@
     "nameEn": "Aura of vitality",
     "level": 3,
     "school": "Ограждение",
-    "source": "PHB 2024",
+    "source": "PHB 2014",
     "sourceUrl": "https://5e14.dnd.su/spells/3-aura-of-vitality/",
     "ritual": false,
     "classes": [
@@ -5930,7 +5930,8 @@
     "descriptionMarkdown": "От вас исходит аура радиусом 30 футов, которая перемещается вместе с вами. При создании ауры и в начале каждого своего хода, пока действует заклинание, вы можете восстановить 2к6 хитов одному существу в ауре.",
     "originalText": "",
     "healing": true,
-    "tempHits": false
+    "tempHits": false,
+    "homebrew": "modified"
   },
   {
     "nameRu": "Водяная стена",
@@ -6703,7 +6704,7 @@
     "nameEn": "Mass healing word",
     "level": 3,
     "school": "Ограждение",
-    "source": "PHB 2024",
+    "source": "PHB 2014",
     "sourceUrl": "https://5e14.dnd.su/spells/170-mass-healing-word/",
     "ritual": false,
     "classes": [
@@ -6721,7 +6722,8 @@
     "descriptionMarkdown": "Выберите до шести существ, которых вы видите в пределах дистанции. Каждая цель восстанавливает 2к4 хита + ваш модификатор заклинательной характеристики.\n\n**На более высоких уровнях.** За каждый круг ячейки выше 3-го лечение увеличивается на 1к4.",
     "originalText": "",
     "healing": true,
-    "tempHits": false
+    "tempHits": false,
+    "homebrew": "modified"
   },
   {
     "id": "d3280dd7-406f-42e5-affe-ed1e4dda5f18",
@@ -8001,7 +8003,7 @@
     "nameEn": "Aura of life",
     "level": 4,
     "school": "Ограждение",
-    "source": "PHB 2024",
+    "source": "PHB 2014",
     "sourceUrl": "https://5e14.dnd.su/spells/4-aura-of-life/",
     "ritual": false,
     "classes": [
@@ -8019,7 +8021,8 @@
     "descriptionMarkdown": "От вас исходит аура радиусом 30 футов, которая перемещается вместе с вами. Каждый ваш союзник в ауре, как и вы сами, получает сопротивление урону некротической энергией. Максимум хитов каждого из вас нельзя уменьшить, пока вы находитесь в ауре. Если союзник с 0 хитов начинает свой ход в ауре, он восстанавливает 1 хит.",
     "originalText": "",
     "healing": true,
-    "tempHits": false
+    "tempHits": false,
+    "homebrew": "modified"
   },
   {
     "nameRu": "Аура очищения",
@@ -9876,7 +9879,7 @@
     "nameEn": "Mass cure wounds",
     "level": 5,
     "school": "Ограждение",
-    "source": "PHB 2024",
+    "source": "PHB 2014",
     "sourceUrl": "https://5e14.dnd.su/spells/171-mass-cure-wounds/",
     "ritual": false,
     "classes": [
@@ -9896,7 +9899,8 @@
     "descriptionMarkdown": "Выберите точку, которую видите в пределах дистанции. От неё расходится волна исцеляющей энергии. Выберите до шести существ в сфере радиусом 30 футов с центром в этой точке. Каждая цель восстанавливает 5к8 хитов + ваш модификатор заклинательной характеристики.\n\n**На более высоких уровнях.** За каждый круг ячейки выше 5-го лечение увеличивается на 1к8.",
     "originalText": "",
     "healing": true,
-    "tempHits": false
+    "tempHits": false,
+    "homebrew": "modified"
   },
   {
     "nameRu": "Наблюдение",

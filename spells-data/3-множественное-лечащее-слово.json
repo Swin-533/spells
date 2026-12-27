@@ -3,7 +3,7 @@
   "nameEn": "Mass healing word",
   "level": 3,
   "school": "Ограждение",
-  "source": "PHB 2024",
+  "source": "PHB 2014",
   "sourceUrl": "https://5e14.dnd.su/spells/170-mass-healing-word/",
   "ritual": false,
   "classes": [
@@ -21,5 +21,6 @@
   "descriptionMarkdown": "Выберите до шести существ, которых вы видите в пределах дистанции. Каждая цель восстанавливает 2к4 хита + ваш модификатор заклинательной характеристики.\n\n**На более высоких уровнях.** За каждый круг ячейки выше 3-го лечение увеличивается на 1к4.",
   "originalText": "",
   "healing": true,
-  "tempHits": false
+  "tempHits": false,
+  "homebrew": "modified"
 }
