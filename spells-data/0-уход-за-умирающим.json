@@ -3,7 +3,7 @@
   "nameEn": "Spare the dying",
   "level": 0,
   "school": "Некромантия",
-  "source": "PHB 2014",
+  "source": "PHB 2024",
   "sourceUrl": "https://5e14.dnd.su/spells/94-spare-the-dying/",
   "ritual": false,
   "classes": [
@@ -12,15 +12,16 @@
     "Шаман"
   ],
   "castingTime": "1 действие",
-  "range": "Касание",
+  "range": "15 футов",
   "components": "В, С",
   "duration": "Мгновенная",
   "damage": [],
   "saves": [],
   "id": "dndsu-94",
   "alternative": false,
-  "descriptionMarkdown": "Вы касаетесь живого существа, у которого 0 хитов. Оно становится стабилизированным. Это заклинание не оказывает никакого эффекта на нежить и конструктов.",
+  "descriptionMarkdown": "Выберите в пределах дистанции существо, у которого 0 хитов и которое ещё не умерло. Оно становится стабильным.\n\n**На более высоких уровнях.** Дистанция увеличивается на 15 футов на каждом из указанных уровней и составляет 30 футов на 5-м уровне, 45 футов на 11-м и 60 футов на 17-м.",
   "originalText": "",
   "healing": false,
-  "tempHits": false
+  "tempHits": false,
+  "homebrew": "modified"
 }

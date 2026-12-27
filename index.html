@@ -569,7 +569,7 @@
         <select name="school" id="schoolSelect"></select>
       </label>
       <label class="field">Источник
-        <select name="source"><option>Laserllama</option><option>PHB 2014</option><option>TCE</option><option>XGE</option><option>Homebrew</option></select>
+        <select name="source"><option>Laserllama</option><option>PHB 2014</option><option>PHB 2024</option><option>TCE</option><option>XGE</option><option>Homebrew</option></select>
       </label>
       <label class="field">Хоумбрю (HB)
         <select name="homebrew"><option value="">Без HB</option><option value="modified">Изменённое</option><option value="new">Совершенно новое</option></select>
@@ -1115,7 +1115,7 @@ function buildFilters() {
   classes.forEach(name => makeChip(classBox, name, name, state.classes));
   DAMAGE_TYPES.forEach(type => makeChip(damageBox, type.label, type.id, state.damages));
   SAVE_TYPES.forEach(type => makeChip(saveBox, type.label, type.id, state.saves));
-  ['PHB 2014', 'TCE', 'XGE'].forEach(source => makeChip(sourceBox, source, source, state.sources));
+  ['PHB 2014', 'PHB 2024', 'TCE', 'XGE'].forEach(source => makeChip(sourceBox, source, source, state.sources));
   const ranges = [...new Set(SPELLS.map(s => rangeValue(s.range)).filter(Boolean))].sort((a,b) => rangeSort(a)-rangeSort(b) || a.localeCompare(b,'ru'));
   ranges.forEach(v => makeChip(rangeBox, v, v, state.ranges));
   const castings = [...new Set(SPELLS.flatMap(s => castingValues(s.castingTime)).filter(Boolean))].sort((a,b) => castingSort(a)-castingSort(b) || a.localeCompare(b,'ru'));
