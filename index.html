@@ -144,6 +144,12 @@
     transition: all 0.15s;
   }
   .chip:hover { border-color: var(--accent); }
+  .subclass-panel { flex: 1; min-width: 0; }
+  .subclass-panel > summary { width: fit-content; }
+  .subclass-group { padding: .55rem 0; }
+  .subclass-group + .subclass-group { border-top: 1px solid var(--border); }
+  .subclass-group > strong { min-width: 8rem; }
+  .subclass-panel button { max-width: 100%; white-space: normal; }
   .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
   .controls-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
   .status-bar {
@@ -499,14 +505,6 @@
 </header>
 
 <main>
-  <details id="subclassLists" class="spell-card" style="margin-bottom:1rem">
-    <summary>Списки заклинаний подклассов</summary>
-    <p>
-      <label>Класс <select id="subclassClass"></select></label>
-      <label>Подкласс или вариант <select id="subclassChoice"></select></label>
-    </p>
-    <div id="subclassRows" aria-live="polite"></div>
-  </details>
   <section class="controls">
     <div class="search-row">
       <input type="text" id="searchInput" class="search-input" placeholder="Поиск по названию (RU/EN)..." autocomplete="off">
@@ -540,6 +538,14 @@
       <div class="filter-group"><span class="filter-label">Уровень:</span><span id="levelChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Школа:</span><span id="schoolChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Классы:</span><span id="classChips" class="filter-group" style="margin:0"></span></div>
+      <div class="filter-group">
+        <span class="filter-label">Подклассы:</span>
+        <details id="subclassLists" class="subclass-panel">
+          <summary class="chip">Списки заклинаний подклассов</summary>
+          <div id="subclassGroups"></div>
+          <div id="subclassRows" aria-live="polite"></div>
+        </details>
+      </div>
       <div class="filter-group"><span class="filter-label">Тип урона:</span><span id="damageChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Спасбросок:</span><span id="saveChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Ритуал:</span><button type="button" class="chip" data-bool="ritual" data-value="true">Да</button><button type="button" class="chip" data-bool="ritual" data-value="false">Нет</button></div>
@@ -1778,8 +1784,7 @@ applyViewUi();
 cardsGrid.innerHTML = '<div class="empty-state">Загрузка заклинаний…</div>';
 
 const subclassPanel = document.getElementById('subclassLists');
-const subclassClass = document.getElementById('subclassClass');
-const subclassChoice = document.getElementById('subclassChoice');
+const subclassGroups = document.getElementById('subclassGroups');
 const subclassRows = document.getElementById('subclassRows');
 const subclassClasses = {
   Artificer: 'Изобретатель', Barbarian: 'Варвар', Bard: 'Бард',
@@ -1838,9 +1843,7 @@ function setupSubclassLists(data) {
       row.spells.map(name => '<li>' + renderSpell(name) + '</li>').join('') + '</ul>';
   }
 
-  function showRows() {
-    const lists = classes.get(subclassClass.value);
-    const name = subclassChoice.value;
+  function showRows(lists, name) {
     const entry = lists.get(name);
     if (!entry) {
       subclassRows.textContent = 'Выберите подкласс.';
@@ -1848,28 +1851,49 @@ function setupSubclassLists(data) {
     }
     const commonName = name.split(' - ')[0] + ' - Common';
     const common = commonName === name ? [] : (lists.get(commonName)?.regular || []);
-    subclassRows.innerHTML = (common.length ? '<h3>Общие заклинания</h3>' + common.map(renderRow).join('') +
+    subclassRows.innerHTML = '<h3>' + escapeHtml(name) + '</h3>' + (common.length ? '<h3>Общие заклинания</h3>' + common.map(renderRow).join('') +
       '<h3>Заклинания варианта</h3>' : '') + entry.regular.map(renderRow).join('') +
       (entry.additional.length ? '<h3>Дополнительные заклинания</h3>' + entry.additional.map(renderRow).join('') : '');
   }
 
-  function showChoices() {
-    const options = [...classes.get(subclassClass.value).keys()].filter(name => !name.endsWith(' - Common'));
-    subclassChoice.replaceChildren(new Option('Выберите подкласс', ''), ...options.map(name => new Option(name, name)));
-    showRows();
-  }
-
   const keys = [...classes.keys()].sort((a, b) => subclassClassLabel(a).localeCompare(subclassClassLabel(b), 'ru'));
-  subclassClass.replaceChildren(...keys.map(key => new Option(subclassClassLabel(key), key)));
-  subclassClass.addEventListener('change', showChoices);
-  subclassChoice.addEventListener('change', showRows);
+  let active;
+  for (const key of keys) {
+    const row = document.createElement('div');
+    row.className = 'filter-group subclass-group';
+    const title = document.createElement('strong');
+    title.textContent = subclassClassLabel(key);
+    row.append(title);
+    const lists = classes.get(key);
+    for (const name of lists.keys()) {
+      if (name.endsWith(' - Common')) continue;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'chip';
+      button.textContent = name;
+      button.setAttribute('aria-pressed', 'false');
+      button.addEventListener('click', () => {
+        if (active) {
+          active.classList.remove('active');
+          active.setAttribute('aria-pressed', 'false');
+        }
+        active = button;
+        button.classList.add('active');
+        button.setAttribute('aria-pressed', 'true');
+        showRows(lists, name);
+        subclassRows.scrollIntoView({ block: 'nearest' });
+      });
+      row.append(button);
+    }
+    subclassGroups.append(row);
+  }
+  subclassRows.textContent = 'Выберите подкласс.';
   subclassRows.addEventListener('toggle', event => {
     const detail = event.target;
     if (detail.open && detail.dataset.subclassSpell !== undefined && !detail.lastElementChild.hasChildNodes()) {
       detail.lastElementChild.innerHTML = spellCardHtml(SPELLS[Number(detail.dataset.subclassSpell)]);
     }
   }, true);
-  showChoices();
 }
 
 subclassPanel.addEventListener('toggle', async () => {
