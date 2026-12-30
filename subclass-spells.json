@@ -1,0 +1,5012 @@
+{
+  "subclassLists": {
+    "Artificer": [
+      {
+        "subclass": "Alchemist",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "healing word",
+              "inflict wounds"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "acid arrow",
+              "flaming sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "gaseous form",
+              "mass healing word"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "blight",
+              "death ward"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "cloudkill",
+              "reincarnate"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Armorer",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "shield",
+              "thunderwave"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "mirror image",
+              "shatter"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "lightning bolt",
+              "thunder step"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "fire shield",
+              "storm sphere"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "destructive wave",
+              "wall of force"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Battle Smith",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "sanctuary",
+              "shield of faith"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "restoration",
+              "warding bond"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "aura of vitality",
+              "counterspell"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "aura of purity",
+              "death ward"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "circle of power",
+              "mass cure wounds"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Cartographer",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "faerie fire",
+              "guiding bolt"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "locate creature",
+              "locate object"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "clairvoyance",
+              "tiny hut"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "banishment",
+              "dimension door"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "passwall",
+              "scrying"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Enhanced",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "absorb elements",
+              "thunderous smite"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "alter self",
+              "spider climb"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "blinding smite",
+              "haste"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "freedom of movement",
+              "greater invisibility"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "banishing smite",
+              "skill empowerment"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Forgewright",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "compelled duel",
+              "zephyr strike"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "cloud of daggers",
+              "misty step"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "blinding smite",
+              "conjure volley"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "fire shield",
+              "staggering smite"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "banishing smite",
+              "steel wind strike"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Reanimator",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "false life",
+              "witch bolt"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "gentle repose",
+              "locate creature"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "animate dead",
+              "life transference"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "blight",
+              "death ward"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "enervation",
+              "raise dead"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Wandslinger",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "shield",
+              "thunderwave"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "blur",
+              "scorching ray"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "counterspell",
+              "lightning bolt"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "vitriolic sphere",
+              "wall of fire"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "cone of cold",
+              "wall of force"
+            ]
+          }
+        ]
+      }
+    ],
+    "Barbarian": [
+      {
+        "subclass": "Path of the Warden",
+        "type": "selection_list",
+        "rows": [
+          {
+            "spellLevel": 0,
+            "spells": [
+              "beckon air",
+              "control flame",
+              "create bonfire",
+              "druidcraft",
+              "frostbite",
+              "guidance",
+              "magic stone",
+              "mold earth",
+              "primal savagery",
+              "shape water",
+              "shillelagh",
+              "thorn whip",
+              "thunderclap"
+            ]
+          },
+          {
+            "spellLevel": 1,
+            "spells": [
+              "absorb elements",
+              "armor of agathys",
+              "compelled duel",
+              "cure wounds",
+              "earth tremor",
+              "ensnaring strike",
+              "entangle",
+              "fog cloud",
+              "hellish rebuke",
+              "inflict wounds",
+              "searing smite",
+              "thunderous smite",
+              "thunderwave"
+            ]
+          },
+          {
+            "spellLevel": 2,
+            "spells": [
+              "dust devil",
+              "earthbind",
+              "elemental blade",
+              "gust of wind",
+              "magic weapon",
+              "shatter",
+              "spike growth",
+              "warding wind"
+            ]
+          },
+          {
+            "spellLevel": 3,
+            "spells": [
+              "elemental weapon",
+              "grasping vine",
+              "plant growth",
+              "sleet storm",
+              "thunder step",
+              "tidal wave",
+              "wall of sand",
+              "wall of water",
+              "wind wall"
+            ]
+          },
+          {
+            "spellLevel": 4,
+            "spells": [
+              "control water",
+              "fire shield",
+              "guardian of nature",
+              "ice storm",
+              "pillars of earth",
+              "staggering smite",
+              "storm sphere"
+            ]
+          }
+        ]
+      }
+    ],
+    "Bard (v3.0.0, supplied website version)": [
+      {
+        "subclass": "Conspirator",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "disguise self"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "detect thoughts"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "fear"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "dominate creature"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "modify memory"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Dancer",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "jump"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "blur"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "haste"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "freedom of movement"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "far step"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Fool",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "hideous laughter",
+              "vicious mockery"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "misty step"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "irresistible dance"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "greater invisibility"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "mislead"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Medium",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "detect magic"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "augury"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "speak with dead"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "divination"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "contact other plane"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Mesmer",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "command"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "suggestion"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "hypnotic pattern"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "charm monster"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "geas"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Skald",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "compelled duel"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "aid"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "conjure volley"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "death ward"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "steel wind strike"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "True Singer",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "unseen servant"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "animate object"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "irresistible dance"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "fabricate"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "creation"
+            ]
+          }
+        ]
+      }
+    ],
+    "Blood Hunter": [
+      {
+        "subclass": "Order of the Witch Knight",
+        "type": "selection_list",
+        "rows": [
+          {
+            "spellLevel": 0,
+            "spells": [
+              "blade ward",
+              "booming blade",
+              "chill touch",
+              "control flame",
+              "friends",
+              "frostbite",
+              "green-flame blade",
+              "infestation",
+              "lightning lure",
+              "mage hand",
+              "magic stone",
+              "mind sliver",
+              "minor illusion",
+              "poison spray",
+              "prestidigitation",
+              "resistance",
+              "shocking grasp",
+              "spare the dying",
+              "sword burst",
+              "toll the dead",
+              "true strike"
+            ]
+          },
+          {
+            "spellLevel": 1,
+            "spells": [
+              "absorb elements",
+              "armor of agathys",
+              "arms of hadar",
+              "burning hands",
+              "cause fear",
+              "charm person",
+              "compelled duel",
+              "detect evil and good",
+              "expeditious retreat",
+              "false life",
+              "hellish rebuke",
+              "hex",
+              "illusory script",
+              "inflict wounds",
+              "protection from evil and good",
+              "searing smite",
+              "shield",
+              "thunderous smite",
+              "unseen servant",
+              "witch bolt"
+            ]
+          },
+          {
+            "spellLevel": 2,
+            "spells": [
+              "branding smite",
+              "cloud of daggers",
+              "crown of madness",
+              "darkness",
+              "earthbind",
+              "hold person",
+              "invisibility",
+              "mind spike",
+              "mirror image",
+              "misty step",
+              "ray of enfeeblement",
+              "scorching ray",
+              "shadow blade",
+              "shatter",
+              "spider climb",
+              "suggestion"
+            ]
+          },
+          {
+            "spellLevel": 3,
+            "spells": [
+              "blinding smite",
+              "counterspell",
+              "dispel magic",
+              "enemies abound",
+              "fear",
+              "hunger of hadar",
+              "hypnotic pattern",
+              "intellect fortress",
+              "magic circle",
+              "major image",
+              "remove curse",
+              "spirit shroud",
+              "vampiric touch"
+            ]
+          },
+          {
+            "spellLevel": 4,
+            "spells": [
+              "banishment",
+              "blight",
+              "charm monster",
+              "dimension door",
+              "elemental bane",
+              "hallucinatory terrain",
+              "phantasmal killer",
+              "shadow of moil",
+              "sickening radiance",
+              "staggering smite"
+            ]
+          }
+        ]
+      }
+    ],
+    "Cleric": [
+      {
+        "subclass": "Arcana Domain",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "detect magic",
+              "magic missile"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "magic weapon",
+              "rope trick"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "counterspell",
+              "dispel magic"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "arcane eye",
+              "Otiluke's resilient sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "arcane hand",
+              "wall of force"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Death Domain",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "false life",
+              "healing word"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "gentle repose",
+              "ray of enfeeblement"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "revivify",
+              "speak with dead"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "blight",
+              "death ward"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "antilife shell",
+              "mass cure wounds"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Forge Domain",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "identify",
+              "searing smite"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "animate objects",
+              "heat metal"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "elemental weapon",
+              "Melf's minute meteors"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "fabricate",
+              "wall of fire"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "creation",
+              "fabricate"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Life Domain",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "bless",
+              "cure wounds"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "aid",
+              "restoration"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "mass healing word",
+              "revivify"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "aura of life",
+              "death ward"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "mass cure wounds",
+              "raise dead"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Light Domain",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "faerie fire",
+              "guiding bolt"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "flaming sphere",
+              "scorching ray"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "daylight",
+              "fireball"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "guardian of faith",
+              "wall of fire"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "dawn",
+              "flame strike"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Tempest Domain",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "fog cloud",
+              "thunderwave"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "shatter",
+              "warding wind"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "call lightning",
+              "thunder step"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "ice storm",
+              "storm sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "control winds",
+              "destructive wave"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Trickery Domain",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "charm person",
+              "sleep"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "invisibility",
+              "pass without trace"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "dispel magic",
+              "hypnotic pattern"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "dominate creature",
+              "polymorph"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "modify memory",
+              "seeming"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "War Domain",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "divine favor",
+              "shield of faith"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "branding smite",
+              "spiritual weapon"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "conjure volley",
+              "crusader's mantle"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "freedom of movement",
+              "guardian of faith"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "holy weapon",
+              "steel wind strike"
+            ]
+          }
+        ]
+      }
+    ],
+    "Druid": [
+      {
+        "subclass": "Circle of Decay",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "gentle repose",
+              "inflict wounds"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "animate dead"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "blight"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "cloudkill"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Circle of the Land - Coast",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "fog cloud",
+              "misty step",
+              "shape water"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "tidal wave"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "watery sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "maelstrom"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Circle of the Land - Desert",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "control flame",
+              "dust devil",
+              "silent image"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "wall of sand"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "hallucinatory terrain"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "seeming"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Circle of the Land - Forest",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "barkskin",
+              "entangle",
+              "thorn whip"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "grasping vine"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "wall of thorns"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "tree stride"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Circle of the Land - Grassland",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "longstrider",
+              "pass without trace",
+              "primal savagery"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "haste"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "freedom of movement"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "far step"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Circle of the Land - Mountain",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "earth tremor",
+              "mold earth",
+              "spike growth"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "call lightning"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "pillars of earth"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "wall of stone"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Circle of the Land - Swamp",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "grease",
+              "infestation",
+              "spider climb"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "stinking cloud"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "giant insect"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "insect plague"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Circle of the Land - Tundra",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "frostbite",
+              "hold person",
+              "ice knife"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "slow"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "ice storm"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "cone of cold"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Circle of the Land - Underdark",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "blindness/deafness",
+              "poison spray",
+              "sleep"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "enemies abound"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "stone shape"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "passwall"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Circle of the Tides",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "healing word",
+              "misty step",
+              "prayer of healing",
+              "torrent"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "mass healing word",
+              "tidal wave"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "control water",
+              "watery sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "maelstrom",
+              "raise dead"
+            ]
+          }
+        ]
+      }
+    ],
+    "Fighter": [
+      {
+        "subclass": "Arcane Knight (Eldritch Knight)",
+        "type": "selection_list",
+        "rows": [
+          {
+            "spellLevel": 0,
+            "spells": [
+              "blade ward",
+              "booming blade",
+              "green-flame blade",
+              "light",
+              "lightning lure",
+              "mage hand",
+              "prestidigitation",
+              "resistance",
+              "shocking grasp",
+              "sword burst",
+              "tempestuous blade",
+              "true strike"
+            ]
+          },
+          {
+            "spellLevel": 1,
+            "spells": [
+              "absorb elements",
+              "armor of agathys",
+              "chromatic orb",
+              "compelled duel",
+              "faerie fire",
+              "feather fall",
+              "fog cloud",
+              "grease",
+              "hellish rebuke",
+              "jump",
+              "mage armor",
+              "magic missile",
+              "protection from evil and good",
+              "searing smite",
+              "shield",
+              "thunderous smite",
+              "zephyr strike"
+            ]
+          },
+          {
+            "spellLevel": 2,
+            "spells": [
+              "aura of frost",
+              "blur",
+              "branding smite",
+              "darkness",
+              "enlarge/reduce",
+              "invisibility",
+              "magic weapon",
+              "misty step",
+              "spider climb",
+              "warding wind"
+            ]
+          },
+          {
+            "spellLevel": 3,
+            "spells": [
+              "blinding smite",
+              "counterspell",
+              "dispel magic",
+              "fireball",
+              "flame arrows",
+              "fly",
+              "lightning arrow",
+              "minute meteors",
+              "protection from energy",
+              "thunder step"
+            ]
+          },
+          {
+            "spellLevel": 4,
+            "spells": [
+              "banishment",
+              "death ward",
+              "dimension door",
+              "fire shield",
+              "greater invisibility",
+              "resilient sphere",
+              "staggering smite"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Witchblade",
+        "type": "selection_list",
+        "rows": [
+          {
+            "spellLevel": 0,
+            "spells": [
+              "blade ward",
+              "booming blade",
+              "green-flame blade",
+              "infestation",
+              "lightning lure",
+              "mind sliver",
+              "minor illusion",
+              "poison spray",
+              "prestidigitation",
+              "sword burst",
+              "tempestuous blade",
+              "toll the dead",
+              "true strike"
+            ]
+          },
+          {
+            "spellLevel": 1,
+            "spells": [
+              "absorb elements",
+              "armor of agathys",
+              "arms of hadar",
+              "bane",
+              "cause fear",
+              "detect evil and good",
+              "expeditious retreat",
+              "false life",
+              "hellish rebuke",
+              "hex",
+              "inflict wounds",
+              "protection from evil and good",
+              "searing smite",
+              "shield",
+              "thunderous smite",
+              "unseen servant",
+              "witch bolt"
+            ]
+          },
+          {
+            "spellLevel": 2,
+            "spells": [
+              "cloud of daggers",
+              "crown of madness",
+              "darkness",
+              "hold person",
+              "invisibility",
+              "mind spike",
+              "mirror image",
+              "misty step",
+              "ray of enfeeblement",
+              "shadow blade",
+              "shatter",
+              "spider climb"
+            ]
+          },
+          {
+            "spellLevel": 3,
+            "spells": [
+              "blinding smite",
+              "counterspell",
+              "dispel magic",
+              "enemies abound",
+              "fear",
+              "hunger of hadar",
+              "major image",
+              "vampiric touch"
+            ]
+          },
+          {
+            "spellLevel": 4,
+            "spells": [
+              "banishment",
+              "blight",
+              "dimension door",
+              "hallucinatory terrain",
+              "phantasmal killer",
+              "shadow of moil",
+              "sickening radiance",
+              "staggering smite"
+            ]
+          }
+        ]
+      }
+    ],
+    "Magus": [
+      {
+        "subclass": "Order of Arcane Archers",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "ensnaring strike",
+              "hail of thorns"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "cordon of arrows",
+              "Melf's acid arrow"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "conjure volley",
+              "lightning arrow"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "accursed touch",
+              "arcane eye"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "scrying",
+              "swift quiver"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Order of Blades",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "compelled duel",
+              "zephyr strike"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "blur",
+              "misty step"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "elemental weapon",
+              "haste"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "fire shield",
+              "freedom of movement"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "steel wind strike",
+              "vorpal blade"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Order of Dragon Knights",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "absorb elements",
+              "command"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "dragon's breath",
+              "warding bond"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "elemental bane",
+              "fear"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "dominate creature",
+              "freedom of movement"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "awaken",
+              "summon dragon"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Order of Spellbreakers",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "bane",
+              "detect evil and good"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "blindness/deafness",
+              "silence"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "counterspell",
+              "magic circle"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "banishment",
+              "Otiluke's resilient sphere"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "dispel evil and good",
+              "planar binding"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Order of Warders",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "compelled duel",
+              "sanctuary"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "aid",
+              "warding bond"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "beacon of hope",
+              "life transference"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "death ward",
+              "Mordenkainen's faithful hound"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "antilife shell",
+              "circle of power"
+            ]
+          }
+        ]
+      }
+    ],
+    "Monk": [
+      {
+        "subclass": "Way of the Wu Jen",
+        "type": "selection_list",
+        "rows": [
+          {
+            "spellLevel": 0,
+            "spells": [
+              "beckon air",
+              "blade ward",
+              "control flame",
+              "create bonfire",
+              "druidcraft",
+              "frostbite",
+              "light",
+              "magic stone",
+              "mold earth",
+              "ray of frost",
+              "shape water",
+              "thorn whip",
+              "thunderclap"
+            ]
+          },
+          {
+            "spellLevel": 1,
+            "spells": [
+              "absorb elements",
+              "armor of agathys",
+              "burning hands",
+              "create water",
+              "earth tremor",
+              "ensnaring strike",
+              "entangle",
+              "fog cloud",
+              "hail of thorns",
+              "hellish rebuke",
+              "ice knife",
+              "sanctuary",
+              "thunderwave",
+              "witch bolt"
+            ]
+          },
+          {
+            "spellLevel": 2,
+            "spells": [
+              "barkskin",
+              "continual flame",
+              "dust devil",
+              "earthbind",
+              "earthen grasp",
+              "flame blade",
+              "flaming sphere",
+              "gust of wind",
+              "hold person",
+              "levitate",
+              "misty step",
+              "scorching ray",
+              "shatter",
+              "snowball swarm",
+              "spike growth",
+              "warding wind"
+            ]
+          },
+          {
+            "spellLevel": 3,
+            "spells": [
+              "call lightning",
+              "conjure elemental",
+              "erupting earth",
+              "fireball",
+              "fly",
+              "gaseous form",
+              "grasping vine",
+              "lightning bolt",
+              "meld into stone",
+              "minute meteors",
+              "plant growth",
+              "sleet storm",
+              "speak with plants",
+              "thunder step",
+              "tidal wave",
+              "wall of sand",
+              "wall of water",
+              "wind wall"
+            ]
+          },
+          {
+            "spellLevel": 4,
+            "spells": [
+              "control water",
+              "elemental bane",
+              "fire shield",
+              "freedom of movement",
+              "guardian of nature (tree)",
+              "ice storm",
+              "pillars of earth",
+              "resilient sphere",
+              "stone shape",
+              "stoneskin",
+              "storm sphere",
+              "wall of fire",
+              "watery sphere"
+            ]
+          }
+        ]
+      }
+    ],
+    "Paladin": [
+      {
+        "subclass": "Blackguard",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "cause fear",
+              "hellish rebuke"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "blindness/deafness",
+              "shadow blade"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "animate dead",
+              "summon fiend"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "accursed touch",
+              "create undead"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "spiritual sundering",
+              "vorpal blade"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oath of Conquest",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "cause fear",
+              "command"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "find steed",
+              "hold person"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "bestow curse",
+              "fear"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "dominate beast",
+              "staggering smite"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "dominate person",
+              "vorpal blade"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oath of Devotion",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "bless",
+              "shield of faith"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "find steed",
+              "hold person"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "bestow curse",
+              "fear"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "dominate beast",
+              "staggering smite"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "dominate person",
+              "vorpal blade"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oath of Glory",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "compelled duel",
+              "jump"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "enhance ability",
+              "magic weapon"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "haste",
+              "thunder step"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "death ward",
+              "freedom of movement"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "banishing smite",
+              "circle of power"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oath of Repentance",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "sanctuary",
+              "sleep"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "calm emotions",
+              "hold person"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "counterspell",
+              "hypnotic pattern"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "aura of life",
+              "Otiluke's resilient sphere"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "hold monster",
+              "wall of force"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oath of Splendor",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "absorb elements",
+              "burning hands"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "mirror image",
+              "scorching ray"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "Melf's minute meteors",
+              "summon elemental (chosen element only)"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "elemental bane",
+              "ice storm"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "contact other plane",
+              "flame strike"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oath of the Ancients",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "absorb elements",
+              "ensnaring strike"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "moonbeam",
+              "spike growth"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "grasping vine",
+              "plant growth"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "guardian of nature",
+              "ice storm"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "commune with nature",
+              "tree stride"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oath of the Throne (Crown)",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "command",
+              "compelled duel"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "find steed",
+              "warding bond"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "aura of vitality",
+              "spirit guardians"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "banishment",
+              "guardian of faith"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "circle of power",
+              "geas"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oath of Vengeance",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "bane",
+              "compelled duel"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "hold person",
+              "misty step"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "haste",
+              "nondetection"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "banishment",
+              "dimension door"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "far step",
+              "hold monster"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oath of Vigilance",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "alarm",
+              "ethereal anchor"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "locate creature",
+              "moonbeam"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "counterspell",
+              "nondetection"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "aura of purity",
+              "banishment"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "hold monster",
+              "scrying"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oathless",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "charm person",
+              "false life"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "invisibility",
+              "suggestion"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "gaseous form",
+              "vampiric touch"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "charm monster",
+              "greater invisibility"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "dominate person",
+              "passwall"
+            ]
+          }
+        ]
+      }
+    ],
+    "Ranger": [
+      {
+        "subclass": "Beast Master",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "animal friendship",
+              "beast bond"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "beast sense",
+              "warding bond"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "haste",
+              "protection from energy"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "death ward",
+              "freedom of movement"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "awaken",
+              "commune with nature"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Deep Stalker",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "cause fear",
+              "disguise self"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "darkness",
+              "invisibility"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "fear",
+              "nondetection"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "greater invisibility",
+              "phantasmal killer"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "mislead",
+              "seeming"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Drake Guard",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "absorb elements",
+              "command"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "dragon's breath",
+              "warding bond"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "elemental bane",
+              "fear"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "dominate creature",
+              "polymorph"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "awaken",
+              "summon dragon"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Fey Wanderer",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "cause fear",
+              "charm person"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "enthrall",
+              "misty step"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "dispel magic",
+              "summon fey"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "charm monster",
+              "dimension door"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "geas",
+              "mislead"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Hunter",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "entangle",
+              "faerie fire"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "spider climb",
+              "web"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "fly",
+              "gaseous form"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "arcane eye",
+              "giant insect"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "Bigby's hand",
+              "insect plague"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Monster Slayer",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "bane",
+              "protection from evil and good"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "moonbeam",
+              "see invisibility"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "magic circle",
+              "protection from energy"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "banishment",
+              "Mordenkainen's faithful hound"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "dispel evil and good",
+              "hold monster"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Planar Warden",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "alarm",
+              "protection from evil and good"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "misty step",
+              "rope trick"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "haste",
+              "magic circle"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "banishment",
+              "dimension door"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "planar binding",
+              "teleportation circle"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Spellbreaker",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "absorb elements",
+              "detect magic"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "blindness/deafness",
+              "silence"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "counterspell",
+              "dispel magic"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "arcane eye",
+              "Otiluke's resilient sphere"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "dispel evil and good",
+              "wall of force"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Swarm Keeper",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "entangle",
+              "faerie fire"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "spider climb",
+              "web"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "fly",
+              "gaseous form"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "arcane eye",
+              "giant insect"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "Bigby's hand",
+              "insect plague"
+            ]
+          }
+        ]
+      }
+    ],
+    "Rogue": [
+      {
+        "subclass": "Arcane Trickster",
+        "type": "selection_list",
+        "rows": [
+          {
+            "spellLevel": 0,
+            "spells": [
+              "acid splash",
+              "booming blade",
+              "dancing lights",
+              "fire bolt",
+              "friends",
+              "frostbite",
+              "green-flame blade",
+              "light",
+              "mage hand",
+              "magic stone",
+              "message",
+              "minor illusion",
+              "poison spray",
+              "prestidigitation",
+              "ray of frost",
+              "shocking grasp"
+            ]
+          },
+          {
+            "spellLevel": 1,
+            "spells": [
+              "alarm",
+              "bane",
+              "catapult",
+              "cause fear",
+              "charm person",
+              "color spray",
+              "comprehend languages",
+              "conjure familiar",
+              "detect magic",
+              "detect poison and disease",
+              "disguise self",
+              "dissonant whispers",
+              "faerie fire",
+              "feather fall",
+              "floating disk",
+              "fog cloud",
+              "grease",
+              "hideous laughter",
+              "identify",
+              "illusory script",
+              "jump",
+              "longstrider",
+              "silent image",
+              "sleep",
+              "snare",
+              "unseen servant"
+            ]
+          },
+          {
+            "spellLevel": 2,
+            "spells": [
+              "blindness/deafness",
+              "blur",
+              "calm emotions",
+              "crown of madness",
+              "darkness",
+              "darkvision",
+              "enlarge/reduce",
+              "hold person",
+              "invisibility",
+              "levitate",
+              "lock/unlock",
+              "magic aura",
+              "magic mouth",
+              "mind whip",
+              "mirror image",
+              "misty step",
+              "phantasmal force",
+              "rope trick",
+              "see invisibility",
+              "shadow blade",
+              "silence",
+              "spider climb",
+              "suggestion"
+            ]
+          },
+          {
+            "spellLevel": 3,
+            "spells": [
+              "blink",
+              "counterspell",
+              "dispel magic",
+              "enemies abound",
+              "fear",
+              "hypnotic pattern",
+              "major image",
+              "nondetection",
+              "sending",
+              "tiny servant"
+            ]
+          },
+          {
+            "spellLevel": 4,
+            "spells": [
+              "charm monster",
+              "confusion",
+              "dimension door",
+              "freedom of movement",
+              "greater invisibility",
+              "hallucinatory terrain",
+              "phantasmal killer"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Avenger",
+        "type": "selection_list",
+        "rows": [
+          {
+            "spellLevel": 1,
+            "spells": [
+              "bane",
+              "bless",
+              "cause fear",
+              "charm person",
+              "command",
+              "compelled duel",
+              "comprehend languages",
+              "divine favor",
+              "ethereal anchor",
+              "expeditious retreat",
+              "guiding bolt",
+              "heroism",
+              "inflict wounds",
+              "sanctuary",
+              "searing smite",
+              "shield of faith",
+              "thunderous smite",
+              "wrathful smite"
+            ]
+          },
+          {
+            "spellLevel": 2,
+            "spells": [
+              "aid",
+              "augury",
+              "blindness/deafness",
+              "branding smite",
+              "darkness",
+              "invisibility",
+              "locate creature",
+              "mind spike",
+              "misty step",
+              "pass without trace",
+              "shadow blade",
+              "silence",
+              "suggestion",
+              "zone of truth"
+            ]
+          },
+          {
+            "spellLevel": 3,
+            "spells": [
+              "bestow curse",
+              "blinding smite",
+              "clairvoyance",
+              "daylight",
+              "dispel magic",
+              "fear",
+              "guardian of faith",
+              "speak with dead",
+              "spectral passage",
+              "spirit shroud",
+              "vampiric touch"
+            ]
+          },
+          {
+            "spellLevel": 4,
+            "spells": [
+              "accursed touch",
+              "banishment",
+              "blight",
+              "death ward",
+              "divination",
+              "staggering smite"
+            ]
+          }
+        ]
+      }
+    ],
+    "Shaman": [
+      {
+        "subclass": "Curse Binder",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "bane",
+              "cause fear"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "blindness/deafness",
+              "ray of enfeeblement"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "bestow curse",
+              "vampiric touch"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "blight",
+              "phantasmal killer"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "contagion",
+              "enervation"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Far Seer",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "comprehend languages",
+              "detect magic"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "augury",
+              "detect thoughts"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "clairvoyance",
+              "tongues"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "arcane eye",
+              "divination"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "contact other plane",
+              "scrying"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Spirit Warrior",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "heroism",
+              "shield of faith"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "spiritual weapon",
+              "totemic cowl"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "clairvoyance",
+              "spirit shroud"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "guardian of faith",
+              "staggering smite"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "contact other plane",
+              "steel wind strike"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Wild Heart",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "animal friendship",
+              "jump"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "locate creature",
+              "pass without trace"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "conjure animals",
+              "fear"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "dominate beast",
+              "freedom of movement"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "hold monster",
+              "tree stride"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Witch Doctor",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "bless",
+              "detect poison and disease"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "restoration",
+              "warding bond"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "beacon of hope",
+              "revivify"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "aura of life",
+              "death ward"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "creation",
+              "reincarnate"
+            ]
+          }
+        ]
+      }
+    ],
+    "Sorcerer": [
+      {
+        "subclass": "Aberrant Sorcery",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "arms of hadar",
+              "dissonant whispers"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "detect thoughts",
+              "mystic spear"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "cerebral blast",
+              "hunger of hadar"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "eldritch tentacles",
+              "summon aberration"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "psychic crush",
+              "telekinesis"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Divine Sorcery",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "bless",
+              "guiding bolt"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "aid",
+              "restoration"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "beacon of hope",
+              "revivify"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "divination",
+              "guardian of faith"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "dispel evil and good",
+              "summon celestial"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Draconic Sorcery - Common",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "command"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "dragon's breath"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "elemental bane"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "dominate creature"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "conjure dragon"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Draconic Sorcery - Black / Copper",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "caustic brew"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "acid arrow"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "gaseous form"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "vitriolic sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "contagion"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Draconic Sorcery - Blue / Bronze",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "witch bolt"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "dust devil"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "lightning bolt"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "storm sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "control winds"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Draconic Sorcery - Gold",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "sleep"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "warding wind"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "slow"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "resilient sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "flame strike"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Draconic Sorcery - Green",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "ray of sickness"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "suggestion"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "stinking cloud"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "accursed touch"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "cloudkill"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Draconic Sorcery - Red / Brass",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "burning hands"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "scorching ray"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "fireball"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "wall of fire"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "immolation"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Draconic Sorcery - White / Silver",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "ice knife"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "snowball swarm"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "sleet storm"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "ice storm"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "cone of cold"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Flame Sorcery",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "burning hands",
+              "hellish rebuke"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "flaming sphere",
+              "scorching ray"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "conjure elemental (fire)",
+              "fireball"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "fire shield",
+              "wall of fire"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "flame strike",
+              "immolation"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Oceanic Sorcery",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "create or destroy water",
+              "torrent"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "blur",
+              "hold person"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "conjure elemental (water)",
+              "tidal wave"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "control water",
+              "watery sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "hold monster",
+              "maelstrom"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Prime Sorcery",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "protection from evil and good",
+              "sanctuary"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "aid",
+              "restoration"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "counterspell",
+              "dispel magic"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "banishment",
+              "resilient sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "dispel evil and good",
+              "wall of force"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Shadow Sorcery",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "false life",
+              "ray of sickness"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "darkness",
+              "shadow blade"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "enemies abound",
+              "summon undead"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "phantasmal killer",
+              "shadow of moil"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "enervation",
+              "negative energy flood"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Stone Sorcery",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "earth tremor",
+              "sanctuary"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "earthen grasp",
+              "spike growth"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "conjure elemental (earth)",
+              "erupting earth"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "pillars of earth",
+              "stone shape"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "steel wind strike",
+              "wall of stone"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Storm Sorcery",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "feather fall",
+              "thunderwave"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "gust of wind",
+              "shatter"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "call lightning",
+              "conjure elemental (air)"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "freedom of movement",
+              "storm sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "arcane hand",
+              "control winds"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Wild Sorcery",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 1,
+            "spells": [
+              "chaos bolt",
+              "color spray"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "animate object",
+              "enlarge/reduce"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "blink",
+              "hypnotic pattern"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "confusion",
+              "polymorph"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "reincarnate",
+              "wall of force"
+            ]
+          }
+        ]
+      }
+    ],
+    "Vessel": [
+      {
+        "subclass": "The Ascended",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "arcane lance",
+              "shield"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "hold person",
+              "invisibility"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "counterspell",
+              "Melf's minute meteors"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "arcane eye",
+              "Otiluke's resilient sphere"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "legend lore",
+              "wall of force"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "The Cataclysm - Common",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "absorb elements"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "elemental blade"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "fly"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "summon elemental (chosen element only)"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "Bigby's hand"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "The Cataclysm - Air",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "beckon air",
+              "thunderwave"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "dust devil"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "sonic wave"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "storm sphere"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "control winds"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "The Cataclysm - Earth",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "earth tremor",
+              "mold earth"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "spike growth"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "erupting earth"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "accursed touch"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "wall of stone"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "The Cataclysm - Fire",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "control flame",
+              "hellish rebuke"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "flaming sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "fireball"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "wall of fire"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "flame strike"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "The Cataclysm - Water",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "shape water",
+              "torrent"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "misty step"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "tidal wave"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "watery sphere"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "maelstrom"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "The Cursed",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "cause fear",
+              "hellish rebuke"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "flame whip",
+              "scorching ray"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "fireball",
+              "vampiric touch"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "dominate beast",
+              "wall of fire"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "destructive wave",
+              "insect plague"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "The Fallen",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "ethereal anchor",
+              "guiding bolt"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "branding smite",
+              "spiritual weapon"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "revivify",
+              "spirit shroud"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "banishment",
+              "guardian of faith"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "flame strike",
+              "summon celestial"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "The Formless",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "entangle",
+              "Tasha's caustic brew"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "hold person",
+              "web"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "life transference",
+              "slow"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "grasping vine",
+              "vitriolic sphere"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "contagion",
+              "hold monster"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "The Trickster",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "charm person",
+              "disguise self"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "invisibility",
+              "misty step"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "hypnotic pattern",
+              "summon fey"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "charm monster",
+              "dimension door"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "dream",
+              "mislead"
+            ]
+          }
+        ]
+      }
+    ],
+    "Warlock": [
+      {
+        "subclass": "Archfey",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "faerie fire",
+              "sleep"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "misty step",
+              "phantasmal force"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "fear",
+              "hypnotic pattern"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "greater invisibility",
+              "hallucinatory terrain"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "mislead",
+              "seeming"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Darklord",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "hex",
+              "inflict wounds"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "shadow blade",
+              "silence"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "enemies abound",
+              "fear"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "accursed touch",
+              "phantasmal killer"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "dream",
+              "enervation"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Deep One",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "create water",
+              "torrent"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "aura of frost",
+              "gust of wind"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "sleet storm",
+              "tidal wave"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "control water",
+              "eldritch tentacles"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "cone of cold",
+              "maelstrom"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Exalted",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "cure wounds",
+              "guiding bolt"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "flaming sphere",
+              "restoration"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "daylight",
+              "revivify"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "guardian of faith",
+              "wall of fire"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "conjure celestial",
+              "flame strike"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Fiend",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "command",
+              "hellish rebuke"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "blindness/deafness",
+              "flame whip"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "bestow curse",
+              "fireball"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "blight",
+              "wall of fire"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "cloudkill",
+              "immolation"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Great Old One",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "arms of hadar",
+              "dissonant whispers"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "detect thoughts",
+              "Tasha's mind whip"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "clairvoyance",
+              "hunger of hadar"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "confusion",
+              "eldritch tentacles"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "modify memory",
+              "telekinesis"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Noble Genie - Common",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "sleep"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "enlarge/reduce"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "fly"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "polymorph"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "mage hand"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Noble Genie - Dao",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "sanctuary"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "spike growth"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "meld into stone"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "pillars of earth"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "wall of stone"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Noble Genie - Djinn",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "thunderwave"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "gust of wind"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "gaseous form"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "greater invisibility"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "seeming"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Noble Genie - Efreeti",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "burning hands"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "flaming sphere"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "Melf's minute meteors"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "fire shield"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "flame strike"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Noble Genie - Marid",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 3,
+            "spells": [
+              "torrent"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "misty step"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "tidal wave"
+            ]
+          },
+          {
+            "classLevel": 13,
+            "spells": [
+              "watery sphere"
+            ]
+          },
+          {
+            "classLevel": 17,
+            "spells": [
+              "cone of cold"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Undying",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "cause fear",
+              "ray of sickness"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "blindness/deafness",
+              "ray of enfeeblement"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "fear",
+              "phantom steed"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "blight",
+              "death ward"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "antilife shell",
+              "contagion"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Wyrm",
+        "type": "granted_spells",
+        "rows": [
+          {
+            "classLevel": 2,
+            "spells": [
+              "burning hands",
+              "command"
+            ]
+          },
+          {
+            "classLevel": 3,
+            "spells": [
+              "dragon's breath",
+              "scorching ray"
+            ]
+          },
+          {
+            "classLevel": 5,
+            "spells": [
+              "fear",
+              "fireball"
+            ]
+          },
+          {
+            "classLevel": 7,
+            "spells": [
+              "dominate creature",
+              "wall of fire"
+            ]
+          },
+          {
+            "classLevel": 9,
+            "spells": [
+              "conjure dragon",
+              "dominate person"
+            ]
+          }
+        ]
+      }
+    ],
+    "Warlord": [
+      {
+        "subclass": "Gallant",
+        "type": "selection_list",
+        "rows": [
+          {
+            "spellLevel": 1,
+            "spells": [
+              "bane",
+              "bless",
+              "cause fear",
+              "charm person",
+              "command",
+              "compelled duel",
+              "disguise self",
+              "dissonant whispers",
+              "faerie fire",
+              "heroism",
+              "hideous laughter",
+              "longstrider",
+              "sleep",
+              "thunderous smite",
+              "thunderwave"
+            ]
+          },
+          {
+            "spellLevel": 2,
+            "spells": [
+              "aid",
+              "calm emotions",
+              "enhance ability",
+              "find steed",
+              "magic mouth",
+              "magic weapon",
+              "mirror image",
+              "pyrotechnics",
+              "restoration",
+              "shatter",
+              "silence",
+              "suggestion",
+              "warding bond"
+            ]
+          },
+          {
+            "spellLevel": 3,
+            "spells": [
+              "beacon of hope",
+              "crusader's mantle",
+              "dire wail",
+              "dispel magic",
+              "fear",
+              "haste",
+              "hypnotic pattern",
+              "irresistible dance",
+              "nondetection",
+              "sending",
+              "slow",
+              "sonic wave"
+            ]
+          },
+          {
+            "spellLevel": 4,
+            "spells": [
+              "aura of life",
+              "aura of purity",
+              "charm monster",
+              "compulsion",
+              "confusion",
+              "death ward",
+              "freedom of movement"
+            ]
+          }
+        ]
+      },
+      {
+        "subclass": "Zeal",
+        "type": "selection_list",
+        "rows": [
+          {
+            "spellLevel": 0,
+            "spells": [
+              "blade ward",
+              "booming blade",
+              "green-flame blade",
+              "light",
+              "message",
+              "resistance",
+              "sacred flame",
+              "spare the dying",
+              "sword burst",
+              "thaumaturgy",
+              "toll the dead",
+              "true strike"
+            ]
+          },
+          {
+            "spellLevel": 1,
+            "spells": [
+              "bless",
+              "command",
+              "compelled duel",
+              "cure wounds",
+              "divine favor",
+              "ethereal anchor",
+              "guiding bolt",
+              "heroism",
+              "inflict wounds",
+              "jump",
+              "protection from evil and good",
+              "sanctuary",
+              "searing smite",
+              "shield of faith",
+              "thunderous smite",
+              "wrathful smite"
+            ]
+          },
+          {
+            "spellLevel": 2,
+            "spells": [
+              "aid",
+              "blindness/deafness",
+              "branding smite",
+              "darkness",
+              "find steed",
+              "magic weapon",
+              "restoration",
+              "spiritual weapon",
+              "warding bond",
+              "zone of truth"
+            ]
+          },
+          {
+            "spellLevel": 3,
+            "spells": [
+              "aura of vitality",
+              "beacon of hope",
+              "blinding smite",
+              "conjure volley",
+              "crusader's mantle",
+              "flame arrows",
+              "protection from energy",
+              "remove curse",
+              "revivify",
+              "spirit guardians"
+            ]
+          },
+          {
+            "spellLevel": 4,
+            "spells": [
+              "aura of life",
+              "aura of purity",
+              "banishment",
+              "death ward",
+              "guardian of faith",
+              "staggering smite"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "additionalNamedGrants": [
+    {
+      "class": "Barbarian",
+      "subclass": "Path of Elemental Chaos",
+      "classLevel": 3,
+      "spells": [
+        "beckon air"
+      ],
+      "condition": "Air only"
+    },
+    {
+      "class": "Barbarian",
+      "subclass": "Path of Elemental Chaos",
+      "classLevel": 3,
+      "spells": [
+        "control flame"
+      ],
+      "condition": "Flame only"
+    },
+    {
+      "class": "Barbarian",
+      "subclass": "Path of Elemental Chaos",
+      "classLevel": 3,
+      "spells": [
+        "shape water"
+      ],
+      "condition": "Water only"
+    },
+    {
+      "class": "Barbarian",
+      "subclass": "Path of the Mutant",
+      "classLevel": 6,
+      "spells": [
+        "acid splash"
+      ],
+      "condition": "Acid Bile mutation only; optional"
+    },
+    {
+      "class": "Bard (project v2.0.0)",
+      "subclass": "Fool",
+      "classLevel": 3,
+      "spells": [
+        "vicious mockery"
+      ],
+      "condition": "Bonus cantrip; alternative Bard cantrip if already known"
+    },
+    {
+      "class": "Bard (project v2.0.0)",
+      "subclass": "Mesmer",
+      "classLevel": 3,
+      "spells": [
+        "friends",
+        "charm person",
+        "command"
+      ],
+      "condition": "Known spells"
+    },
+    {
+      "class": "Bard (project v2.0.0)",
+      "subclass": "True Singer",
+      "classLevel": 15,
+      "spells": [
+        "awaken"
+      ],
+      "condition": "Known spell"
+    },
+    {
+      "class": "Blood Hunter",
+      "subclass": "Order of the Mutant",
+      "classLevel": 7,
+      "spells": [
+        "acid splash"
+      ],
+      "condition": "Acid Bile mutation only; optional"
+    },
+    {
+      "class": "Cleric",
+      "subclass": "Light Domain",
+      "classLevel": 2,
+      "spells": [
+        "light"
+      ],
+      "condition": "Bonus cantrip; alternative Cleric cantrip if already known"
+    },
+    {
+      "class": "Cleric",
+      "subclass": "Tempest Domain",
+      "classLevel": 18,
+      "spells": [
+        "storm of vengeance"
+      ],
+      "condition": "Always prepared"
+    },
+    {
+      "class": "Druid",
+      "subclass": "Circle of Decay",
+      "classLevel": 3,
+      "spells": [
+        "chill touch"
+      ],
+      "condition": "Bonus cantrip"
+    },
+    {
+      "class": "Druid",
+      "subclass": "Circle of the Tides",
+      "classLevel": 3,
+      "spells": [
+        "shape water"
+      ],
+      "condition": "Bonus cantrip"
+    },
+    {
+      "class": "Fighter",
+      "subclass": "Sylvan Archer",
+      "classLevel": 3,
+      "spells": [
+        "druidcraft"
+      ],
+      "condition": "Bonus cantrip"
+    },
+    {
+      "class": "Monk",
+      "subclass": "Way of the Astral Warrior",
+      "classLevel": 6,
+      "spells": [
+        "thaumaturgy"
+      ],
+      "condition": "Bonus cantrip"
+    },
+    {
+      "class": "Sorcerer",
+      "subclass": "Flame Sorcery",
+      "classLevel": 1,
+      "spells": [
+        "control flame"
+      ],
+      "condition": "Bonus cantrip"
+    },
+    {
+      "class": "Sorcerer",
+      "subclass": "Oceanic Sorcery",
+      "classLevel": 1,
+      "spells": [
+        "shape water"
+      ],
+      "condition": "Bonus cantrip"
+    },
+    {
+      "class": "Sorcerer",
+      "subclass": "Stone Sorcery",
+      "classLevel": 1,
+      "spells": [
+        "mold earth"
+      ],
+      "condition": "Bonus cantrip"
+    },
+    {
+      "class": "Sorcerer",
+      "subclass": "Storm Sorcery",
+      "classLevel": 1,
+      "spells": [
+        "beckon air"
+      ],
+      "condition": "Bonus cantrip"
+    },
+    {
+      "class": "Sorcerer",
+      "subclass": "Storm Sorcery",
+      "classLevel": 14,
+      "spells": [
+        "wind walk"
+      ],
+      "condition": "Additional known spell"
+    }
+  ]
+}

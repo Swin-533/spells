@@ -499,6 +499,14 @@
 </header>
 
 <main>
+  <details id="subclassLists" class="spell-card" style="margin-bottom:1rem">
+    <summary>Списки заклинаний подклассов</summary>
+    <p>
+      <label>Класс <select id="subclassClass"></select></label>
+      <label>Подкласс или вариант <select id="subclassChoice"></select></label>
+    </p>
+    <div id="subclassRows" aria-live="polite"></div>
+  </details>
   <section class="controls">
     <div class="search-row">
       <input type="text" id="searchInput" class="search-input" placeholder="Поиск по названию (RU/EN)..." autocomplete="off">
@@ -1768,7 +1776,119 @@ updateFiltersSummary();
 
 applyViewUi();
 cardsGrid.innerHTML = '<div class="empty-state">Загрузка заклинаний…</div>';
-loadSpells()
+
+const subclassPanel = document.getElementById('subclassLists');
+const subclassClass = document.getElementById('subclassClass');
+const subclassChoice = document.getElementById('subclassChoice');
+const subclassRows = document.getElementById('subclassRows');
+const subclassClasses = {
+  Artificer: 'Изобретатель', Barbarian: 'Варвар', Bard: 'Бард',
+  'Blood Hunter': 'Кровавый охотник', Cleric: 'Жрец', Druid: 'Друид',
+  Fighter: 'Воин', Magus: 'Магус', Monk: 'Монах', Paladin: 'Паладин',
+  Ranger: 'Следопыт', Rogue: 'Плут', Shaman: 'Шаман', Sorcerer: 'Чародей',
+  Vessel: 'Сосуд', Warlock: 'Колдун', Warlord: 'Военачальник'
+};
+
+function subclassClassLabel(key) {
+  const base = key.split(' (')[0];
+  return (subclassClasses[base] || base) + (base === 'Bard' ? (key.includes('v2.') ? ' v2.0.0' : ' v3.0.0') : '');
+}
+
+function subclassSpellKey(name) {
+  return name.toLowerCase().replace(/[^a-z0-9]/g, '');
+}
+
+function setupSubclassLists(data) {
+  const classes = new Map(Object.entries(data.subclassLists).map(([name, lists]) =>
+    [name, new Map(lists.map(list => [list.subclass, {
+      regular: list.rows, additional: []
+    }]))]
+  ));
+  for (const grant of data.additionalNamedGrants) {
+    if (!classes.has(grant.class)) classes.set(grant.class, new Map());
+    const lists = classes.get(grant.class);
+    if (!lists.has(grant.subclass)) lists.set(grant.subclass, { regular: [], additional: [] });
+    lists.get(grant.subclass).additional.push(grant);
+  }
+  const spellIndex = new Map();
+  for (const spell of SPELLS) spellIndex.set(subclassSpellKey(spell.nameEn), spell);
+  for (const spell of SPELLS) {
+    for (const alias of spell.aliases) {
+      const key = subclassSpellKey(alias);
+      if (!spellIndex.has(key)) spellIndex.set(key, spell);
+    }
+  }
+
+  function renderSpell(name) {
+    const [, base, restriction] = name.match(/^(.*?)\s*\(([^()]*)\)$/) || [null, name, null];
+    const aliases = { 'arcane lance': 'mystic spear', 'summon dragon': 'conjure dragon' };
+    const spell = spellIndex.get(subclassSpellKey(aliases[base.toLowerCase()] || base));
+    const condition = restriction ? ' (' + escapeHtml(restriction) + ')' : '';
+    if (!spell) return escapeHtml(name) + ' <small>— нет в сборнике</small>';
+    const label = escapeHtml(spell.nameRu) + ' [' + escapeHtml(spell.nameEn) + ']' + condition;
+    return '<details data-subclass-spell="' + SPELLS.indexOf(spell) + '"><summary>' + label +
+      '</summary><div></div></details>';
+  }
+
+  function renderRow(row) {
+    const level = row.classLevel != null ? 'Уровень класса ' + row.classLevel :
+      (row.spellLevel === 0 ? 'Заговоры' : 'Круг заклинания ' + row.spellLevel);
+    const condition = row.condition ? ' · ' + escapeHtml(row.condition) : '';
+    return '<h4>' + escapeHtml(level) + condition + '</h4><ul>' +
+      row.spells.map(name => '<li>' + renderSpell(name) + '</li>').join('') + '</ul>';
+  }
+
+  function showRows() {
+    const lists = classes.get(subclassClass.value);
+    const name = subclassChoice.value;
+    const entry = lists.get(name);
+    if (!entry) {
+      subclassRows.textContent = 'Выберите подкласс.';
+      return;
+    }
+    const commonName = name.split(' - ')[0] + ' - Common';
+    const common = commonName === name ? [] : (lists.get(commonName)?.regular || []);
+    subclassRows.innerHTML = (common.length ? '<h3>Общие заклинания</h3>' + common.map(renderRow).join('') +
+      '<h3>Заклинания варианта</h3>' : '') + entry.regular.map(renderRow).join('') +
+      (entry.additional.length ? '<h3>Дополнительные заклинания</h3>' + entry.additional.map(renderRow).join('') : '');
+  }
+
+  function showChoices() {
+    const options = [...classes.get(subclassClass.value).keys()].filter(name => !name.endsWith(' - Common'));
+    subclassChoice.replaceChildren(new Option('Выберите подкласс', ''), ...options.map(name => new Option(name, name)));
+    showRows();
+  }
+
+  const keys = [...classes.keys()].sort((a, b) => subclassClassLabel(a).localeCompare(subclassClassLabel(b), 'ru'));
+  subclassClass.replaceChildren(...keys.map(key => new Option(subclassClassLabel(key), key)));
+  subclassClass.addEventListener('change', showChoices);
+  subclassChoice.addEventListener('change', showRows);
+  subclassRows.addEventListener('toggle', event => {
+    const detail = event.target;
+    if (detail.open && detail.dataset.subclassSpell !== undefined && !detail.lastElementChild.hasChildNodes()) {
+      detail.lastElementChild.innerHTML = spellCardHtml(SPELLS[Number(detail.dataset.subclassSpell)]);
+    }
+  }, true);
+  showChoices();
+}
+
+subclassPanel.addEventListener('toggle', async () => {
+  if (!subclassPanel.open || subclassPanel.dataset.loaded) return;
+  subclassPanel.dataset.loaded = 'pending';
+  subclassRows.textContent = 'Загрузка списков…';
+  try {
+    const response = await fetch('subclass-spells.json', { cache: 'no-cache' });
+    if (!response.ok) throw new Error('Subclass lists unavailable');
+    await subclassCatalogReady;
+    setupSubclassLists(await response.json());
+    subclassPanel.dataset.loaded = 'done';
+  } catch {
+    delete subclassPanel.dataset.loaded;
+    subclassRows.textContent = 'Не удалось загрузить списки. Закройте и снова откройте раздел.';
+  }
+});
+
+const subclassCatalogReady = loadSpells()
   .then(() => {
     buildFilters();
     buildEditor();
