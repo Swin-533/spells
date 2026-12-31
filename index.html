@@ -536,7 +536,6 @@
         <span class="filter-label">Подклассы:</span>
         <span id="subclassGroups" class="filter-group" style="margin:0"></span>
       </div>
-      <div id="subclassRows" aria-live="polite"></div>
       <div class="filter-group"><span class="filter-label">Тип урона:</span><span id="damageChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Спасбросок:</span><span id="saveChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Ритуал:</span><button type="button" class="chip" data-bool="ritual" data-value="true">Да</button><button type="button" class="chip" data-bool="ritual" data-value="false">Нет</button></div>
@@ -1006,7 +1005,7 @@ function getSearchIndex(spell) {
 function emptyState() {
   return {
     query: '', deep: false,
-    levels: new Set(), schools: new Set(), classes: new Set(),
+    levels: new Set(), schools: new Set(), classes: new Set(), subclasses: new Set(),
     damages: new Set(), saves: new Set(),
     favorites: false, ritual: null, concentration: null, healing: false, tempHits: false,
     sources: new Set(), laserMode: null, homebrewMode: null,
@@ -1027,7 +1026,7 @@ const searchInput = document.getElementById('searchInput');
 const deepSearch = document.getElementById('deepSearch');
 
 function activeFilterCount() {
-  return state.levels.size + state.schools.size + state.classes.size +
+  return state.levels.size + state.schools.size + state.classes.size + state.subclasses.size +
     state.damages.size + state.saves.size + state.sources.size + state.ranges.size + state.castings.size + state.durations.size + state.components.size + (state.favorites ? 1 : 0) +
     (state.ritual !== null ? 1 : 0) + (state.concentration !== null ? 1 : 0) +
     (state.healing ? 1 : 0) + (state.tempHits ? 1 : 0) + (state.laserMode ? 1 : 0) + (state.homebrewMode ? 1 : 0);
@@ -1117,6 +1116,7 @@ function buildFilters() {
   SCHOOLS.forEach(school => makeChip(schoolBox, school, school, state.schools));
 
   const classes = [...new Set(SPELLS.flatMap(s => s.classes))].sort((a, b) => a.localeCompare(b, 'ru'));
+  if (subclassLabels.length) buildSubclassChips();
   classes.forEach(name => makeChip(classBox, name, name, state.classes));
   DAMAGE_TYPES.forEach(type => makeChip(damageBox, type.label, type.id, state.damages));
   SAVE_TYPES.forEach(type => makeChip(saveBox, type.label, type.id, state.saves));
@@ -1245,6 +1245,7 @@ function filterSpells() {
   const filtered = SPELLS.filter(spell => {
     if (state.levels.size && !state.levels.has(spell.level)) return false;
     if (state.schools.size && !state.schools.has(spell.school)) return false;
+    if (state.subclasses.size && !spell.subclasses?.some(label => state.subclasses.has(label))) return false;
     if (state.classes.size && !spell.classes.some(c => state.classes.has(c))) return false;
     if (state.damages.size && !spell.damage.some(t => state.damages.has(t))) return false;
     if (state.saves.size && !spell.saves.some(t => state.saves.has(t))) return false;
@@ -1775,7 +1776,13 @@ applyViewUi();
 cardsGrid.innerHTML = '<div class="empty-state">Загрузка заклинаний…</div>';
 
 const subclassGroups = document.getElementById('subclassGroups');
-const subclassRows = document.getElementById('subclassRows');
+const subclassLabels = [];
+function buildSubclassChips() {
+  subclassGroups.replaceChildren();
+  for (const label of subclassLabels) {
+    makeChip(subclassGroups, label, label, state.subclasses);
+  }
+}
 function subclassSpellKey(name) {
   return name.toLowerCase().replace(/[^a-z0-9]/g, '');
 }
@@ -1791,72 +1798,33 @@ function setupSubclassLists(data) {
     }
   }
 
-  function renderSpell(name) {
-    const [, base, restriction] = name.match(/^(.*?)\s*\(([^()]*)\)$/) || [null, name, null];
-    const aliases = { 'arcane lance': 'mystic spear', 'summon dragon': 'conjure dragon' };
-    const spell = spellIndex.get(subclassSpellKey(aliases[base.toLowerCase()] || base));
-    const condition = restriction ? ' (' + escapeHtml(restriction) + ')' : '';
-    if (!spell) return escapeHtml(name) + ' <small>— нет в сборнике</small>';
-    const label = escapeHtml(spell.nameRu) + ' [' + escapeHtml(spell.nameEn) + ']' + condition;
-    return '<details data-subclass-spell="' + SPELLS.indexOf(spell) + '"><summary>' + label +
-      '</summary><div></div></details>';
-  }
-
-  function renderRow(row) {
-    const level = row.spellLevel === 0 ? 'Заговоры' : 'Круг заклинания ' + row.spellLevel;
-    return '<h4>' + escapeHtml(level) + '</h4><ul>' +
-      row.spells.map(name => '<li>' + renderSpell(name) + '</li>').join('') + '</ul>';
-  }
-
-  function showRows(list) {
-    subclassRows.innerHTML = '<h3>' + escapeHtml(list.subclass) + '</h3>' + list.rows.map(renderRow).join('');
-  }
-
-  let active;
+  const aliases = { 'arcane lance': 'mystic spear', 'summon dragon': 'conjure dragon' };
   for (const [className, lists] of classes) {
     for (const list of lists) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'chip';
-      button.textContent = list.subclass + ' (' + className + ')';
-      button.setAttribute('aria-pressed', 'false');
-      button.addEventListener('click', () => {
-        if (active === button) {
-          button.classList.remove('active');
-          button.setAttribute('aria-pressed', 'false');
-          active = null;
-          subclassRows.replaceChildren();
-          return;
+      const label = list.subclass + ' (' + className + ')';
+      subclassLabels.push(label);
+      for (const row of list.rows) {
+        for (const name of row.spells) {
+          const base = name.replace(/\s*\([^()]*\)$/, '').toLowerCase();
+          const spell = spellIndex.get(subclassSpellKey(aliases[base] || base));
+          if (!spell) continue;
+          spell.subclasses ??= [];
+          spell.subclasses.push(label);
         }
-        if (active) {
-          active.classList.remove('active');
-          active.setAttribute('aria-pressed', 'false');
-        }
-        active = button;
-        button.classList.add('active');
-        button.setAttribute('aria-pressed', 'true');
-        showRows(list);
-      });
-      subclassGroups.append(button);
+      }
     }
   }
-  subclassRows.addEventListener('toggle', event => {
-    const detail = event.target;
-    if (detail.open && detail.dataset.subclassSpell !== undefined && !detail.lastElementChild.hasChildNodes()) {
-      detail.lastElementChild.innerHTML = spellCardHtml(SPELLS[Number(detail.dataset.subclassSpell)]);
-    }
-  }, true);
+  buildSubclassChips();
 }
-
 async function loadSubclassLists() {
-  subclassRows.textContent = 'Загрузка списков…';
+  subclassGroups.textContent = 'Загрузка списков…';
   try {
     const response = await fetch('subclass-spells.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error('Subclass lists unavailable');
-    subclassRows.replaceChildren();
+
     setupSubclassLists(await response.json());
   } catch {
-    subclassRows.textContent = 'Не удалось загрузить списки подклассов.';
+    subclassGroups.textContent = 'Не удалось загрузить списки подклассов.';
   }
 }
 
