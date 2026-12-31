@@ -145,9 +145,7 @@
   }
   .chip:hover { border-color: var(--accent); }
   .subclass-panel { flex: 1; min-width: 0; }
-  .subclass-panel > summary { width: fit-content; }
-  .subclass-group { padding: .55rem 0; }
-  .subclass-group + .subclass-group { border-top: 1px solid var(--border); }
+  .subclass-group { margin: 0 0 .4rem; }
   .subclass-group > strong { min-width: 8rem; }
   .subclass-panel button { max-width: 100%; white-space: normal; }
   .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
@@ -540,11 +538,10 @@
       <div class="filter-group"><span class="filter-label">Классы:</span><span id="classChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group">
         <span class="filter-label">Подклассы:</span>
-        <details id="subclassLists" class="subclass-panel">
-          <summary class="chip">Списки заклинаний подклассов</summary>
+        <div class="subclass-panel">
           <div id="subclassGroups"></div>
           <div id="subclassRows" aria-live="polite"></div>
-        </details>
+        </div>
       </div>
       <div class="filter-group"><span class="filter-label">Тип урона:</span><span id="damageChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Спасбросок:</span><span id="saveChips" class="filter-group" style="margin:0"></span></div>
@@ -1783,38 +1780,14 @@ updateFiltersSummary();
 applyViewUi();
 cardsGrid.innerHTML = '<div class="empty-state">Загрузка заклинаний…</div>';
 
-const subclassPanel = document.getElementById('subclassLists');
 const subclassGroups = document.getElementById('subclassGroups');
 const subclassRows = document.getElementById('subclassRows');
-const subclassClasses = {
-  Artificer: 'Изобретатель', Barbarian: 'Варвар', Bard: 'Бард',
-  'Blood Hunter': 'Кровавый охотник', Cleric: 'Жрец', Druid: 'Друид',
-  Fighter: 'Воин', Magus: 'Магус', Monk: 'Монах', Paladin: 'Паладин',
-  Ranger: 'Следопыт', Rogue: 'Плут', Shaman: 'Шаман', Sorcerer: 'Чародей',
-  Vessel: 'Сосуд', Warlock: 'Колдун', Warlord: 'Военачальник'
-};
-
-function subclassClassLabel(key) {
-  const base = key.split(' (')[0];
-  return (subclassClasses[base] || base) + (base === 'Bard' ? (key.includes('v2.') ? ' v2.0.0' : ' v3.0.0') : '');
-}
-
 function subclassSpellKey(name) {
   return name.toLowerCase().replace(/[^a-z0-9]/g, '');
 }
 
 function setupSubclassLists(data) {
-  const classes = new Map(Object.entries(data.subclassLists).map(([name, lists]) =>
-    [name, new Map(lists.map(list => [list.subclass, {
-      regular: list.rows, additional: []
-    }]))]
-  ));
-  for (const grant of data.additionalNamedGrants) {
-    if (!classes.has(grant.class)) classes.set(grant.class, new Map());
-    const lists = classes.get(grant.class);
-    if (!lists.has(grant.subclass)) lists.set(grant.subclass, { regular: [], additional: [] });
-    lists.get(grant.subclass).additional.push(grant);
-  }
+  const classes = Object.entries(data.subclassLists).sort(([a], [b]) => a.localeCompare(b, 'ru'));
   const spellIndex = new Map();
   for (const spell of SPELLS) spellIndex.set(subclassSpellKey(spell.nameEn), spell);
   for (const spell of SPELLS) {
@@ -1836,43 +1809,36 @@ function setupSubclassLists(data) {
   }
 
   function renderRow(row) {
-    const level = row.classLevel != null ? 'Уровень класса ' + row.classLevel :
-      (row.spellLevel === 0 ? 'Заговоры' : 'Круг заклинания ' + row.spellLevel);
-    const condition = row.condition ? ' · ' + escapeHtml(row.condition) : '';
-    return '<h4>' + escapeHtml(level) + condition + '</h4><ul>' +
+    const level = row.spellLevel === 0 ? 'Заговоры' : 'Круг заклинания ' + row.spellLevel;
+    return '<h4>' + escapeHtml(level) + '</h4><ul>' +
       row.spells.map(name => '<li>' + renderSpell(name) + '</li>').join('') + '</ul>';
   }
 
-  function showRows(lists, name) {
-    const entry = lists.get(name);
-    if (!entry) {
-      subclassRows.textContent = 'Выберите подкласс.';
-      return;
-    }
-    const commonName = name.split(' - ')[0] + ' - Common';
-    const common = commonName === name ? [] : (lists.get(commonName)?.regular || []);
-    subclassRows.innerHTML = '<h3>' + escapeHtml(name) + '</h3>' + (common.length ? '<h3>Общие заклинания</h3>' + common.map(renderRow).join('') +
-      '<h3>Заклинания варианта</h3>' : '') + entry.regular.map(renderRow).join('') +
-      (entry.additional.length ? '<h3>Дополнительные заклинания</h3>' + entry.additional.map(renderRow).join('') : '');
+  function showRows(list) {
+    subclassRows.innerHTML = '<h3>' + escapeHtml(list.subclass) + '</h3>' + list.rows.map(renderRow).join('');
   }
 
-  const keys = [...classes.keys()].sort((a, b) => subclassClassLabel(a).localeCompare(subclassClassLabel(b), 'ru'));
   let active;
-  for (const key of keys) {
+  for (const [className, lists] of classes) {
     const row = document.createElement('div');
     row.className = 'filter-group subclass-group';
     const title = document.createElement('strong');
-    title.textContent = subclassClassLabel(key);
+    title.textContent = className;
     row.append(title);
-    const lists = classes.get(key);
-    for (const name of lists.keys()) {
-      if (name.endsWith(' - Common')) continue;
+    for (const list of lists) {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'chip';
-      button.textContent = name;
+      button.textContent = list.subclass;
       button.setAttribute('aria-pressed', 'false');
       button.addEventListener('click', () => {
+        if (active === button) {
+          button.classList.remove('active');
+          button.setAttribute('aria-pressed', 'false');
+          active = null;
+          subclassRows.replaceChildren();
+          return;
+        }
         if (active) {
           active.classList.remove('active');
           active.setAttribute('aria-pressed', 'false');
@@ -1880,14 +1846,13 @@ function setupSubclassLists(data) {
         active = button;
         button.classList.add('active');
         button.setAttribute('aria-pressed', 'true');
-        showRows(lists, name);
+        showRows(list);
         subclassRows.scrollIntoView({ block: 'nearest' });
       });
       row.append(button);
     }
     subclassGroups.append(row);
   }
-  subclassRows.textContent = 'Выберите подкласс.';
   subclassRows.addEventListener('toggle', event => {
     const detail = event.target;
     if (detail.open && detail.dataset.subclassSpell !== undefined && !detail.lastElementChild.hasChildNodes()) {
@@ -1896,28 +1861,25 @@ function setupSubclassLists(data) {
   }, true);
 }
 
-subclassPanel.addEventListener('toggle', async () => {
-  if (!subclassPanel.open || subclassPanel.dataset.loaded) return;
-  subclassPanel.dataset.loaded = 'pending';
+async function loadSubclassLists() {
   subclassRows.textContent = 'Загрузка списков…';
   try {
     const response = await fetch('subclass-spells.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error('Subclass lists unavailable');
-    await subclassCatalogReady;
+    subclassRows.replaceChildren();
     setupSubclassLists(await response.json());
-    subclassPanel.dataset.loaded = 'done';
   } catch {
-    delete subclassPanel.dataset.loaded;
-    subclassRows.textContent = 'Не удалось загрузить списки. Закройте и снова откройте раздел.';
+    subclassRows.textContent = 'Не удалось загрузить списки подклассов.';
   }
-});
+}
 
-const subclassCatalogReady = loadSpells()
+loadSpells()
   .then(() => {
     buildFilters();
     buildEditor();
     updateFavChip();
     render();
+    loadSubclassLists();
   })
   .catch(error => {
     console.error('Не удалось загрузить spells.json:', error);
