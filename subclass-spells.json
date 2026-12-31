@@ -7,7 +7,7 @@
   "subclassLists": {
     "Варвар": [
       {
-        "subclass": "Хранитель",
+        "subclass": "Путь Хранителя",
         "type": "selection_list",
         "rows": [
           {
@@ -90,7 +90,7 @@
     ],
     "Военачальник": [
       {
-        "subclass": "Отвага",
+        "subclass": "Академия Отваги",
         "type": "selection_list",
         "rows": [
           {
@@ -163,7 +163,7 @@
         ]
       },
       {
-        "subclass": "Рвение",
+        "subclass": "Академия Рвения",
         "type": "selection_list",
         "rows": [
           {
@@ -250,7 +250,7 @@
     ],
     "Воин": [
       {
-        "subclass": "Ведьмовской Клинок",
+        "subclass": "Архетип Ведьмовского Клинка",
         "type": "selection_list",
         "rows": [
           {
@@ -339,7 +339,7 @@
         ]
       },
       {
-        "subclass": "Мистический Рыцарь",
+        "subclass": "Архетип Мистического Рыцаря",
         "type": "selection_list",
         "rows": [
           {
@@ -428,7 +428,7 @@
     ],
     "Кровавый Охотник": [
       {
-        "subclass": "Рыцари-Ведьмы",
+        "subclass": "Орден Рыцарей-Ведьм",
         "type": "selection_list",
         "rows": [
           {
@@ -541,7 +541,7 @@
     ],
     "Монах": [
       {
-        "subclass": "Ву Чжэнь",
+        "subclass": "Путь Ву Чжэнь",
         "type": "selection_list",
         "rows": [
           {
@@ -648,7 +648,7 @@
     ],
     "Плут": [
       {
-        "subclass": "Мистический Ловкач",
+        "subclass": "Архетип Мистического Ловкача",
         "type": "selection_list",
         "rows": [
           {
@@ -761,7 +761,7 @@
         ]
       },
       {
-        "subclass": "Мститель",
+        "subclass": "Архетип Мстителя",
         "type": "selection_list",
         "rows": [
           {
