@@ -144,10 +144,6 @@
     transition: all 0.15s;
   }
   .chip:hover { border-color: var(--accent); }
-  .subclass-panel { flex: 1; min-width: 0; }
-  .subclass-group { margin: 0 0 .4rem; }
-  .subclass-group > strong { min-width: 8rem; }
-  .subclass-panel button { max-width: 100%; white-space: normal; }
   .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
   .controls-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
   .status-bar {
@@ -538,11 +534,9 @@
       <div class="filter-group"><span class="filter-label">Классы:</span><span id="classChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group">
         <span class="filter-label">Подклассы:</span>
-        <div class="subclass-panel">
-          <div id="subclassGroups"></div>
-          <div id="subclassRows" aria-live="polite"></div>
-        </div>
+        <span id="subclassGroups" class="filter-group" style="margin:0"></span>
       </div>
+      <div id="subclassRows" aria-live="polite"></div>
       <div class="filter-group"><span class="filter-label">Тип урона:</span><span id="damageChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Спасбросок:</span><span id="saveChips" class="filter-group" style="margin:0"></span></div>
       <div class="filter-group"><span class="filter-label">Ритуал:</span><button type="button" class="chip" data-bool="ritual" data-value="true">Да</button><button type="button" class="chip" data-bool="ritual" data-value="false">Нет</button></div>
@@ -1820,16 +1814,12 @@ function setupSubclassLists(data) {
 
   let active;
   for (const [className, lists] of classes) {
-    const row = document.createElement('div');
-    row.className = 'filter-group subclass-group';
-    const title = document.createElement('strong');
-    title.textContent = className;
-    row.append(title);
     for (const list of lists) {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'chip';
       button.textContent = list.subclass;
+      button.title = className;
       button.setAttribute('aria-pressed', 'false');
       button.addEventListener('click', () => {
         if (active === button) {
@@ -1847,11 +1837,9 @@ function setupSubclassLists(data) {
         button.classList.add('active');
         button.setAttribute('aria-pressed', 'true');
         showRows(list);
-        subclassRows.scrollIntoView({ block: 'nearest' });
       });
-      row.append(button);
+      subclassGroups.append(button);
     }
-    subclassGroups.append(row);
   }
   subclassRows.addEventListener('toggle', event => {
     const detail = event.target;
