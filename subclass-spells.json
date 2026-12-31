@@ -90,7 +90,7 @@
     ],
     "Военачальник": [
       {
-        "subclass": "Отваги",
+        "subclass": "Отвага",
         "type": "selection_list",
         "rows": [
           {
@@ -163,7 +163,7 @@
         ]
       },
       {
-        "subclass": "Рвения",
+        "subclass": "Рвение",
         "type": "selection_list",
         "rows": [
           {

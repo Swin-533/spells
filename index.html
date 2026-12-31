@@ -1818,8 +1818,7 @@ function setupSubclassLists(data) {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'chip';
-      button.textContent = list.subclass;
-      button.title = className;
+      button.textContent = list.subclass + ' (' + className + ')';
       button.setAttribute('aria-pressed', 'false');
       button.addEventListener('click', () => {
         if (active === button) {
